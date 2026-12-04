@@ -1,0 +1,140 @@
+{
+  "slug": "product-manager",
+  "role": "Product Manager",
+  "roleLower": "product manager",
+  "article": "a",
+  "family": "product-design",
+  "updated": "2026-12-05",
+  "metaDescription": "See how to tailor a product manager resume to a job description, with a sample posting, a before and after example, and keywords product teams look for.",
+  "intro": [
+    "Product manager postings read as if one person must do everything: strategy, research, writing, analytics and leadership without authority. In practice each team has one or two gaps it is hiring to fill. The resume that gets the call is the one that shows the reviewer, quickly, that you have already done the work they are short of, with a named result.",
+    "This guide works through a sample posting for a product manager on a B2B scheduling product, using a fictional candidate named Priya. Her generic resume lists responsibilities. The tailored version leads with decisions she made, the metrics they moved, and the teams she worked with, all taken from what she really did."
+  ],
+  "posting": {
+    "title": "Product Manager, Scheduling Platform",
+    "company": "Brightline Workspace",
+    "location": "Austin, TX (hybrid)",
+    "summary": "Brightline builds scheduling software for clinics and service businesses. You will own the booking experience, working with design and engineering to improve conversion and reduce no-shows.",
+    "responsibilities": [
+      "Own the product roadmap for online booking and reminders",
+      "Run customer interviews and turn findings into clear requirements",
+      "Define success metrics and analyze usage data in Amplitude and SQL",
+      "Write product specs and prioritize the backlog with engineering leads",
+      "Launch features with sales, support and marketing, and measure adoption"
+    ],
+    "requirements": [
+      "Three or more years of product management experience in B2B software",
+      "Track record of shipping features that moved a measurable metric",
+      "Comfort with SQL and product analytics tools",
+      "Experience running A/B tests",
+      "Excellent written communication and stakeholder management"
+    ]
+  },
+  "signals": [
+    { "phrase": "Own the product roadmap", "means": "They want someone who makes prioritization calls and defends them.", "prove": "Show a roadmap decision you made, the trade-off, and what you said no to." },
+    { "phrase": "customer interviews", "means": "The team wants evidence you find problems directly with users, not only through support tickets.", "prove": "State how many interviews you ran and what you changed because of them." },
+    { "phrase": "Amplitude and SQL", "means": "You are expected to answer your own data questions without waiting for an analyst.", "prove": "Name the tools in a bullet where you used them to find or measure something." },
+    { "phrase": "moved a measurable metric", "means": "They screen out resumes that list features shipped without outcomes.", "prove": "Attach a before and after number to each major bullet, such as no-show rate." },
+    { "phrase": "A/B tests", "means": "Experiments are how this team decides, so they need someone who can design one.", "prove": "Describe one test, what you changed, and what you learned." },
+    { "phrase": "stakeholder management", "means": "The product sits between sales, support and engineering, which pull in different directions.", "prove": "Mention a launch where you aligned several teams and how you did it." }
+  ],
+  "candidate": {
+    "name": "Priya",
+    "background": "Priya has been a product manager for four years at a B2B booking software company and is applying to a similar product.",
+    "facts": [
+      "Owned the roadmap for the booking widget used by about 600 small businesses",
+      "Ran 22 customer interviews and found that confirmation emails were being missed",
+      "Redesigned the reminder flow with two text message reminders, and no-shows fell from 14 percent to 9 percent among pilot customers",
+      "Used Amplitude and SQL to track booking completion and found a drop at the payment step",
+      "Ran an A/B test of a shorter booking form that raised completion by 6 percent",
+      "Wrote specs and ran weekly prioritization with three engineering leads, and coordinated launches with sales and support"
+    ]
+  },
+  "before": {
+    "summary": "Results-driven product manager with four years of experience in B2B software. Skilled at working cross-functionally to deliver great products.",
+    "bullets": [
+      "Managed the roadmap for a booking product",
+      "Worked with customers to understand their needs",
+      "Used data to make product decisions",
+      "Collaborated with engineering, sales and support on launches"
+    ],
+    "skills": ["Roadmapping", "Agile", "Jira", "User research", "Data analysis", "SQL", "Amplitude", "Stakeholder management", "Communication", "Product strategy"]
+  },
+  "after": {
+    "summary": "[[Product manager]] with four years in [[B2B software]], owning the [[roadmap]] for an online booking product. Uses [[Amplitude]], [[SQL]] and [[A/B tests]] to move measurable metrics like completion and no-shows.",
+    "bullets": [
+      {
+        "text": "Owned the [[product roadmap]] for the booking widget used by about 600 small businesses, prioritizing the backlog weekly with three engineering leads",
+        "why": "Matches the roadmap ownership and backlog prioritization responsibilities."
+      },
+      {
+        "text": "Ran 22 [[customer interviews]], found that confirmation emails were being missed, and redesigned reminders; no-shows fell from 14 to 9 percent for pilot customers",
+        "why": "Pairs the interview requirement with a metric, as the posting asks."
+      },
+      {
+        "text": "Used [[Amplitude]] and [[SQL]] to find a drop in booking completion at the payment step",
+        "why": "Names both analytics tools from the posting in a real use case."
+      },
+      {
+        "text": "Ran an [[A/B test]] of a shorter booking form that raised completion by 6 percent, and launched it with sales and support",
+        "why": "Covers experiments, measurable outcomes and launching with other teams."
+      }
+    ],
+    "skills": ["Product roadmapping", "Customer interviews", "Amplitude", "SQL", "A/B testing", "Product specs", "Backlog prioritization", "Stakeholder management", "Jira", "Agile"]
+  },
+  "tips": [
+    {
+      "title": "Lead with the decision, then the number",
+      "body": "Hiring managers for product roles read for judgment. Start each bullet with the call you made, such as cutting a form field or replacing an email reminder with text messages, then give the metric that moved. A feature list tells them what the team shipped. A decision with a result tells them what you did."
+    },
+    {
+      "title": "Name the product's size and customer type",
+      "body": "Product work at 600 small businesses is different from enterprise accounts or a consumer app. State the number of customers or users and whether they are businesses or individuals. If the posting says B2B, put B2B in your summary and your newest bullet so the match is not left for the reader to infer."
+    },
+    {
+      "title": "Show how you find problems",
+      "body": "Postings that mention customer interviews or discovery want to see a method. State how many conversations you had, with whom, and the one finding that changed the roadmap. Do not claim research you did not run. A small honest number, such as eight interviews, is better than an invented process."
+    },
+    {
+      "title": "Be specific about your analytics tools",
+      "body": "Writing data-driven is not evidence. Name the tool, the question and the answer: which funnel you tracked in Amplitude, which table you queried, which step was losing people. If you rely on an analyst for SQL, say so honestly and describe how you worked with them, because teams value that collaboration too."
+    },
+    {
+      "title": "Show you worked across teams without authority",
+      "body": "A product manager succeeds through other people. Give one bullet to a launch that needed sales, support and engineering, and say what you did to align them, such as a launch brief, a weekly check-in or a training session. Keep names out and keep the outcome in."
+    }
+  ],
+  "mistakes": [
+    {
+      "title": "Listing outputs without outcomes",
+      "body": "Launched a new onboarding flow does not say whether it worked. Add the metric, even if the result was modest, and say what you learned from it."
+    },
+    {
+      "title": "Using the same resume for every product type",
+      "body": "A consumer growth resume sent to a B2B workflow product misses what the team is hiring for. Reorder to put the matching customer type and metric first."
+    },
+    {
+      "title": "Overstating your authority",
+      "body": "Claiming you drove company strategy when you managed one feature area invites hard questions in the interview. Describe the scope you really had."
+    }
+  ],
+  "keywords": {
+    "Product skills": ["product roadmap", "backlog prioritization", "product specs", "customer interviews", "go-to-market", "B2B SaaS"],
+    "Data and experiments": ["Amplitude", "SQL", "A/B testing", "funnel analysis", "retention", "conversion"],
+    "Tools and teamwork": ["Jira", "Figma", "stakeholder management", "cross-functional", "launch plan"]
+  },
+  "faq": [
+    {
+      "q": "Do I need a technical background to be a product manager?",
+      "a": "Not always, but most postings expect you to talk with engineers comfortably and read data. If you lack a technical degree, show it through work: queries you wrote, specs engineers praised, or a system you learned in depth. Name the tools and keep the claims specific to what you have actually done."
+    },
+    {
+      "q": "How do I tailor a product manager resume with no formal title?",
+      "a": "Look for product work you did under another title, such as running a roadmap as a project lead or analyzing usage as an analyst. Describe the decisions and results in the same terms the posting uses. Do not add the title itself if it was not yours, but make the product responsibilities clear."
+    },
+    {
+      "q": "Should I include side projects on a product manager resume?",
+      "a": "Include a side project when it matches the posting and shows product thinking, such as a tool with real users and a metric. Keep it to one or two lines. If it is unrelated to the job, leave it off and give the space to the experience that matches the posting more closely."
+    }
+  ]
+}

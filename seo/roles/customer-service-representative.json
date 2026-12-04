@@ -1,0 +1,140 @@
+{
+  "slug": "customer-service-representative",
+  "role": "Customer Service Representative",
+  "roleLower": "customer service representative",
+  "article": "a",
+  "family": "service",
+  "updated": "2026-12-05",
+  "metaDescription": "See how to tailor a customer service representative resume to a job description, with a sample posting, a before and after example and keywords to use.",
+  "intro": [
+    "Customer service postings attract hundreds of applicants, and most resumes say the same things: friendly, patient, good communicator. The reviewer is looking for something else. They want to know the channel you worked in, how many contacts you handled, what you were measured on and which systems you used, because those predict how quickly you will be useful.",
+    "This guide uses a sample posting for a customer service representative at an online home goods retailer, and a fictional candidate named Aisha. Her generic resume lists soft skills. The tailored version turns her real work into volume, response times and ratings, and puts the channels and tools the posting names near the top."
+  ],
+  "posting": {
+    "title": "Customer Service Representative, Chat and Email",
+    "company": "Willowbrook Home Goods",
+    "location": "Remote, US (Eastern hours)",
+    "summary": "Willowbrook sells furniture and decor online. Our support team answers customers about orders, deliveries and returns by chat and email, and works to resolve issues on the first contact.",
+    "responsibilities": [
+      "Answer 50 to 60 chat and email contacts per shift about orders, delivery and returns",
+      "Resolve issues on the first contact and escalate complex cases clearly",
+      "Document each case in Zendesk with accurate notes",
+      "Process returns, refunds and replacement orders in our order system",
+      "Maintain a customer satisfaction score above 90 percent"
+    ],
+    "requirements": [
+      "One or more years of customer service experience, preferably in e-commerce",
+      "Fast, accurate typing and clear written communication",
+      "Experience with Zendesk or a similar help desk",
+      "Ability to stay calm with upset customers",
+      "Availability for weekday shifts between 8 a.m. and 8 p.m. Eastern"
+    ]
+  },
+  "signals": [
+    { "phrase": "50 to 60 chat and email contacts per shift", "means": "Speed and volume are part of the job; they want proof you can keep pace.", "prove": "State the contacts per shift or day that you handled, and the channel." },
+    { "phrase": "Resolve issues on the first contact", "means": "First-contact resolution is a tracked metric on this team.", "prove": "Give your resolution rate or describe how you reduced follow-ups." },
+    { "phrase": "Zendesk", "means": "They want someone who can use the help desk from day one.", "prove": "Name Zendesk in a bullet about documenting cases or handling tickets." },
+    { "phrase": "customer satisfaction score above 90 percent", "means": "Quality is measured with surveys, so ratings matter.", "prove": "State your satisfaction score or any recognition you received." },
+    { "phrase": "returns, refunds and replacement orders", "means": "The work involves money and order systems, not only conversation.", "prove": "Mention the types of transactions you processed and any limits you handled." },
+    { "phrase": "stay calm with upset customers", "means": "They expect difficult contacts and need composure.", "prove": "Give one example of a hard case and how it ended." }
+  ],
+  "candidate": {
+    "name": "Aisha",
+    "background": "Aisha has two years of experience at a phone and chat support team for an online electronics store.",
+    "facts": [
+      "Handled about 55 chat and email contacts per shift about orders, shipping delays and returns",
+      "Resolved roughly 85 percent of contacts without a follow-up",
+      "Used Zendesk daily and wrote clear case notes so other agents could pick up a ticket",
+      "Processed returns, refunds and replacement orders in the company's order system",
+      "Held a customer satisfaction score of 94 percent for her last six months",
+      "Was recognized twice for calming upset customers after delayed deliveries"
+    ]
+  },
+  "before": {
+    "summary": "Friendly and patient customer service professional with two years of experience helping customers. Strong communicator and quick learner.",
+    "bullets": [
+      "Assisted customers with questions and concerns",
+      "Handled returns and refunds",
+      "Documented customer interactions",
+      "Worked as part of a team to meet service goals"
+    ],
+    "skills": ["Customer service", "Communication", "Patience", "Problem solving", "Zendesk", "Typing", "Microsoft Office", "Teamwork", "Conflict resolution"]
+  },
+  "after": {
+    "summary": "[[Customer service]] representative with two years in e-commerce support, handling about 55 [[chat and email]] contacts per shift. Uses [[Zendesk]], with a [[customer satisfaction]] score of 94 percent in the last six months.",
+    "bullets": [
+      {
+        "text": "Answered about 55 [[chat and email]] contacts per shift about orders, shipping delays and [[returns]]",
+        "why": "Matches the daily volume and channels the posting names."
+      },
+      {
+        "text": "Resolved roughly 85 percent of contacts on the [[first contact]], and wrote clear [[Zendesk]] notes so other agents could continue a case",
+        "why": "Speaks to first-contact resolution and documentation in the help desk."
+      },
+      {
+        "text": "Processed [[returns]], [[refunds]] and [[replacement orders]] in the company's order system",
+        "why": "Mirrors the transaction responsibility with the same terms."
+      },
+      {
+        "text": "Held a [[customer satisfaction]] score of 94 percent over six months and was recognized twice for calming upset customers after delayed deliveries",
+        "why": "Answers the satisfaction target and the composure requirement with real results."
+      }
+    ],
+    "skills": ["Chat and email support", "Zendesk", "First-contact resolution", "Returns and refunds", "Order system", "Clear written communication", "Typing", "De-escalation", "Customer satisfaction"]
+  },
+  "tips": [
+    {
+      "title": "Turn volume into a number",
+      "body": "Support managers staff by contacts per hour, so a figure for your own volume helps them picture your fit. Give contacts per shift, and the channel: chat, email, phone. If you handled multiple chats at once, say how many. If you do not know your exact count, a reasonable range is better than none, and you can describe how you tracked it."
+    },
+    {
+      "title": "Show your quality score next to your speed",
+      "body": "A fast agent with poor ratings is a problem, so managers look for both. Include your customer satisfaction score and, if you have it, your first-contact resolution rate. If you do not have scores, mention other quality signals like manager reviews or recognition. Use real figures, since a reference check can confirm them."
+    },
+    {
+      "title": "Name the help desk and the order system",
+      "body": "Zendesk, Freshdesk, Gorgias and Salesforce Service Cloud all look similar, but each has quirks. Name the one in the posting if you used it, and otherwise the closest one, with what you did in it: tickets, macros, tags or reports. Also name the order or billing system you used for refunds, since it shows trust with money."
+    },
+    {
+      "title": "Show written quality, not only typing speed",
+      "body": "Chat and email roles are judged by writing. If you know your typing speed, include it. More useful is one example of what you wrote: a macro you improved, a case note others relied on, or a knowledge base article. Keep your resume itself clean, with no typos, because it is the first writing sample the reviewer sees."
+    },
+    {
+      "title": "State your availability clearly",
+      "body": "Support teams run on coverage. If the posting lists shift hours, say in your summary or a short line that you are available for them, and name your time zone. If you have experience with weekend, holiday or evening shifts, mention it. Clear availability saves both sides time and makes the first screen easier."
+    }
+  ],
+  "mistakes": [
+    {
+      "title": "Relying on personality words",
+      "body": "Patient, friendly and empathetic are expected. Show them through a result, such as a satisfaction score or a difficult case that ended well."
+    },
+    {
+      "title": "Leaving out the channel",
+      "body": "Phone, chat and email are different skills. If the posting wants chat and email, make sure your resume says you have done both."
+    },
+    {
+      "title": "Ignoring money handling",
+      "body": "Refunds and replacements involve policy and trust. If you did them, say so with the system and any limits you worked within."
+    }
+  ],
+  "keywords": {
+    "Channels and volume": ["chat support", "email support", "contacts per shift", "first-contact resolution", "escalation", "queue management"],
+    "Systems": ["Zendesk", "order management system", "knowledge base", "macros", "CRM"],
+    "Quality": ["customer satisfaction", "CSAT", "returns and refunds", "de-escalation", "case documentation"]
+  },
+  "faq": [
+    {
+      "q": "What should a customer service resume say if I have no experience?",
+      "a": "Use related experience: retail, food service, volunteering or any job where you helped people directly. Describe the volume, the problems you solved and the feedback you received. Mention typing speed and any tools you have used. Be honest that you are new to the help desk the posting names, and say you learn systems quickly."
+    },
+    {
+      "q": "Should I include my customer satisfaction score?",
+      "a": "Yes, if it is good and you can state it accurately. Give the period it covers, such as the last six months. If your scores were mixed, use another measure like resolution rate or manager recognition. Never invent a figure, as employers often ask for references or review your history."
+    },
+    {
+      "q": "How long should the resume be?",
+      "a": "One page is usually enough for a service role. Put the channel, volume, tools and satisfaction score in the first half. Cut older jobs to one line each, and remove skills that appear on every resume, such as teamwork, unless the posting asks for them directly."
+    }
+  ]
+}

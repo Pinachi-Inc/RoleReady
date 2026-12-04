@@ -1,0 +1,141 @@
+{
+  "slug": "recruiter",
+  "role": "Recruiter",
+  "roleLower": "recruiter",
+  "article": "a",
+  "family": "hr-admin",
+  "updated": "2026-12-05",
+  "metaDescription": "See how to tailor a recruiter resume to a job description, with a sample talent acquisition posting, a before and after example and keywords to use.",
+  "intro": [
+    "Recruiters read resumes for a living, so a recruiter resume is judged harshly on how well it applies the craft. Hiring managers for talent acquisition roles look for the types of roles you filled, how many, how fast, and which sourcing and tracking tools you used. A page of general people skills tells them you can talk to candidates, but not that you can fill their requisitions.",
+    "This guide uses a sample posting for a recruiter at a growing healthcare staffing business, and a fictional candidate named Naomi. Her generic resume describes recruiting in broad terms. The tailored version states the roles she filled, the volume and time to fill, and the systems she used, taken from her actual work."
+  ],
+  "posting": {
+    "title": "Recruiter, Healthcare Staffing",
+    "company": "Summit Care Staffing",
+    "location": "Nashville, TN (hybrid)",
+    "summary": "Summit places nurses and allied health professionals in hospitals and clinics across the Southeast. We are hiring a recruiter to own a book of open requisitions from sourcing through offer.",
+    "responsibilities": [
+      "Manage 15 to 20 open requisitions at a time and fill them within 30 days",
+      "Source candidates through LinkedIn Recruiter, job boards and referrals",
+      "Screen candidates by phone and verify licences and credentials",
+      "Keep candidate records current in Bullhorn and report weekly on pipeline",
+      "Partner with account managers to understand client needs and present shortlists"
+    ],
+    "requirements": [
+      "Two or more years of full-cycle recruiting experience, ideally in staffing or healthcare",
+      "Experience with an applicant tracking system, Bullhorn preferred",
+      "Strong sourcing skills with LinkedIn Recruiter",
+      "Ability to work against placement targets",
+      "Clear communication with candidates and clients"
+    ]
+  },
+  "signals": [
+    { "phrase": "15 to 20 open requisitions", "means": "They need someone used to juggling many searches, not a few.", "prove": "State the number of requisitions you managed at once, and the types of roles." },
+    { "phrase": "fill them within 30 days", "means": "Time to fill is the key metric for this team.", "prove": "Give your average time to fill, and any improvement you made." },
+    { "phrase": "LinkedIn Recruiter, job boards and referrals", "means": "Sourcing variety matters; they want proof you can find passive candidates.", "prove": "List the channels you used and the share of hires each produced." },
+    { "phrase": "verify licences and credentials", "means": "Compliance is part of the job in healthcare staffing.", "prove": "Mention how you checked licences, and any systems or processes you used." },
+    { "phrase": "Bullhorn", "means": "They want someone who can work in their system immediately.", "prove": "Name Bullhorn or the ATS you used, and what you did in it." },
+    { "phrase": "placement targets", "means": "Recruiting here is measured in numbers, like a sales role.", "prove": "State your monthly or quarterly placements and your attainment." }
+  ],
+  "candidate": {
+    "name": "Naomi",
+    "background": "Naomi has three years of full-cycle recruiting experience at a regional staffing agency, mostly in light industrial and administrative roles.",
+    "facts": [
+      "Managed 18 open requisitions at a time across several client accounts",
+      "Averaged 26 days to fill, down from 34 days in her first year",
+      "Sourced with LinkedIn Recruiter, job boards and employee referrals, with referrals producing about a quarter of her placements",
+      "Screened candidates by phone and checked references and work eligibility documents",
+      "Kept candidate records in Bullhorn and sent a weekly pipeline report to her manager",
+      "Made an average of 9 placements a month against a target of 8",
+      "Met weekly with account managers to learn client needs before sending shortlists"
+    ]
+  },
+  "before": {
+    "summary": "People-focused recruiter with three years of experience attracting and hiring talent. Skilled communicator who builds strong relationships with candidates and clients.",
+    "bullets": [
+      "Recruited candidates for open positions across several industries",
+      "Screened applicants and conducted interviews",
+      "Used applicant tracking systems to manage candidates",
+      "Worked with hiring managers to fill roles"
+    ],
+    "skills": ["Full-cycle recruiting", "Sourcing", "Interviewing", "Bullhorn", "LinkedIn Recruiter", "Relationship building", "Onboarding", "Negotiation", "Communication"]
+  },
+  "after": {
+    "summary": "Full-cycle [[recruiter]] with three years in staffing, managing 18 open [[requisitions]] and averaging 26 days to fill. Sources with [[LinkedIn Recruiter]] and keeps records in [[Bullhorn]], meeting [[placement targets]] every month.",
+    "bullets": [
+      {
+        "text": "Managed 18 open [[requisitions]] at a time and cut average time to fill from 34 days to 26 days",
+        "why": "Matches the requisition volume and the 30 day fill target with an improvement."
+      },
+      {
+        "text": "Sourced through [[LinkedIn Recruiter]], job boards and [[referrals]], with referrals producing about a quarter of placements",
+        "why": "Mirrors the sourcing channels named in the posting, with a real split."
+      },
+      {
+        "text": "Screened candidates by phone, checked references and work eligibility documents, and kept records current in [[Bullhorn]] with a weekly pipeline report",
+        "why": "Covers screening, verification and the system and reporting responsibilities."
+      },
+      {
+        "text": "Averaged 9 placements a month against a target of 8, after weekly meetings with [[account managers]] to learn client needs before sending shortlists",
+        "why": "Answers the placement target and the client partnership responsibility."
+      }
+    ],
+    "skills": ["Full-cycle recruiting", "LinkedIn Recruiter", "Bullhorn", "Candidate screening", "Referral sourcing", "Time to fill", "Pipeline reporting", "Placement targets", "Client shortlists", "Reference checks"]
+  },
+  "tips": [
+    {
+      "title": "Give your requisition load and time to fill",
+      "body": "Recruiting managers think in two numbers: how many searches you carry and how quickly you close them. State both for your most recent role, with the type of role. If your time to fill improved, show the before and after. If your roles were harder to fill than average, say that briefly, since a thirty day fill for a specialist is different from a general role."
+    },
+    {
+      "title": "Show where your hires came from",
+      "body": "A recruiter who only relies on job boards is a different hire than one who sources passive candidates. Give a short split of channels, such as referrals, LinkedIn and boards, and the rough share each produced. Be honest, and use approximate figures if you cannot recall exact ones. The mix tells the hiring manager how you work."
+    },
+    {
+      "title": "Name the system and the compliance steps",
+      "body": "Applicant tracking systems differ, so name the one in the posting if you used it. In regulated fields like healthcare, also mention checks you handled, such as licence verification, references or eligibility documents. You do not need to share confidential detail, but the steps show that you can be trusted with compliance."
+    },
+    {
+      "title": "Present your numbers like a sales rep",
+      "body": "When a recruiting job has placement targets, state your target and attainment, such as nine placements a month against a target of eight. Use a period, like the last year. If you are in a corporate role without placement targets, use offers accepted, interviews per hire or hiring manager satisfaction instead."
+    },
+    {
+      "title": "Show how you work with the hiring side",
+      "body": "Recruiters rely on managers or account managers for good briefs. Give one example of how you learned what a client needed and how it changed your shortlist. Even a small detail, such as a weekly intake meeting, shows a process. It also signals that you can push back kindly on unrealistic requests."
+    }
+  ],
+  "mistakes": [
+    {
+      "title": "Leaving out the roles you filled",
+      "body": "Recruiting for various positions says nothing. Name the job types, levels and volumes, and the industry, so the reader can compare them to their open roles."
+    },
+    {
+      "title": "Writing a resume that is hard to scan",
+      "body": "A recruiter who submits a cluttered resume undermines the pitch. Use plain formatting, consistent dates and short bullets with numbers."
+    },
+    {
+      "title": "Overstating tool expertise",
+      "body": "If you used an ATS lightly, say so in the skills line. Interviewers will ask about reports and workflows you owned."
+    }
+  ],
+  "keywords": {
+    "Process": ["full-cycle recruiting", "requisitions", "time to fill", "intake meeting", "shortlist", "offer negotiation"],
+    "Sourcing and tools": ["LinkedIn Recruiter", "Bullhorn", "applicant tracking system", "job boards", "employee referrals", "Boolean search"],
+    "Compliance and results": ["credential verification", "reference checks", "placement targets", "pipeline reporting", "candidate experience"]
+  },
+  "faq": [
+    {
+      "q": "Should a recruiter resume list every role I have filled?",
+      "a": "No. Summarize the types of roles and their volume, such as 40 nursing and allied health placements, and highlight the ones that match the posting. A long list of titles adds noise. Include the industries, the seniority levels and any hard-to-fill searches, since those show the kind of work you can do for the new team."
+    },
+    {
+      "q": "How do I move from agency to in-house recruiting?",
+      "a": "Emphasize the parts that transfer: sourcing, screening, speed and relationship building with managers. Describe your hiring managers as internal clients if that is how you worked. Note the differences honestly, such as onboarding and employer branding, and say what you are keen to do more of. Use the posting's terms where they are accurate."
+    },
+    {
+      "q": "What metrics matter most on a recruiter resume?",
+      "a": "Time to fill, requisitions handled, placements or hires per period and the share from each sourcing channel are the most common. Offer acceptance rate and quality of hire are useful if you have them. Choose the ones that match the posting, and state the period so the reader can compare them."
+    }
+  ]
+}
