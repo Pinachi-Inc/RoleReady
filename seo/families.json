@@ -1,0 +1,122 @@
+[
+  {
+    "key": "software-it",
+    "name": "Software and IT",
+    "blurb": "Resumes for engineers, analysts and support staff, where the posting usually lists exact languages, tools and systems you have to show.",
+    "roles": [
+      "software-engineer",
+      "front-end-developer",
+      "data-analyst",
+      "devops-engineer",
+      "it-support-specialist"
+    ]
+  },
+  {
+    "key": "product-design",
+    "name": "Product, Design and Projects",
+    "blurb": "Resumes for people who plan, design and deliver work, where postings reward clear scope, stakeholders and results you can point to.",
+    "roles": [
+      "product-manager",
+      "ux-designer",
+      "graphic-designer",
+      "project-manager",
+      "business-analyst"
+    ]
+  },
+  {
+    "key": "healthcare",
+    "name": "Healthcare",
+    "blurb": "Resumes for clinical and care-support roles, where licences, certifications, patient settings and systems like electronic records decide who gets the interview.",
+    "roles": [
+      "registered-nurse",
+      "medical-assistant",
+      "pharmacy-technician",
+      "physical-therapist",
+      "dental-assistant"
+    ]
+  },
+  {
+    "key": "sales",
+    "name": "Sales and Customer Success",
+    "blurb": "Resumes for people who sell and retain customers, where postings screen for quotas, deal types, territories and the tools used to track them.",
+    "roles": [
+      "sales-representative",
+      "account-executive",
+      "customer-success-manager",
+      "retail-sales-associate",
+      "real-estate-agent"
+    ]
+  },
+  {
+    "key": "marketing",
+    "name": "Marketing and Communications",
+    "blurb": "Resumes for marketers and writers, where postings ask for channels, campaigns, platforms and the measurable results each channel produced.",
+    "roles": [
+      "marketing-manager",
+      "digital-marketing-specialist",
+      "social-media-manager",
+      "content-writer",
+      "public-relations-specialist"
+    ]
+  },
+  {
+    "key": "finance",
+    "name": "Finance and Accounting",
+    "blurb": "Resumes for accounting and finance roles, where postings screen for software, close processes, reconciliations and accuracy under deadlines.",
+    "roles": [
+      "accountant",
+      "financial-analyst",
+      "bookkeeper",
+      "bank-teller",
+      "payroll-specialist"
+    ]
+  },
+  {
+    "key": "operations",
+    "name": "Operations and Logistics",
+    "blurb": "Resumes for operations and logistics roles, where postings look for volume, safety, systems and process improvements you personally handled.",
+    "roles": [
+      "operations-manager",
+      "supply-chain-analyst",
+      "logistics-coordinator",
+      "warehouse-associate",
+      "administrative-assistant"
+    ]
+  },
+  {
+    "key": "service",
+    "name": "Customer Service and Hospitality",
+    "blurb": "Resumes for service and hospitality roles, where postings screen for guest or customer volume, service standards, systems and shift flexibility.",
+    "roles": [
+      "customer-service-representative",
+      "call-center-representative",
+      "restaurant-manager",
+      "server",
+      "hotel-front-desk-agent"
+    ]
+  },
+  {
+    "key": "education",
+    "name": "Education and Social Services",
+    "blurb": "Resumes for teaching and social service roles, where postings look for grade levels, credentials, caseloads and how you work with families.",
+    "roles": [
+      "teacher",
+      "teaching-assistant",
+      "preschool-teacher",
+      "school-counselor",
+      "social-worker"
+    ]
+  },
+  {
+    "key": "hr-admin",
+    "name": "HR, Legal and Office",
+    "blurb": "Resumes for people operations, legal support and office roles, where postings screen for confidentiality, systems, scheduling and the scale you supported.",
+    "roles": [
+      "recruiter",
+      "hr-generalist",
+      "paralegal",
+      "office-manager",
+      "executive-assistant"
+    ]
+  }
+]

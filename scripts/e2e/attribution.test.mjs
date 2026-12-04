@@ -28,6 +28,7 @@ test('click id alone names the network', () => {
 test('sources group into meta, reddit or other', () => {
   for (const s of ['meta', 'facebook', 'instagram', 'l.facebook.com']) assert.equal(channelOf(s), 'meta');
   for (const s of ['reddit', 'reddit.com', 'out.reddit.com']) assert.equal(channelOf(s), 'reddit');
+  assert.equal(channelOf('seo'), 'seo');
   for (const s of ['google', 'google.com', 'chatgpt.com', 'direct', null]) assert.equal(channelOf(s), 'other');
 });
 

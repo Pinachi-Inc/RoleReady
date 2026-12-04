@@ -5,6 +5,7 @@ export default {
     './index.html',
     './src/**/*.{js,jsx,ts,tsx}',
     './components/**/*.{js,jsx,ts,tsx}',
+    './scripts/seo/**/*.mjs',
   ],
   theme: {
     extend: {
