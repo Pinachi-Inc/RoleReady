@@ -1,0 +1,141 @@
+{
+  "slug": "school-counselor",
+  "role": "School Counselor",
+  "roleLower": "school counselor",
+  "article": "a",
+  "family": "education",
+  "updated": "2026-12-05",
+  "metaDescription": "See how to tailor a school counselor resume to a job description, with a sample high school posting, a before and after example and keywords to use.",
+  "intro": [
+    "School counselor postings combine counseling, academic planning and program work, and districts weigh them differently. A principal reading your resume wants to see your license, the grade levels and caseload you handled, the programs you ran and the data you used. General statements about caring for students do not tell them how you work.",
+    "This guide uses a sample posting for a high school counselor, and a fictional candidate named Theodora. Her generic resume lists duties. The tailored version names her license, her caseload, her programs and her outcomes, drawn only from what she actually did."
+  ],
+  "posting": {
+    "title": "High School Counselor, Grades 9 to 12",
+    "company": "Cedar Valley Union School District",
+    "location": "Madison, WI",
+    "summary": "Cedar Valley High School serves about 1,100 students. Counselors support students' academic, career and social-emotional development and work with teachers and families.",
+    "responsibilities": [
+      "Manage a caseload of about 300 students, including scheduling and graduation planning",
+      "Provide individual and small group counseling for personal and academic concerns",
+      "Lead college and career readiness activities, including FAFSA and application workshops",
+      "Use attendance and grade data to identify students who need support",
+      "Collaborate with teachers, administrators and families, and take part in crisis response"
+    ],
+    "requirements": [
+      "Master's degree in school counseling",
+      "Wisconsin school counselor license or eligibility",
+      "Experience with the ASCA National Model",
+      "Experience in PowerSchool and Naviance or similar tools",
+      "Strong communication and confidentiality practices"
+    ]
+  },
+  "signals": [
+    { "phrase": "caseload of about 300 students", "means": "Scale of the job.", "prove": "State your caseload." },
+    { "phrase": "individual and small group counseling", "means": "Direct counseling skill.", "prove": "Name group topics." },
+    { "phrase": "FAFSA and application workshops", "means": "College readiness work.", "prove": "State the workshops you led." },
+    { "phrase": "ASCA National Model", "means": "Program framework.", "prove": "Mention it." },
+    { "phrase": "attendance and grade data", "means": "Data-informed support.", "prove": "Describe a data-based action." },
+    { "phrase": "Wisconsin school counselor license or eligibility", "means": "Credential.", "prove": "State it." }
+  ],
+  "candidate": {
+    "name": "Theodora",
+    "background": "Theodora has three years of experience as a school counselor at a high school in Minnesota.",
+    "facts": [
+      "Held a master's degree in school counseling and a Minnesota school counselor license, with Wisconsin license application in progress",
+      "Managed a caseload of about 350 students in grades 11 and 12, including schedules and graduation checks",
+      "Ran two small groups a semester on test anxiety and on transitions after graduation",
+      "Led three FAFSA nights a year with about 40 families each",
+      "Reviewed attendance and grades every quarter and met with about 30 students who were falling behind",
+      "Used PowerSchool and Naviance and followed the ASCA National Model for her annual program plan",
+      "Took part in the school's crisis response team"
+    ]
+  },
+  "before": {
+    "summary": "Compassionate school counselor with three years of experience supporting students academically and emotionally. Dedicated to student success.",
+    "bullets": [
+      "Provided counseling and academic advising",
+      "Led college readiness events",
+      "Monitored student progress",
+      "Collaborated with staff and families"
+    ],
+    "skills": ["Individual counseling", "Group counseling", "College counseling", "FAFSA", "PowerSchool", "Naviance", "ASCA National Model", "Crisis response", "Scheduling"]
+  },
+  "after": {
+    "summary": "[[School counselor]] with a master's degree and three years of high school experience, managing a [[caseload]] of about 350 students. Minnesota license, with a Wisconsin application in progress, using the [[ASCA National Model]].",
+    "bullets": [
+      {
+        "text": "Managed a [[caseload]] of about 350 students in grades 11 and 12, including schedules and [[graduation planning]]",
+        "why": "Matches the caseload scale and the scheduling responsibility."
+      },
+      {
+        "text": "Ran two [[small group]] sessions a semester on test anxiety and on transitions after graduation",
+        "why": "Mirrors the small group counseling responsibility with topics."
+      },
+      {
+        "text": "Led three [[FAFSA]] nights a year with about 40 families each, and met with about 30 students each quarter after reviewing [[attendance]] and grade data",
+        "why": "Covers college readiness work and data-informed support."
+      },
+      {
+        "text": "Used [[PowerSchool]] and [[Naviance]], followed the [[ASCA National Model]] for the annual program plan, and served on the crisis response team",
+        "why": "Names the systems and framework and the crisis response expectation."
+      }
+    ],
+    "skills": ["Individual counseling", "Group counseling", "College counseling", "FAFSA", "PowerSchool", "Naviance", "ASCA National Model", "Crisis response", "Graduation planning"]
+  },
+  "tips": [
+    {
+      "title": "Put your license status first",
+      "body": "Licensure decides eligibility. State your degree, your license state and your application status in the top lines, with dates. If you are applying for a license in a new state, say so and give the timeline. A principal can then decide quickly whether your timing works, and your application can proceed."
+    },
+    {
+      "title": "State your caseload and grade levels",
+      "body": "A caseload of 350 students in grades 11 and 12 is different from 250 in grades 9 and 10. State both the number and the grades. If the posting names a caseload, compare honestly. This shows a principal that you know the scale and the developmental stage of the students you would serve."
+    },
+    {
+      "title": "Describe groups and workshops with specifics",
+      "body": "Name the topics of your groups and the number of sessions. For events like FAFSA nights, give the number you led and the attendance. Keep the details general to protect privacy. Specific programs show that you plan, deliver and track, which a hiring team connects to the ASCA model."
+    },
+    {
+      "title": "Use data in your examples",
+      "body": "Counselors who use attendance, grades and survey data are valued. Describe one example, such as reviewing quarterly grades and meeting with students who were falling behind. State the number, and if you can, the outcome. Honest figures with context are stronger than claims of improved outcomes without evidence."
+    },
+    {
+      "title": "Name the tools and the framework",
+      "body": "PowerSchool, Naviance and other tools appear in postings. Name what you have used and for what, such as graduation checks or college applications. State that you followed the ASCA National Model if you did. Matching terms shows that you are ready to contribute without extensive onboarding."
+    }
+  ],
+  "mistakes": [
+    {
+      "title": "Writing about caring instead of programs",
+      "body": "Show programs, numbers and outcomes."
+    },
+    {
+      "title": "Naming students or families",
+      "body": "Confidentiality matters in every example."
+    },
+    {
+      "title": "Omitting grade levels",
+      "body": "Elementary, middle and high school counseling differ."
+    }
+  ],
+  "keywords": {
+    "Counseling": ["individual counseling", "small group counseling", "crisis response", "social-emotional learning", "ASCA National Model"],
+    "Academic and college": ["graduation planning", "FAFSA", "college applications", "career readiness", "scheduling"],
+    "Tools and data": ["PowerSchool", "Naviance", "attendance data", "caseload", "family communication"]
+  },
+  "faq": [
+    {
+      "q": "Do I need a master's degree to be a school counselor?",
+      "a": "Yes, in most states. A master's in school counseling and a state license are standard. If you are completing your degree, state the date and your internship hours. List your license with the state and the year."
+    },
+    {
+      "q": "How do I move from teaching to counseling?",
+      "a": "Highlight your relationships with students and families, any advising or mentoring you did, and your counseling training. State your degree and internship experience. Be honest about your title, and show the programs or groups you have led."
+    },
+    {
+      "q": "Should I mention my internship?",
+      "a": "Yes, if you are new. Describe the grade levels, the caseload, the groups and the supervision, with hours. Treat it like a job and highlight what you did independently. Mention your supervisor as a reference if appropriate."
+    }
+  ]
+}

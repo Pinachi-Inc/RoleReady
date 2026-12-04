@@ -1,0 +1,140 @@
+{
+  "slug": "social-worker",
+  "role": "Social Worker",
+  "roleLower": "social worker",
+  "article": "a",
+  "family": "education",
+  "updated": "2026-12-05",
+  "metaDescription": "See how to tailor a social worker resume to a job description, with a sample case management posting, a before and after example and keywords to use.",
+  "intro": [
+    "Social work postings are specific about the population, the license level and the kind of casework. A hiring supervisor reading your resume wants to see your degree and license, your caseload, the clients you served and the documentation systems you used. General statements about advocating for clients do not show how you work.",
+    "This guide uses a sample posting for a medical social worker at a community hospital, and a fictional candidate named Rosalind. Her generic resume lists duties. The tailored version names her license, her caseload and her discharge planning work, drawn only from what she actually did."
+  ],
+  "posting": {
+    "title": "Medical Social Worker, Inpatient",
+    "company": "Brookhollow Medical Center",
+    "location": "Portland, OR",
+    "summary": "Brookhollow is a 220-bed community hospital. The social worker supports patients and families during hospital stays, completes psychosocial assessments and plans safe discharges.",
+    "responsibilities": [
+      "Complete psychosocial assessments for patients on assigned units",
+      "Coordinate discharge planning with case managers, nurses and community agencies",
+      "Provide supportive counseling and crisis intervention to patients and families",
+      "Connect patients to resources such as housing, transportation and home health",
+      "Document in Epic and take part in interdisciplinary rounds"
+    ],
+    "requirements": [
+      "Master of Social Work degree",
+      "LCSW or eligibility for licensure in Oregon",
+      "One or more years of experience in a medical or hospital setting",
+      "Knowledge of community resources and discharge planning",
+      "Strong documentation and communication skills"
+    ]
+  },
+  "signals": [
+    { "phrase": "psychosocial assessments", "means": "Core clinical task.", "prove": "State how many." },
+    { "phrase": "discharge planning", "means": "Central responsibility.", "prove": "Describe your role." },
+    { "phrase": "crisis intervention", "means": "Direct support in difficult moments.", "prove": "Give an example." },
+    { "phrase": "LCSW or eligibility for licensure in Oregon", "means": "A hard requirement.", "prove": "State your license." },
+    { "phrase": "interdisciplinary rounds", "means": "Team-based care.", "prove": "Mention rounds." },
+    { "phrase": "Epic", "means": "Documentation system.", "prove": "Name your system." }
+  ],
+  "candidate": {
+    "name": "Rosalind",
+    "background": "Rosalind has two years of experience as a hospital social worker in Washington state.",
+    "facts": [
+      "Holds an MSW and a Washington LICSW-associate license, with plans to apply for Oregon licensure",
+      "Completed about 8 psychosocial assessments a week on medical-surgical units",
+      "Coordinated discharge plans with case managers and nurses, including home health and skilled nursing placement",
+      "Gave supportive counseling and crisis intervention to patients and families after serious diagnoses",
+      "Connected patients to housing, transportation and food resources",
+      "Documented in Epic and attended daily interdisciplinary rounds"
+    ]
+  },
+  "before": {
+    "summary": "Empathetic social worker with two years of experience in hospital settings. Passionate advocate for vulnerable patients and families.",
+    "bullets": [
+      "Assessed patient needs and provided counseling",
+      "Coordinated discharge plans",
+      "Connected patients to community resources",
+      "Documented and collaborated with the care team"
+    ],
+    "skills": ["MSW", "Psychosocial assessments", "Discharge planning", "Crisis intervention", "Community resources", "Epic", "Interdisciplinary rounds", "Counseling", "Documentation"]
+  },
+  "after": {
+    "summary": "[[Social worker]] with an MSW and two years of hospital experience, completing about 8 [[psychosocial assessments]] a week on medical-surgical units. Washington associate license, with Oregon licensure planned.",
+    "bullets": [
+      {
+        "text": "Completed about 8 [[psychosocial assessments]] a week for patients on medical-surgical units",
+        "why": "Matches the assessment responsibility with a weekly volume."
+      },
+      {
+        "text": "Coordinated [[discharge planning]] with case managers and nurses, including home health and skilled nursing placement",
+        "why": "Mirrors the discharge planning responsibility with real tasks."
+      },
+      {
+        "text": "Gave supportive counseling and [[crisis intervention]] to patients and families after serious diagnoses, and connected patients to housing, transportation and food [[resources]]",
+        "why": "Covers counseling, crisis support and resource connection."
+      },
+      {
+        "text": "Documented in [[Epic]] and attended daily [[interdisciplinary rounds]]",
+        "why": "Names the system and the team rounds the posting mentions."
+      }
+    ],
+    "skills": ["MSW", "Psychosocial assessments", "Discharge planning", "Crisis intervention", "Community resources", "Epic", "Interdisciplinary rounds", "Supportive counseling"]
+  },
+  "tips": [
+    {
+      "title": "State your license and eligibility clearly",
+      "body": "Social work postings depend on licensure, and rules vary by state. Put your degree and license type, state and status at the top. If you are eligible to apply in the new state, say so and give your plan and timeline. Do not list a license you do not hold, since supervisors verify it."
+    },
+    {
+      "title": "Name the setting and the population",
+      "body": "Hospital, school, child welfare and hospice work differ greatly. State your setting and the populations you served, such as adults with serious illness. If the posting names a unit, compare. A supervisor reads to find whether your experience matches the pace and the families you will serve."
+    },
+    {
+      "title": "Give assessment and discharge volumes",
+      "body": "Numbers such as assessments per week or the number of discharges you coordinated show your pace. Add the setting of the discharge, such as home health or skilled nursing. Keep client details out. A reasonable estimate is fine if you describe how you track it, and it helps a supervisor judge your readiness."
+    },
+    {
+      "title": "Describe crisis work professionally",
+      "body": "Crisis intervention is difficult to describe without sharing details. Use a general statement, such as providing supportive counseling to families after serious diagnoses. Mention training you have, such as trauma-informed care. It shows composure and skill while respecting confidentiality, which supervisors check for."
+    },
+    {
+      "title": "Show team and system knowledge",
+      "body": "Medical social workers work within a team. Mention interdisciplinary rounds, your collaboration with case managers and nurses, and the records system you used, such as Epic. Familiarity with the setting's workflows shortens the learning curve, and the posting names these as responsibilities."
+    }
+  ],
+  "mistakes": [
+    {
+      "title": "Using client stories with details",
+      "body": "Keep examples general and protect confidentiality. Hiring supervisors notice when an example reveals too much, and they read it as a sign of how you would handle patient information on the job."
+    },
+    {
+      "title": "Writing advocate instead of describing work",
+      "body": "Show what you coordinated and delivered."
+    },
+    {
+      "title": "Leaving out license status",
+      "body": "It is a hiring requirement in most roles."
+    }
+  ],
+  "keywords": {
+    "Clinical": ["psychosocial assessments", "crisis intervention", "supportive counseling", "trauma-informed care", "safety planning"],
+    "Coordination": ["discharge planning", "community resources", "interdisciplinary rounds", "case management", "home health"],
+    "Credentials": ["MSW", "LCSW", "Epic", "state license", "documentation"]
+  },
+  "faq": [
+    {
+      "q": "How do I list a license from another state?",
+      "a": "State the license type, the state and the number or status. Add a line about your plan to apply for licensure in the new state, with a timeline if you can. Check the new state's licensing board for reciprocity rules and required exams before you apply, so that what you write about your eligibility is accurate and a hiring supervisor can rely on it."
+    },
+    {
+      "q": "Do I need to list my field placement?",
+      "a": "If you are new, yes. Describe the setting, the population, the tasks and the supervision, with hours. Treat it as experience and highlight the work you did independently, such as assessments you completed or groups you ran. A field supervisor can often serve as a reference, and a hiring team will usually welcome a name they can call."
+    },
+    {
+      "q": "How can I show impact without sharing client information?",
+      "a": "Use counts and general outcomes, such as the number of discharges coordinated or families connected to resources each month. Describe programs you built and procedures you improved, and say how you knew they worked. Avoid any detail that could identify a person, including rare diagnoses, small towns or dates."
+    }
+  ]
+}

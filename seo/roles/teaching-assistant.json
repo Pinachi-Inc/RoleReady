@@ -1,0 +1,140 @@
+{
+  "slug": "teaching-assistant",
+  "role": "Teaching Assistant",
+  "roleLower": "teaching assistant",
+  "article": "a",
+  "family": "education",
+  "updated": "2026-12-05",
+  "metaDescription": "See how to tailor a teaching assistant resume to a job description, with a sample elementary posting, a before and after example and keywords to use.",
+  "intro": [
+    "Teaching assistant postings differ by school and by student need. A general classroom aide, a special education paraprofessional and an instructional assistant for reading groups are different jobs. A principal reading your resume wants to see the grade levels you supported, the kind of students, and the tasks you did, along with any certifications or required credits.",
+    "This guide uses a sample posting for an instructional assistant in an elementary special education classroom, and a fictional candidate named Marguerite. Her generic resume lists duties. The tailored version names her grades, her student supports and her training, drawn only from what she actually did."
+  ],
+  "posting": {
+    "title": "Instructional Assistant, Elementary Special Education",
+    "company": "Hawthorne Elementary School District",
+    "location": "Sacramento, CA",
+    "summary": "Hawthorne serves about 600 students in kindergarten through fifth grade. Instructional assistants support students with learning differences in small groups and in general education classrooms, under the direction of a special education teacher.",
+    "responsibilities": [
+      "Work with small groups in reading and math using lesson plans from the teacher",
+      "Support students with IEPs, following accommodations and behavior plans",
+      "Help with transitions, recess and lunch supervision",
+      "Record data on student progress and share it with the teacher",
+      "Communicate respectfully with families and staff"
+    ],
+    "requirements": [
+      "High school diploma and 48 college units or a passing score on a state paraprofessional assessment",
+      "Experience working with elementary students, including students with special needs",
+      "Training in behavior support or de-escalation preferred",
+      "Ability to follow teacher direction and keep student information confidential",
+      "Patience and clear communication"
+    ]
+  },
+  "signals": [
+    { "phrase": "small groups in reading and math", "means": "Instructional support is central.", "prove": "State the group size and subjects." },
+    { "phrase": "students with IEPs", "means": "Special education experience.", "prove": "Describe the supports you gave." },
+    { "phrase": "behavior plans", "means": "Consistency with plans.", "prove": "Describe your role." },
+    { "phrase": "Record data on student progress", "means": "Data collection.", "prove": "State what you tracked." },
+    { "phrase": "48 college units or a passing score", "means": "A hiring requirement.", "prove": "State your qualification." },
+    { "phrase": "de-escalation", "means": "Behavior training.", "prove": "List training." }
+  ],
+  "candidate": {
+    "name": "Marguerite",
+    "background": "Marguerite has two years of experience as a classroom aide in a first and second grade classroom.",
+    "facts": [
+      "Led reading groups of four to five students in first and second grade, using the teacher's plans",
+      "Supported three students with IEPs by following their accommodations and behavior plans",
+      "Helped with transitions, recess and lunch supervision",
+      "Recorded reading data every week and gave it to the teacher",
+      "Completed 60 college units and a nonviolent crisis intervention training",
+      "Sent home positive notes to families under the teacher's direction"
+    ]
+  },
+  "before": {
+    "summary": "Caring and patient teaching assistant with two years of experience supporting young learners. Passionate about helping every child succeed.",
+    "bullets": [
+      "Assisted the teacher with classroom activities",
+      "Worked with students who needed extra help",
+      "Supervised students during recess and lunch",
+      "Helped keep records and communicate with families"
+    ],
+    "skills": ["Small group instruction", "Student support", "Behavior plans", "Data collection", "Crisis intervention training", "Classroom support", "Communication", "Patience"]
+  },
+  "after": {
+    "summary": "[[Instructional assistant]] with two years supporting first and second grade students, leading [[small groups]] in reading and supporting three students with [[IEPs]]. 60 college units and crisis intervention training.",
+    "bullets": [
+      {
+        "text": "Led reading [[small groups]] of four to five students in first and second grade, using the teacher's lesson plans",
+        "why": "Matches the small group responsibility with group size and the teacher's plans."
+      },
+      {
+        "text": "Supported three students with [[IEPs]] by following their accommodations and [[behavior plans]]",
+        "why": "Mirrors the IEP and behavior plan responsibility."
+      },
+      {
+        "text": "Recorded weekly reading [[data]] on student progress and gave it to the teacher, and helped with transitions, recess and lunch supervision",
+        "why": "Covers data recording and supervision tasks."
+      },
+      {
+        "text": "Completed 60 college units and a nonviolent crisis [[de-escalation]] training, and sent home positive notes to families under the teacher's direction",
+        "why": "Meets the units requirement and the training preference."
+      }
+    ],
+    "skills": ["Small group instruction", "IEP supports", "Behavior plans", "Data collection", "Crisis intervention training", "60 college units", "Family communication", "Recess supervision"]
+  },
+  "tips": [
+    {
+      "title": "Show you meet the qualification",
+      "body": "Districts often require a specific number of college units or an assessment. State yours near the top, such as 60 college units or a passing score and the date. A clear statement saves the screener time and moves your application forward. If you are still working toward it, say when you will complete it."
+    },
+    {
+      "title": "Name the grades and group sizes",
+      "body": "Working with kindergarten students is different from fifth grade. State the grades you supported and the sizes of groups you led. If you worked in a special education setting, name it. Specifics help a principal match you to a classroom, and they show that you know what the job involves."
+    },
+    {
+      "title": "Describe how you followed plans",
+      "body": "Assistants succeed by following the teacher's plans and each student's supports. Mention IEP accommodations and behavior plans you used, in general terms and without naming students. It shows that you understand your role and respect confidentiality, which hiring teams look for in a person who works closely with sensitive information."
+    },
+    {
+      "title": "Include data and communication tasks",
+      "body": "Recording progress data helps teachers adjust instruction. If you tracked reading levels or behavior data, say what and how often. Mention any family communication you did under the teacher's direction. A small, accurate detail tells a principal that you take responsibility for your tasks and support the team."
+    },
+    {
+      "title": "List relevant training",
+      "body": "Crisis intervention, first aid, CPR and reading intervention programs are valuable. List the ones you completed with years. If you used a specific program, such as a phonics curriculum, name it. A short list of relevant training shows commitment and fits the posting's preference for behavior support."
+    }
+  ],
+  "mistakes": [
+    {
+      "title": "Listing love of children as the headline",
+      "body": "Show it through your tasks, training and results."
+    },
+    {
+      "title": "Naming students or sharing details",
+      "body": "Keep student information confidential."
+    },
+    {
+      "title": "Skipping qualifications",
+      "body": "Units or assessments are often the first screen."
+    }
+  ],
+  "keywords": {
+    "Instruction": ["small group instruction", "reading groups", "math support", "lesson plans", "intervention"],
+    "Special education": ["IEP", "accommodations", "behavior plans", "de-escalation", "nonviolent crisis intervention"],
+    "Classroom": ["data collection", "recess supervision", "transitions", "family communication", "confidentiality"]
+  },
+  "faq": [
+    {
+      "q": "Do I need a degree to be a teaching assistant?",
+      "a": "Not always. Many districts require a certain number of college units or a passing score on an assessment. Check the posting and list how you qualify. If you plan to become a teacher, mention your studies, since many assistants move into teaching roles."
+    },
+    {
+      "q": "How do I show experience if I have only volunteered?",
+      "a": "Describe volunteer work as you would a job: the grades, the tasks, the hours and the training. Include references from teachers if you can. Honest detail about what you did is valuable, and districts often hire volunteers who know their schools."
+    },
+    {
+      "q": "What if I want to work with special education students?",
+      "a": "Highlight any experience supporting students with learning differences, training in behavior support and your patience in difficult moments. Be specific about the supports you gave. If you have not worked with IEPs, say so and describe your readiness to learn from the special education teacher."
+    }
+  ]
+}

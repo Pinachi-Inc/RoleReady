@@ -1,0 +1,140 @@
+{
+  "slug": "preschool-teacher",
+  "role": "Preschool Teacher",
+  "roleLower": "preschool teacher",
+  "article": "a",
+  "family": "education",
+  "updated": "2026-12-05",
+  "metaDescription": "See how to tailor a preschool teacher resume to a job description, with a sample center posting, a before and after example and early childhood keywords.",
+  "intro": [
+    "Preschool postings combine state licensing rules with a philosophy of learning. A director reading your resume wants to see your education credits, the ages you taught, class sizes, the curriculum you used and how you worked with families. Statements about loving children are universal, so they do not help a director choose.",
+    "This guide uses a sample posting for a lead teacher at a childcare center, and a fictional candidate named Annika. Her generic resume lists activities. The tailored version names her credentials, her classroom and her family communication, drawn only from what she actually did."
+  ],
+  "posting": {
+    "title": "Lead Preschool Teacher, Ages 3 to 4",
+    "company": "Little Fern Learning Center",
+    "location": "Boise, ID",
+    "summary": "Little Fern is a childcare center serving children from infancy to age five. The lead teacher plans and runs a classroom of 16 children with an assistant, using the Creative Curriculum.",
+    "responsibilities": [
+      "Plan daily lessons using the Creative Curriculum and learning centers",
+      "Observe children and complete developmental assessments in Teaching Strategies GOLD",
+      "Maintain safe, clean routines and the required child-to-teacher ratio",
+      "Communicate with families daily and hold two conferences a year",
+      "Lead and mentor an assistant teacher"
+    ],
+    "requirements": [
+      "Associate degree in early childhood education or 24 credits in child development",
+      "Two or more years of preschool teaching experience",
+      "Current CPR and first aid certification",
+      "Knowledge of state licensing requirements",
+      "Warm, positive approach to guiding behavior"
+    ]
+  },
+  "signals": [
+    { "phrase": "Creative Curriculum", "means": "They use a specific program.", "prove": "Name the curriculum you used." },
+    { "phrase": "developmental assessments in Teaching Strategies GOLD", "means": "Observation and documentation matter.", "prove": "Name your assessment tool." },
+    { "phrase": "classroom of 16 children", "means": "Class size.", "prove": "State your class size and ages." },
+    { "phrase": "24 credits in child development", "means": "A licensing requirement.", "prove": "State your credits." },
+    { "phrase": "CPR and first aid", "means": "Required certification.", "prove": "List with dates." },
+    { "phrase": "conferences", "means": "Family partnership.", "prove": "State how many." }
+  ],
+  "candidate": {
+    "name": "Annika",
+    "background": "Annika has three years of experience teaching three- and four-year-olds at a childcare center.",
+    "facts": [
+      "Taught a classroom of 15 children ages three and four with one assistant",
+      "Planned weekly lessons with learning centers using the Creative Curriculum",
+      "Completed observations and assessments in Teaching Strategies GOLD three times a year",
+      "Holds 30 credits in early childhood education and a current CPR and first aid certification",
+      "Held parent conferences twice a year and sent a daily note home",
+      "Showed the assistant teacher how to run circle time and transitions"
+    ]
+  },
+  "before": {
+    "summary": "Nurturing preschool teacher with three years of experience creating a loving and engaging environment for young children.",
+    "bullets": [
+      "Planned and led classroom activities",
+      "Observed children and tracked development",
+      "Communicated with parents",
+      "Maintained a safe classroom"
+    ],
+    "skills": ["Creative Curriculum", "Teaching Strategies GOLD", "Lesson planning", "Classroom management", "Parent communication", "CPR and first aid", "Early childhood education", "Guidance"]
+  },
+  "after": {
+    "summary": "[[Preschool teacher]] with three years teaching ages three and four in a class of 15, using the [[Creative Curriculum]]. 30 credits in early childhood education, and current [[CPR and first aid]].",
+    "bullets": [
+      {
+        "text": "Taught a classroom of 15 children ages three and four with one assistant, and planned weekly lessons with learning centers using the [[Creative Curriculum]]",
+        "why": "Matches the class size and curriculum named in the posting."
+      },
+      {
+        "text": "Completed observations and assessments in [[Teaching Strategies GOLD]] three times a year",
+        "why": "Mirrors the assessment responsibility with the same tool."
+      },
+      {
+        "text": "Held parent [[conferences]] twice a year and sent a daily note home",
+        "why": "Answers the family communication responsibility."
+      },
+      {
+        "text": "Showed the assistant teacher how to run circle time and transitions, and held 30 [[credits]] in early childhood education with current [[CPR and first aid]]",
+        "why": "Covers mentoring and the credential requirements."
+      }
+    ],
+    "skills": ["Creative Curriculum", "Teaching Strategies GOLD", "Lesson planning", "Learning centers", "Parent conferences", "Mentoring an assistant", "CPR and first aid", "30 credits in early childhood education"]
+  },
+  "tips": [
+    {
+      "title": "Put your credits and certifications at the top",
+      "body": "Licensing rules decide who a center can hire. State your degree or the number of early childhood credits, and your CPR and first aid dates, in the first lines. If you are finishing credits, give the date. A clear statement of eligibility helps a director move your resume to the next step."
+    },
+    {
+      "title": "Name your age group and class size",
+      "body": "Teaching toddlers and teaching four-year-olds are different jobs. State the ages, the number of children and the staffing, such as one assistant. If the posting names a ratio or class size, compare honestly. Specifics tell the director what you are used to and how you managed it."
+    },
+    {
+      "title": "Name your curriculum and assessment tool",
+      "body": "Creative Curriculum, HighScope and Teaching Strategies GOLD are common in centers. Name those you have used and how, such as weekly planning or three assessment periods a year. If you used a different one, say so and show how it compares. Matching tools reduce training time, which directors appreciate."
+    },
+    {
+      "title": "Show how you work with families",
+      "body": "Family partnership is central in early childhood. Mention daily notes, conferences, newsletters or apps you used, and how often. If you handled a difficult conversation well, a short mention with the outcome is helpful. Directors want teachers who communicate clearly and respectfully, and who keep families informed."
+    },
+    {
+      "title": "Include mentoring and routines",
+      "body": "Lead teachers guide assistants and keep routines safe. Describe how you trained or supported an assistant, and how you kept ratios and routines in place. If you were responsible for licensing checks or safety audits, say so. These details show leadership beyond activities and fit the posting's lead role."
+    }
+  ],
+  "mistakes": [
+    {
+      "title": "Listing activities without learning goals",
+      "body": "Say what the activities taught or measured."
+    },
+    {
+      "title": "Omitting credits",
+      "body": "Directors need them to meet licensing rules."
+    },
+    {
+      "title": "Leaving out ages",
+      "body": "State the ages you taught."
+    }
+  ],
+  "keywords": {
+    "Curriculum": ["Creative Curriculum", "learning centers", "lesson planning", "circle time", "emergent curriculum"],
+    "Assessment and families": ["Teaching Strategies GOLD", "developmental assessments", "parent conferences", "daily notes", "family partnership"],
+    "Safety and credentials": ["CPR and first aid", "child-to-teacher ratio", "early childhood education credits", "licensing", "guidance"]
+  },
+  "faq": [
+    {
+      "q": "Do I need a degree to teach preschool?",
+      "a": "It depends on the state and the program. Many centers accept an associate degree or a set number of early childhood credits, and some programs require a bachelor's degree. Check the posting and the state rules, and list your credentials plainly."
+    },
+    {
+      "q": "How do I show experience from a nanny or babysitting job?",
+      "a": "Describe the ages, the routines, the activities and any training you completed. Include references from families if they agree to be contacted. Be honest that it was a home setting, and show your understanding of group care, such as safety, ratios and transitions between activities, through training, classes or time spent volunteering in a classroom."
+    },
+    {
+      "q": "Should I include my teaching philosophy?",
+      "a": "A one-line summary is fine, tied to what you do, such as play-based learning with learning centers. Longer statements usually belong in a cover letter or an interview. Let your bullets show your approach."
+    }
+  ]
+}
