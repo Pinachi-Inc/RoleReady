@@ -1,0 +1,140 @@
+{
+  "slug": "bank-teller",
+  "role": "Bank Teller",
+  "roleLower": "bank teller",
+  "article": "a",
+  "family": "finance",
+  "updated": "2026-12-05",
+  "metaDescription": "See how to tailor a bank teller resume to a job description, with a sample credit union posting, a before and after example and keywords to use.",
+  "intro": [
+    "Teller postings are for jobs where trust and accuracy come first. The branch manager reading your resume wants to know how much cash you handled, how accurate your drawer was, which transactions you processed and whether you referred customers to other products. General statements about customer service do not answer those questions.",
+    "This guide uses a sample posting for a teller at a community credit union, and a fictional candidate named Valentina. Her generic resume lists duties. The tailored version names her transaction volume, drawer accuracy and referral numbers, drawn only from what she actually did."
+  ],
+  "posting": {
+    "title": "Teller, Community Credit Union",
+    "company": "Prairieland Credit Union",
+    "location": "Des Moines, IA",
+    "summary": "Prairieland is a member-owned credit union with six branches. Tellers serve members at the window and the drive-up, and help members find the right accounts and services.",
+    "responsibilities": [
+      "Process deposits, withdrawals, check cashing and loan payments",
+      "Balance a cash drawer of up to 10,000 dollars at the end of each shift",
+      "Verify identification and follow security and anti-fraud procedures",
+      "Refer members to loan officers and member service for products that fit their needs",
+      "Handle about 60 member transactions a day, in person and at the drive-up"
+    ],
+    "requirements": [
+      "High school diploma or equivalent",
+      "Six months or more of cash handling or customer service experience",
+      "Accuracy with numbers and attention to detail",
+      "Ability to follow compliance procedures",
+      "Friendly, professional manner with members"
+    ]
+  },
+  "signals": [
+    { "phrase": "cash drawer of up to 10,000 dollars", "means": "Trust and accuracy are being screened.", "prove": "State the size of your drawer and your balancing record." },
+    { "phrase": "about 60 member transactions a day", "means": "Volume and speed matter.", "prove": "State daily transactions." },
+    { "phrase": "security and anti-fraud procedures", "means": "Compliance is a core duty.", "prove": "Describe how you followed procedures or caught an issue." },
+    { "phrase": "Refer members to loan officers", "means": "Referrals are a measured part of the job.", "prove": "Give referral numbers." },
+    { "phrase": "drive-up", "means": "A specific service channel.", "prove": "Mention drive-up experience." },
+    { "phrase": "Six months or more of cash handling", "means": "Entry level, but experience counts.", "prove": "State your cash handling experience." }
+  ],
+  "candidate": {
+    "name": "Valentina",
+    "background": "Valentina has one year of experience as a cashier at a grocery store and has recently completed a teller training course.",
+    "facts": [
+      "Handled about 3,500 dollars in cash in a typical shift at the grocery store and balanced her drawer every day",
+      "Her drawer was off by more than a few dollars twice in a year",
+      "Processed about 120 transactions a shift, including check cashing and money orders",
+      "Checked identification for age-restricted sales and money orders, and reported a counterfeit bill to a manager",
+      "Referred customers to the in-store pharmacy and bank partner for services",
+      "Completed a 40-hour bank teller training course"
+    ]
+  },
+  "before": {
+    "summary": "Friendly and reliable cashier with one year of experience. Quick learner who enjoys helping customers.",
+    "bullets": [
+      "Operated cash register and handled transactions",
+      "Provided customer service",
+      "Followed store policies and procedures",
+      "Worked with team members"
+    ],
+    "skills": ["Cash handling", "Customer service", "Register", "Money orders", "Attention to detail", "Accuracy", "Communication", "Teller training course"]
+  },
+  "after": {
+    "summary": "Entry-level teller with one year of [[cash handling]] experience and [[customer service]] skills, plus a completed 40-hour teller course. Balanced a drawer of about 3,500 dollars daily and processed about 120 transactions a shift.",
+    "bullets": [
+      {
+        "text": "Handled about 3,500 dollars in cash in a typical shift and balanced a [[cash drawer]] every day, off by more than a few dollars only twice in a year",
+        "why": "Matches the drawer balancing responsibility with an honest record."
+      },
+      {
+        "text": "Processed about 120 [[transactions]] a shift, including check cashing and money orders",
+        "why": "Answers the transaction volume expectation and the check cashing task."
+      },
+      {
+        "text": "Verified identification for age-restricted sales and money orders, and reported a counterfeit bill to a manager, following [[security]] procedures",
+        "why": "Shows security and fraud awareness."
+      },
+      {
+        "text": "Gave [[customer service]] at the register, referred customers to the in-store pharmacy and bank partner, and completed a 40-hour bank teller training course",
+        "why": "Reflects referral experience and relevant training."
+      }
+    ],
+    "skills": ["Cash handling", "Customer service", "Check cashing", "Money orders", "ID verification", "Drawer balancing", "Accuracy", "Teller training course"]
+  },
+  "tips": [
+    {
+      "title": "Quantify cash and transactions",
+      "body": "Branch managers want to know you can handle responsibility. State the amount of cash you handled and the number of transactions per shift. If you had a drawer, say how often you balanced it and how accurate you were. Honest numbers give a clear picture even if your experience was in a store, not a bank."
+    },
+    {
+      "title": "Be honest about your drawer record",
+      "body": "Managers expect an occasional small difference. A statement that you balanced every day and rarely were off by more than a few dollars is believable. A claim of perfection is not. State the real record, and show that you understand why accuracy matters, since this is the first thing most branch managers check."
+    },
+    {
+      "title": "Show you follow procedures",
+      "body": "Compliance is central to banking. Describe a routine you followed, such as checking identification or reporting a counterfeit bill. A specific example proves more than saying you are trustworthy. If you completed training in anti-fraud or privacy, list it, since it is directly relevant to the posting."
+    },
+    {
+      "title": "Use related experience if you are new",
+      "body": "Cashier, retail and food service jobs involve cash and customers. Describe them in banking-friendly terms: cash handled, transactions, accuracy and procedures. Add any teller course or finance classes. Do not hide that your experience is from another setting. Show how it matches the posting's duties."
+    },
+    {
+      "title": "Show referral thinking",
+      "body": "Tellers are the first contact, and credit unions value referrals. If you referred customers or members to other services, say so and give any number. If you did not, describe a moment when you noticed a need and passed it to the right person. It shows service and sales awareness, in a way that is easy to believe."
+    }
+  ],
+  "mistakes": [
+    {
+      "title": "Writing trustworthy as a skill",
+      "body": "Show it with drawer records, procedures and training."
+    },
+    {
+      "title": "Not giving cash amounts",
+      "body": "A figure tells the manager the scale of your responsibility."
+    },
+    {
+      "title": "Overlooking drive-up or phone work",
+      "body": "Mention each channel you have served."
+    }
+  ],
+  "keywords": {
+    "Cash and transactions": ["cash handling", "deposits", "withdrawals", "check cashing", "money orders", "drawer balancing"],
+    "Compliance": ["ID verification", "fraud prevention", "BSA awareness", "privacy", "security procedures"],
+    "Service": ["member service", "referrals", "drive-up", "accuracy", "customer service"]
+  },
+  "faq": [
+    {
+      "q": "Can I become a teller without bank experience?",
+      "a": "Yes. Many tellers come from retail or food service. Use your cash handling, accuracy and customer service experience, and add any teller training. Be clear about the amount of cash and transactions you handled, so the manager can see how your experience compares."
+    },
+    {
+      "q": "Do banks run background checks?",
+      "a": "Most financial institutions do, including credit and criminal checks, as required by regulation. Be honest on your application. If you have questions about how your history might affect hiring, ask the recruiter directly rather than leaving gaps unexplained."
+    },
+    {
+      "q": "What should my summary say?",
+      "a": "One or two lines: your cash handling experience, your accuracy and any training. Avoid general phrases. Use numbers, such as daily transactions and cash handled, so the branch manager can see your fit quickly."
+    }
+  ]
+}

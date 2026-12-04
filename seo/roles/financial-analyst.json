@@ -1,0 +1,140 @@
+{
+  "slug": "financial-analyst",
+  "role": "Financial Analyst",
+  "roleLower": "financial analyst",
+  "article": "a",
+  "family": "finance",
+  "updated": "2026-12-05",
+  "metaDescription": "See how to tailor a financial analyst resume to a job description, with a sample FP&A posting, a before and after example and finance keywords to use.",
+  "intro": [
+    "Financial analyst postings range from budgeting and forecasting to investment analysis, and the reviewer reads for the one that matches theirs. They want to know the models you built, the size of the budgets you supported, the systems you used and the decisions your analysis changed. Phrases like strong analytical skills do not tell them.",
+    "This guide uses a sample FP&A posting at a mid-sized manufacturer, and a fictional candidate named Gareth. His generic resume lists tasks. The tailored version names his models, his budget sizes and his tools, drawn only from what he actually did."
+  ],
+  "posting": {
+    "title": "Financial Analyst, FP&A",
+    "company": "Ashgrove Manufacturing",
+    "location": "Cleveland, OH",
+    "summary": "Ashgrove makes industrial components in three plants. The financial analyst supports plant managers with budgets, monthly forecasts and variance reporting, and builds models for pricing and capital decisions.",
+    "responsibilities": [
+      "Prepare the annual budget and a monthly rolling forecast for two plants",
+      "Analyze budget to actual variances and explain drivers to plant managers",
+      "Build and maintain financial models in Excel",
+      "Support pricing and capital project analysis",
+      "Prepare monthly management reports in Power BI"
+    ],
+    "requirements": [
+      "Bachelor's degree in finance, accounting or economics",
+      "Two or more years of FP&A or financial analysis experience",
+      "Advanced Excel and experience with a planning tool such as Adaptive",
+      "Experience with Power BI or Tableau",
+      "Ability to explain financial results to non-finance managers"
+    ]
+  },
+  "signals": [
+    { "phrase": "annual budget and a monthly rolling forecast", "means": "Planning cycles are the heart of the job.", "prove": "State the budget size and number of units you supported." },
+    { "phrase": "budget to actual variances", "means": "They need someone who explains numbers, not only reports them.", "prove": "Give one variance you explained and what it changed." },
+    { "phrase": "financial models in Excel", "means": "Modeling skill is tested.", "prove": "Name a model you built and what it decided." },
+    { "phrase": "pricing and capital project analysis", "means": "Decision support beyond reporting.", "prove": "Describe a pricing or investment analysis you completed." },
+    { "phrase": "Adaptive", "means": "A planning system they use.", "prove": "Name your planning tool." },
+    { "phrase": "non-finance managers", "means": "Communication matters.", "prove": "Mention who you presented to." }
+  ],
+  "candidate": {
+    "name": "Gareth",
+    "background": "Gareth has three years of financial analysis experience at a packaging company.",
+    "facts": [
+      "Built the annual budget and a monthly forecast for one plant with about 38 million dollars in revenue",
+      "Explained budget to actual variances to the plant manager each month and found a freight cost overrun that changed a shipping contract",
+      "Built a pricing model in Excel for a new product line",
+      "Analyzed a 1.2 million dollar equipment purchase using payback and net present value",
+      "Used Anaplan for planning and built monthly reports in Power BI",
+      "Presented results to plant and operations managers"
+    ]
+  },
+  "before": {
+    "summary": "Analytical finance professional with three years of experience in budgeting and forecasting. Strong Excel skills and attention to detail.",
+    "bullets": [
+      "Prepared budgets and forecasts",
+      "Analyzed variances and prepared reports",
+      "Created financial models",
+      "Supported business decisions with analysis"
+    ],
+    "skills": ["Budgeting", "Forecasting", "Variance analysis", "Excel", "Power BI", "Anaplan", "Financial modeling", "NPV", "Presentations"]
+  },
+  "after": {
+    "summary": "[[Financial analyst]] with three years of experience building the [[annual budget]] and [[monthly forecast]] for a 38 million dollar plant. Builds [[financial models]] in Excel and reports in [[Power BI]].",
+    "bullets": [
+      {
+        "text": "Built the [[annual budget]] and a [[monthly forecast]] for a plant with about 38 million dollars in revenue, using Anaplan",
+        "why": "Matches the planning responsibility, with scale and the planning tool."
+      },
+      {
+        "text": "Explained [[variances]] to the plant manager each month and found a freight cost overrun that changed a shipping contract",
+        "why": "Answers the variance responsibility with a decision it changed."
+      },
+      {
+        "text": "Built a [[pricing]] model in Excel for a new product line and completed [[capital project analysis]] on a 1.2 million dollar equipment purchase using payback and net present value",
+        "why": "Covers modeling, pricing and capital project analysis."
+      },
+      {
+        "text": "Built monthly management reports in [[Power BI]] and presented results to plant and operations managers",
+        "why": "Mirrors the reporting responsibility and the audience."
+      }
+    ],
+    "skills": ["Budgeting", "Forecasting", "Variance analysis", "Excel", "Power BI", "Anaplan", "Financial modeling", "NPV", "Pricing analysis"]
+  },
+  "tips": [
+    {
+      "title": "State the size of what you planned",
+      "body": "A budget for a 38 million dollar plant is a different job from a 400 million dollar division. Give the revenue or spend you planned and the number of units. If the posting names two plants, compare honestly. Scale helps the reader decide whether you can step in, and it helps you avoid being misjudged."
+    },
+    {
+      "title": "Show a variance that changed something",
+      "body": "Anyone can report that costs were over budget. The value is in explaining why and what happened next. Pick one story, such as a freight overrun that led to a contract change, and give the result. Keep the details general enough to protect your employer, and specific enough to show your thinking."
+    },
+    {
+      "title": "Describe models by the decision they supported",
+      "body": "Model means little without a purpose. Say that you built a pricing model for a product line or a payback analysis for a purchase, and the size of the decision. Name the technique, such as net present value. If you can share the outcome, such as the project being approved, include it."
+    },
+    {
+      "title": "Name your planning and reporting tools",
+      "body": "Adaptive, Anaplan, Hyperion and Excel-based planning feel similar to analysts but are different to hiring managers. Use the posting's tool if you know it, or a comparable one and say so. Name your reporting tool too, such as Power BI, with an example of a report people used."
+    },
+    {
+      "title": "Show you can talk to non-finance people",
+      "body": "FP&A analysts work with operations leaders who care about the business, not formulas. State who you presented to and one thing you did to make numbers understandable, such as a simple monthly summary. It matches the posting's requirement and shows that you will be an asset to plant managers."
+    }
+  ],
+  "mistakes": [
+    {
+      "title": "Writing analytical as a skill",
+      "body": "Show it with a variance you traced or a model you built."
+    },
+    {
+      "title": "Describing reports without audience",
+      "body": "State who used them and what they decided."
+    },
+    {
+      "title": "Overstating modeling depth",
+      "body": "Describe the models you actually built, and be ready to walk through them."
+    }
+  ],
+  "keywords": {
+    "Planning": ["annual budget", "rolling forecast", "variance analysis", "headcount planning", "capital planning", "FP&A"],
+    "Analysis": ["financial modeling", "net present value", "payback", "pricing analysis", "sensitivity analysis"],
+    "Tools": ["Excel", "Power BI", "Adaptive", "Anaplan", "Tableau", "SQL"]
+  },
+  "faq": [
+    {
+      "q": "Do I need a CFA or MBA to be a financial analyst?",
+      "a": "Not for most FP&A roles. The posting will say if a credential is required. If you are working toward a CFA or CMA, list your progress honestly. Real modeling and planning experience usually matters more at this level."
+    },
+    {
+      "q": "How do I move from accounting to financial analysis?",
+      "a": "Emphasize forecasting, variance work and any modeling you did, using the posting's terms. Show that you can explain results to non-finance managers. Be honest about your title, and add training in the tools it names."
+    },
+    {
+      "q": "Which Excel skills should I highlight?",
+      "a": "Name the functions and tools you use daily, such as pivot tables, lookups, scenario analysis and data tables, and link them to a model you built. Avoid listing features you cannot demonstrate in a test."
+    }
+  ]
+}
