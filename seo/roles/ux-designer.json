@@ -1,0 +1,140 @@
+{
+  "slug": "ux-designer",
+  "role": "UX Designer",
+  "roleLower": "UX designer",
+  "article": "a",
+  "family": "product-design",
+  "updated": "2026-12-05",
+  "metaDescription": "See how to tailor a UX designer resume to a job description, with a sample posting, a before and after example and the keywords design teams look for.",
+  "intro": [
+    "UX design postings ask for research, interaction design and visual polish at once, but each team leans on one of them. A hiring manager scanning your resume wants to know the kind of product you designed, the problem you solved, and how you knew the design worked. A list of design tools and a link to a portfolio is not enough on its own.",
+    "This guide uses a sample posting for a UX designer on a mobile banking app for credit unions, and a fictional designer named Sofia. Her generic resume lists deliverables. The tailored version names the research she ran, the flows she changed and the results, taken only from what she actually did."
+  ],
+  "posting": {
+    "title": "UX Designer, Mobile Banking",
+    "company": "Alderwood Credit Tools",
+    "location": "Remote, US",
+    "summary": "Alderwood builds a mobile app that member-owned credit unions offer to their customers. The UX designer owns flows from research through handoff, working with product managers and engineers.",
+    "responsibilities": [
+      "Run usability tests and customer interviews to find problems in key flows",
+      "Create wireframes, prototypes and user flows in Figma",
+      "Maintain components in our design system",
+      "Write annotations and hand off designs to engineers",
+      "Measure the impact of design changes with analytics and test results"
+    ],
+    "requirements": [
+      "Three or more years of UX or product design experience",
+      "A portfolio with case studies that show process and results",
+      "Strong skills in Figma and prototyping",
+      "Experience designing for mobile apps",
+      "Knowledge of accessibility standards"
+    ]
+  },
+  "signals": [
+    { "phrase": "usability tests and customer interviews", "means": "Design decisions here start from evidence.", "prove": "State how many sessions you ran and one finding that changed a design." },
+    { "phrase": "wireframes, prototypes and user flows in Figma", "means": "They want to see the working artifacts and the tool.", "prove": "Name Figma and the fidelity you produced, with a portfolio link." },
+    { "phrase": "design system", "means": "Consistency is valued, so contributions to shared components count.", "prove": "Describe components you built or updated and who used them." },
+    { "phrase": "hand off designs to engineers", "means": "You will work closely with developers.", "prove": "Mention annotations, specs or reviews with engineers." },
+    { "phrase": "Measure the impact", "means": "They expect outcomes, not only deliverables.", "prove": "Give one metric that moved after a design change." },
+    { "phrase": "accessibility standards", "means": "Banking apps must work for all customers.", "prove": "Name one accessibility check or fix, such as contrast or text size." }
+  ],
+  "candidate": {
+    "name": "Sofia",
+    "background": "Sofia has four years of experience designing for a personal budgeting app and wants to work on a banking product.",
+    "facts": [
+      "Ran 14 usability sessions on the account setup flow and found that people stalled at the bank linking step",
+      "Redesigned the linking step with clearer instructions, and setup completion rose from 61 percent to 74 percent",
+      "Created wireframes and prototypes in Figma for iOS and Android",
+      "Added eight components to the team's design system, including form fields and error states",
+      "Wrote annotations and held weekly reviews with three engineers",
+      "Checked color contrast and text scaling on every new screen"
+    ]
+  },
+  "before": {
+    "summary": "Creative UX designer with four years of experience crafting user-centered experiences. Passionate about solving problems through design.",
+    "bullets": [
+      "Designed user interfaces for a mobile app",
+      "Conducted user research to inform design decisions",
+      "Collaborated with engineers and product managers",
+      "Maintained design system components"
+    ],
+    "skills": ["Figma", "Prototyping", "User research", "Wireframing", "Design systems", "Usability testing", "Mobile design", "Accessibility", "Collaboration"]
+  },
+  "after": {
+    "summary": "[[UX designer]] with four years of [[mobile]] app experience, from [[usability tests]] through [[Figma]] prototypes and [[design system]] components. Raised account setup completion from 61 to 74 percent.",
+    "bullets": [
+      {
+        "text": "Ran 14 [[usability tests]] on account setup and found that people stalled at the bank linking step",
+        "why": "Matches the research responsibility with a real count and finding."
+      },
+      {
+        "text": "Redesigned the linking step with clearer instructions, raising setup completion from 61 to 74 percent, and created [[wireframes]] and [[prototypes]] in [[Figma]] for iOS and Android",
+        "why": "Shows measured impact and the artifacts the posting names."
+      },
+      {
+        "text": "Added eight components to the [[design system]], including form fields and error states",
+        "why": "Answers the design system responsibility with a count."
+      },
+      {
+        "text": "Wrote annotations for engineers, held weekly reviews with three of them, and checked color contrast and text scaling for [[accessibility]] on every new screen",
+        "why": "Covers handoff and accessibility using real routines."
+      }
+    ],
+    "skills": ["Figma", "Prototyping", "Usability testing", "Wireframing", "Design systems", "Mobile design", "Accessibility checks", "Design annotations", "User research"]
+  },
+  "tips": [
+    {
+      "title": "Lead with the problem, not the screens",
+      "body": "A strong UX bullet starts with what was wrong and ends with what changed. People stalled at the linking step, so we simplified it, and completion rose. That order shows research, design and measurement in one line. A resume that lists screens designed leaves the reader to guess whether any of them helped anyone."
+    },
+    {
+      "title": "Say how many people you tested with",
+      "body": "Research claims need a number. Give the count of sessions or interviews and who the participants were. Small samples are normal in usability work, and they are fine when you describe them accurately. If you worked with a researcher, say what you did yourself, such as planning tasks or running sessions."
+    },
+    {
+      "title": "Make the portfolio link carry the process",
+      "body": "The resume gets you the portfolio click, and the portfolio gets you the interview. Link directly to two case studies close to the posting's product type, not a general homepage. Make sure each shows the problem, your role, the process and the result. If your best work is under an agreement, describe what you can share."
+    },
+    {
+      "title": "Be specific about platform and constraints",
+      "body": "Mobile banking has different constraints from a marketing site: small screens, security steps, regulated language. If you designed for a similar setting, say so. Mention iOS and Android conventions if you used them, and any limits you worked within. A designer who names the constraints sounds like someone who has shipped."
+    },
+    {
+      "title": "Show your relationship with engineering",
+      "body": "Handoff is where designs often go wrong. Describe one practice that worked, such as annotated specs, weekly reviews or a shared component library. Keep the claim modest and concrete. It tells the team you reduce rework and that engineers will enjoy working with you, which hiring managers weigh heavily."
+    }
+  ],
+  "mistakes": [
+    {
+      "title": "Listing deliverables without results",
+      "body": "Wireframes and prototypes are expected. Add what changed because of them."
+    },
+    {
+      "title": "Claiming sole credit for team work",
+      "body": "Say what you owned. Portfolio reviews often ask you to walk through your decisions."
+    },
+    {
+      "title": "Ignoring accessibility",
+      "body": "Mention at least one real check you ran. In regulated products it is expected."
+    }
+  ],
+  "keywords": {
+    "Research": ["usability testing", "customer interviews", "user flows", "journey mapping", "research synthesis"],
+    "Design": ["Figma", "wireframes", "prototypes", "design system", "interaction design", "mobile design"],
+    "Delivery": ["design handoff", "annotations", "accessibility", "WCAG", "A/B testing", "design metrics"]
+  },
+  "faq": [
+    {
+      "q": "Does a UX designer resume need a portfolio?",
+      "a": "Almost always. The resume summarizes, and the portfolio proves. Include a direct link to two or three case studies that show process and results. If you are early in your career, include a course or personal project, and say plainly which projects were client or work projects and which were practice."
+    },
+    {
+      "q": "How do I show impact if I cannot share numbers?",
+      "a": "Describe the change in relative terms, such as setup completion improved by about a tenth, or use qualitative results from testing. You can say that the numbers are confidential and offer to discuss them. Do not make up figures. Process and reasoning still show in the way you explain your decisions."
+    },
+    {
+      "q": "Should UX and UI skills be listed separately?",
+      "a": "If the posting asks for both, show both in your bullets, such as research you ran and interface details you shaped. If it is mostly research and flows, put those first and keep visual work short. Match the weight of your resume to the weight of the posting."
+    }
+  ]
+}
