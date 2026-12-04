@@ -1,0 +1,140 @@
+{
+  "slug": "pharmacy-technician",
+  "role": "Pharmacy Technician",
+  "roleLower": "pharmacy technician",
+  "article": "a",
+  "family": "healthcare",
+  "updated": "2026-12-05",
+  "metaDescription": "See how to tailor a pharmacy technician resume to a job description, with a sample retail pharmacy posting, a before and after example and keywords.",
+  "intro": [
+    "Pharmacy technician postings depend heavily on the setting. A retail pharmacy wants speed, insurance knowledge and customer service, while a hospital wants sterile compounding and carts. A reviewer scans for your certification, state registration, the pharmacy software you used and the number of prescriptions you handled.",
+    "This guide uses a sample posting for a technician at a community pharmacy, and a fictional candidate named Terrence. His generic resume lists duties. The tailored version states his credential, his volumes and the systems he used, drawn only from what he actually did."
+  ],
+  "posting": {
+    "title": "Pharmacy Technician, Community Pharmacy",
+    "company": "Fairhaven Pharmacy",
+    "location": "Birmingham, AL",
+    "summary": "Fairhaven is an independent pharmacy serving about 300 prescriptions a day. The technician fills orders, processes insurance claims and supports the pharmacist at the counter and the drive-through.",
+    "responsibilities": [
+      "Fill and label 250 or more prescriptions a day accurately",
+      "Process insurance claims and resolve rejections",
+      "Enter prescriptions in PioneerRx and verify patient information",
+      "Manage inventory, orders and returns",
+      "Assist customers at the counter and answer phone calls"
+    ],
+    "requirements": [
+      "Active state pharmacy technician registration and PTCB certification",
+      "One or more years of pharmacy technician experience",
+      "Knowledge of insurance billing and third-party claims",
+      "Attention to detail and accuracy in filling prescriptions",
+      "Strong customer service skills"
+    ]
+  },
+  "signals": [
+    { "phrase": "250 or more prescriptions a day", "means": "Volume and accuracy are both being screened.", "prove": "State your daily prescription volume and any accuracy measure." },
+    { "phrase": "insurance claims and resolve rejections", "means": "Billing skill reduces delays at the counter.", "prove": "Describe rejections you resolved and the payers you worked with." },
+    { "phrase": "PioneerRx", "means": "They want someone fluent in the system.", "prove": "Name the pharmacy software you used." },
+    { "phrase": "state pharmacy technician registration and PTCB certification", "means": "Credentials are required before hire.", "prove": "List both with the state and year." },
+    { "phrase": "inventory, orders and returns", "means": "The technician helps run the stockroom.", "prove": "Mention ordering, receiving or returns you managed." },
+    { "phrase": "customer service", "means": "You are the first person patients see.", "prove": "Give a line about counter or phone volume and handling difficult situations." }
+  ],
+  "candidate": {
+    "name": "Terrence",
+    "background": "Terrence has two years of experience at a chain pharmacy and wants to work at an independent one.",
+    "facts": [
+      "Holds PTCB certification and an Alabama pharmacy technician registration",
+      "Filled and labeled about 280 prescriptions on a typical day",
+      "Entered prescriptions and checked patient information in Rx30",
+      "Processed insurance claims and resolved rejections such as refill-too-soon and prior authorization requests",
+      "Received the weekly wholesaler order and handled returns of expired stock",
+      "Worked the drive-through and answered phone calls"
+    ]
+  },
+  "before": {
+    "summary": "Dependable pharmacy technician with two years of experience in a fast-paced environment. Detail-oriented and committed to patient safety.",
+    "bullets": [
+      "Filled prescriptions accurately",
+      "Processed insurance and resolved issues",
+      "Managed pharmacy inventory",
+      "Provided customer service by phone and in person"
+    ],
+    "skills": ["Prescription filling", "Insurance billing", "Rx30", "Inventory management", "Customer service", "HIPAA", "Pharmacy math", "Data entry", "PTCB"]
+  },
+  "after": {
+    "summary": "[[Pharmacy technician]] with PTCB certification, an Alabama registration and two years of experience. Filled about 280 [[prescriptions]] on a typical day, processed [[insurance claims]] and entered orders in Rx30.",
+    "bullets": [
+      {
+        "text": "Filled and labeled about 280 [[prescriptions]] on a typical day",
+        "why": "Matches the volume the posting expects."
+      },
+      {
+        "text": "Processed [[insurance claims]] and resolved [[rejections]] such as refill-too-soon and prior authorization requests",
+        "why": "Mirrors the claims responsibility with real examples."
+      },
+      {
+        "text": "Entered prescriptions and checked patient information in Rx30, a pharmacy system comparable to [[PioneerRx]]",
+        "why": "Names his real software and connects it honestly."
+      },
+      {
+        "text": "Received the weekly wholesaler order, handled [[returns]] of expired stock and worked the counter and phones",
+        "why": "Covers inventory and customer service."
+      }
+    ],
+    "skills": ["Prescription filling", "Insurance billing", "Rx30", "Inventory management", "Customer service", "HIPAA", "Pharmacy math", "Drive-through service", "PTCB"]
+  },
+  "tips": [
+    {
+      "title": "Put your credential and registration first",
+      "body": "Pharmacies cannot hire technicians who lack the right registration. Give your PTCB or ExCPT certification, your state registration and the year. If you are in a state with different rules, say so. A reviewer who sees both in the first line can move you to the next step without reading further."
+    },
+    {
+      "title": "State your daily prescription volume",
+      "body": "A pharmacy filling 300 prescriptions a day needs someone who can keep pace safely. Give your typical volume, and mention accuracy measures if you have them, such as a double-check process or a low error rate. Do not guess at a figure. Your pharmacist can often confirm it, and an honest range works well."
+    },
+    {
+      "title": "Show you can resolve billing problems",
+      "body": "Insurance rejections slow the counter. Name the types you handled, such as refill-too-soon, prior authorization or incorrect plan information. Say how you resolved them, such as calling the plan or contacting the prescriber. A short specific line proves more than the phrase insurance billing, which every technician lists."
+    },
+    {
+      "title": "Name your pharmacy system",
+      "body": "PioneerRx, Rx30, QS/1 and Epic Willow differ in layout. Use the posting's system if you have it. If you used a different one, name it and say it is comparable, and show how fast you learned it. This reassures the pharmacist that training time will be short."
+    },
+    {
+      "title": "Show the setting you know",
+      "body": "Retail, hospital, long-term care and compounding pharmacies are different. State yours, and if you are moving between settings, highlight the shared skills, such as accuracy, calculations and communication. Do not claim sterile compounding or other specialty work you have not done, since credentials and training are checked."
+    }
+  ],
+  "mistakes": [
+    {
+      "title": "Omitting registration details",
+      "body": "State rules vary. Give your state, registration status and certification."
+    },
+    {
+      "title": "Not stating volume",
+      "body": "Without a number, a reader cannot tell if you are used to a busy counter."
+    },
+    {
+      "title": "Listing duties outside your scope",
+      "body": "Technicians cannot counsel patients or verify prescriptions. Describe only work you did within scope."
+    }
+  ],
+  "keywords": {
+    "Dispensing": ["prescription filling", "labeling", "pharmacy math", "drug interactions awareness", "inventory", "returns"],
+    "Billing and software": ["insurance claims", "rejections", "prior authorization", "PioneerRx", "Rx30", "third-party billing"],
+    "Credentials": ["PTCB", "ExCPT", "state registration", "HIPAA", "customer service"]
+  },
+  "faq": [
+    {
+      "q": "Do I need PTCB certification?",
+      "a": "Many states and employers require it or an equivalent, and the posting will say. If you are certified, list it with the year. If you are working toward it, state the exam date. Check your state board's rules for registration, which are separate from certification."
+    },
+    {
+      "q": "How do I move from retail to hospital pharmacy?",
+      "a": "Emphasize accuracy, calculations, inventory and any work with controlled substances or unit-dose carts. Add training you have in sterile compounding if you have it. Be honest about what is new, and show that you are certified and learn systems fast. Hospitals value reliability and attention to detail."
+    },
+    {
+      "q": "Should I include my pharmacy experience at a chain?",
+      "a": "Yes, and describe it by volume and tasks. Chain pharmacies have high volume and structured process, and that shows. If you are applying to an independent pharmacy, also highlight service, customer relationships and flexibility. Make sure the posting's own words appear where they are true."
+    }
+  ]
+}
