@@ -84,6 +84,11 @@ export const validateRole = (r, ctx = { families: [] }) => {
   for (const t of [...terms(a.summary), ...a.bullets.flatMap((x) => terms(x.text))]) {
     if (!posting.includes(t.toLowerCase())) w(`marked term "${t}" is not in the posting`);
   }
+  // Padding that exists only to get a posting term marked (e.g. "a tool similar to [[WebPT]]").
+  const PADDING = /(similar to|comparable to|equivalent to|range of|as a way to)\s+\[\[/i;
+  [['after.summary', a.summary], ...a.bullets.map((x, i) => [`after.bullets[${i}]`, x.text])].forEach(([where, t]) => {
+    if (PADDING.test(t)) w(`${where} pads a clause just to mark a posting term; put tool comparisons in "why" instead`);
+  });
   const text = contentText(r);
   const hits = bannedHits(text);
   if (hits.length) w(`banned phrase(s): ${hits.join(', ')}`);

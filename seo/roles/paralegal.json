@@ -65,7 +65,7 @@
     "summary": "[[Litigation paralegal]] with a paralegal certificate and three years supporting two attorneys on about 25 active matters. Drafted [[discovery]] requests, summarized [[deposition transcripts]] and e-filed in state and federal court.",
     "bullets": [
       {
-        "text": "Supported two attorneys on about 25 active commercial litigation matters, within the range of [[20 to 30 active matters]]",
+        "text": "Supported two attorneys on about 25 active commercial [[litigation]] matters",
         "why": "Matches the workload requirement with a real number."
       },
       {
@@ -77,8 +77,8 @@
         "why": "Covers summaries and filing."
       },
       {
-        "text": "Kept calendars and deadlines in MyCase, a case management tool similar to [[Clio]], and helped prepare two cases for trial",
-        "why": "Names her real tool and the trial preparation responsibility."
+        "text": "Kept [[calendars]] and deadlines in MyCase, and helped prepare two cases for trial",
+        "why": "Names her real tool. The posting names Clio; MyCase is the same kind of case management tool, and the bullet adds trial preparation."
       }
     ],
     "skills": ["Discovery", "Deposition summaries", "Relativity", "MyCase", "E-filing", "Motion practice", "Trial preparation", "Document review", "Paralegal certificate"]
