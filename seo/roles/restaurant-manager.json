@@ -31,12 +31,36 @@
     ]
   },
   "signals": [
-    { "phrase": "team of 45 hourly employees", "means": "Scale of leadership.", "prove": "State your team size." },
-    { "phrase": "labor cost at 28 percent and food cost at 30 percent", "means": "They hold managers to targets.", "prove": "State your labor and food cost results." },
-    { "phrase": "3.2 million dollars a year", "means": "Volume you can handle.", "prove": "State annual sales." },
-    { "phrase": "Hire, train and coach", "means": "People development.", "prove": "Mention turnover or promotions." },
-    { "phrase": "ServSafe Manager certification", "means": "Required credential.", "prove": "List with the date." },
-    { "phrase": "guest satisfaction scores", "means": "Reviews are tracked.", "prove": "State a rating." }
+    {
+      "phrase": "team of 45 hourly employees",
+      "means": "Scale of leadership.",
+      "prove": "State your team size."
+    },
+    {
+      "phrase": "labor cost at 28 percent and food cost at 30 percent",
+      "means": "They hold managers to targets.",
+      "prove": "State your labor and food cost results."
+    },
+    {
+      "phrase": "3.2 million dollars a year",
+      "means": "Volume you can handle.",
+      "prove": "State annual sales."
+    },
+    {
+      "phrase": "Hire, train and coach",
+      "means": "People development.",
+      "prove": "Mention turnover or promotions."
+    },
+    {
+      "phrase": "ServSafe Manager certification",
+      "means": "Required credential.",
+      "prove": "List with the date."
+    },
+    {
+      "phrase": "guest satisfaction scores",
+      "means": "Reviews are tracked.",
+      "prove": "State a rating."
+    }
   ],
   "candidate": {
     "name": "Francesca",
@@ -45,7 +69,7 @@
       "Led about 35 employees and three shift leads at a bistro doing roughly 2.4 million dollars a year",
       "Held labor cost near 29 percent and food cost near 31 percent of sales",
       "Wrote the weekly schedule and placed food orders twice a week, with a monthly inventory count",
-      "Hired and trained eight [[servers]] and [[cooks]] in a year, and promoted two servers to shift leads",
+      "Hired and trained eight servers and cooks in a year, and promoted two servers to shift leads",
       "Held a ServSafe Manager certification, renewed this year",
       "Raised the restaurant's rating on review sites from 4.1 to 4.4 stars"
     ]
@@ -58,7 +82,17 @@
       "Hired and trained team members",
       "Ensured food safety and guest satisfaction"
     ],
-    "skills": ["Leadership", "Labor cost control", "Food cost control", "Scheduling", "Inventory", "ServSafe", "POS systems", "Hiring", "Guest service"]
+    "skills": [
+      "Leadership",
+      "Labor cost control",
+      "Food cost control",
+      "Scheduling",
+      "Inventory",
+      "ServSafe",
+      "POS systems",
+      "Hiring",
+      "Guest service"
+    ]
   },
   "after": {
     "summary": "[[Restaurant manager]] with four years of experience, leading about 35 employees at a 2.4 million dollar bistro and holding [[labor cost]] near 29 percent and [[food cost]] near 31 percent. [[ServSafe Manager certification]] renewed this year.",
@@ -80,7 +114,17 @@
         "why": "Covers the certification and the guest score expectation."
       }
     ],
-    "skills": ["Leadership", "Labor cost control", "Food cost control", "Scheduling", "Inventory", "ServSafe Manager", "POS systems", "Hiring and training", "Guest reviews"]
+    "skills": [
+      "Leadership",
+      "Labor cost control",
+      "Food cost control",
+      "Scheduling",
+      "Inventory",
+      "ServSafe Manager",
+      "POS systems",
+      "Hiring and training",
+      "Guest reviews"
+    ]
   },
   "tips": [
     {
@@ -119,9 +163,30 @@
     }
   ],
   "keywords": {
-    "Financial": ["labor cost", "food cost", "sales growth", "inventory control", "budgeting", "P&L"],
-    "People": ["hiring", "training", "scheduling", "shift leads", "coaching", "turnover"],
-    "Standards": ["ServSafe Manager", "health and safety", "guest satisfaction", "POS", "Toast", "reviews"]
+    "Financial": [
+      "labor cost",
+      "food cost",
+      "sales growth",
+      "inventory control",
+      "budgeting",
+      "P&L"
+    ],
+    "People": [
+      "hiring",
+      "training",
+      "scheduling",
+      "shift leads",
+      "coaching",
+      "turnover"
+    ],
+    "Standards": [
+      "ServSafe Manager",
+      "health and safety",
+      "guest satisfaction",
+      "POS",
+      "Toast",
+      "reviews"
+    ]
   },
   "faq": [
     {

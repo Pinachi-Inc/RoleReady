@@ -1,0 +1,141 @@
+{
+  "slug": "paralegal",
+  "role": "Paralegal",
+  "roleLower": "paralegal",
+  "article": "a",
+  "family": "hr-admin",
+  "updated": "2026-12-05",
+  "metaDescription": "See how to tailor a paralegal resume to a job description, with a sample litigation posting, a before and after example and legal keywords to use.",
+  "intro": [
+    "Paralegal postings are specific about the practice area and the tasks, and attorneys read for them. A litigation firm wants discovery and trial preparation, a real estate practice wants closings, and a corporate team wants entity work. The reviewer looks for your practice area, your case volume, the software you used and your certification or degree.",
+    "This guide uses a sample posting for a litigation paralegal at a mid-sized firm, and a fictional candidate named Winifred. Her generic resume lists duties. The tailored version names her cases, her discovery work and her tools, drawn only from what she actually did."
+  ],
+  "posting": {
+    "title": "Litigation Paralegal",
+    "company": "Whitlock and Marsh LLP",
+    "location": "Atlanta, GA",
+    "summary": "Whitlock and Marsh is a 25-attorney firm handling commercial and employment disputes. The litigation paralegal supports three attorneys through discovery, motion practice and trial.",
+    "responsibilities": [
+      "Manage discovery, including drafting requests and responses and organizing document productions",
+      "Review and summarize documents and deposition transcripts",
+      "Prepare pleadings, motions and exhibits for filing in state and federal court",
+      "Maintain case calendars and deadlines in Clio",
+      "Assist attorneys with trial preparation and client communication"
+    ],
+    "requirements": [
+      "Paralegal certificate or bachelor's degree",
+      "Two or more years of litigation paralegal experience",
+      "Experience with e-discovery platforms and e-filing",
+      "Strong writing and organization skills",
+      "Ability to manage 20 to 30 active matters"
+    ]
+  },
+  "signals": [
+    { "phrase": "discovery, including drafting requests and responses", "means": "Core litigation task.", "prove": "State your discovery work." },
+    { "phrase": "summarize documents and deposition transcripts", "means": "Review skill.", "prove": "State volumes." },
+    { "phrase": "e-filing", "means": "Court filing experience.", "prove": "Name courts." },
+    { "phrase": "Clio", "means": "Case management tool.", "prove": "Name your system." },
+    { "phrase": "20 to 30 active matters", "means": "Workload.", "prove": "State yours." },
+    { "phrase": "Paralegal certificate", "means": "Credential.", "prove": "State it." }
+  ],
+  "candidate": {
+    "name": "Winifred",
+    "background": "Winifred has three years of experience as a litigation paralegal at a small firm.",
+    "facts": [
+      "Held a paralegal certificate and a bachelor's degree",
+      "Supported two attorneys on about 25 active commercial litigation matters",
+      "Drafted discovery requests and responses and organized document productions",
+      "Summarized about 15 deposition transcripts and reviewed documents in Relativity",
+      "Prepared motions and exhibits and e-filed in state and federal court",
+      "Kept calendars and deadlines in MyCase",
+      "Helped prepare two cases for trial"
+    ]
+  },
+  "before": {
+    "summary": "Detail-oriented paralegal with three years of litigation experience. Strong research and writing skills with a commitment to accuracy.",
+    "bullets": [
+      "Assisted attorneys with discovery and case preparation",
+      "Drafted legal documents and summarized depositions",
+      "Filed documents with courts",
+      "Managed case calendars"
+    ],
+    "skills": ["Discovery", "Legal research", "Drafting", "Deposition summaries", "Relativity", "MyCase", "E-filing", "Trial preparation", "Document review"]
+  },
+  "after": {
+    "summary": "[[Litigation paralegal]] with a paralegal certificate and three years supporting two attorneys on about 25 active matters. Drafted [[discovery]] requests, summarized [[deposition transcripts]] and e-filed in state and federal court.",
+    "bullets": [
+      {
+        "text": "Supported two attorneys on about 25 active commercial litigation matters, within the range of [[20 to 30 active matters]]",
+        "why": "Matches the workload requirement with a real number."
+      },
+      {
+        "text": "Drafted [[discovery]] requests and responses and organized document productions, reviewing documents in Relativity",
+        "why": "Mirrors the discovery responsibility and names her platform."
+      },
+      {
+        "text": "Summarized about 15 [[deposition transcripts]] and prepared motions and exhibits for [[e-filing]] in state and federal court",
+        "why": "Covers summaries and filing."
+      },
+      {
+        "text": "Kept calendars and deadlines in MyCase, a case management tool similar to [[Clio]], and helped prepare two cases for trial",
+        "why": "Names her real tool and the trial preparation responsibility."
+      }
+    ],
+    "skills": ["Discovery", "Deposition summaries", "Relativity", "MyCase", "E-filing", "Motion practice", "Trial preparation", "Document review", "Paralegal certificate"]
+  },
+  "tips": [
+    {
+      "title": "Name your practice area and workload",
+      "body": "Attorneys hire by practice area. State yours, such as commercial litigation, and the number of matters and attorneys you supported. If the posting says 20 to 30 matters, compare honestly. A matching workload tells a hiring attorney you can take on their docket and that you know how to prioritize deadlines."
+    },
+    {
+      "title": "Describe discovery in specifics",
+      "body": "Discovery is the center of litigation support. State what you drafted, such as requests and responses, and what you managed, such as productions. Name the platform, such as Relativity. If you reviewed documents for privilege, say so. Specific tasks show that you can contribute from the first week."
+    },
+    {
+      "title": "Include deposition and trial work with counts",
+      "body": "Give the number of transcripts you summarized, depositions you prepared for and trials you supported. Even small numbers show real experience. Attorneys want to know that you have seen the cycle, not just the paperwork. Keep case names and client details out to protect confidentiality."
+    },
+    {
+      "title": "List court systems and filing experience",
+      "body": "Filing in state and federal courts requires different habits. State where you have filed, and the systems you used, such as e-filing portals. Deadlines are critical, so mention your calendaring tool and any practices you followed. An attorney who sees this will feel safer handing you a filing. If you have ever caught a missed deadline or a filing error before it caused trouble, add one line about it, since that is the kind of story attorneys remember."
+    },
+    {
+      "title": "Show education and ethics awareness",
+      "body": "State your certificate or degree and any paralegal association membership. If you took training in ethics or privilege, list it. Do not claim legal advice work, which paralegals cannot do. Showing that you understand the limits of the role is an asset for a firm that cares about compliance."
+    }
+  ],
+  "mistakes": [
+    {
+      "title": "Naming clients or cases",
+      "body": "Keep confidentiality. Use general descriptions."
+    },
+    {
+      "title": "Using legal jargon without results",
+      "body": "State volumes and outcomes, such as how many matters you handled or how many filings you prepared, so that an attorney can judge the size of your experience."
+    },
+    {
+      "title": "Describing duties that require a license",
+      "body": "Paralegals cannot practice law. Describe supporting work."
+    }
+  ],
+  "keywords": {
+    "Litigation": ["discovery", "depositions", "motions", "pleadings", "trial preparation", "document review"],
+    "Systems": ["Clio", "MyCase", "Relativity", "e-filing", "Westlaw", "calendaring"],
+    "Credentials": ["paralegal certificate", "bachelor's degree", "ethics", "confidentiality", "active matters"]
+  },
+  "faq": [
+    {
+      "q": "Do I need a paralegal certificate?",
+      "a": "Many firms prefer a certificate or degree, and some accept experience in its place. State yours if you have one, with the school and the year. If you are working toward it, give the expected completion date, since a firm may be willing to hire you while you finish and wants to plan around your schedule."
+    },
+    {
+      "q": "How do I change practice areas?",
+      "a": "Emphasize skills that carry over, such as drafting, document review, deadline management and client communication. State the new practice area you want and any related coursework or continuing education. Be honest about the area where your experience lies, and show readiness to learn the procedures, forms and vocabulary that the new area uses."
+    },
+    {
+      "q": "Should I list software I used?",
+      "a": "Yes, the ones in the posting and those you use daily, with a task for each. Case management, e-discovery, research and e-filing tools matter, and a firm that runs one of them will notice a match. Avoid listing tools you only tried once, since many firms ask a candidate to demonstrate their skills during the interview."
+    }
+  ]
+}

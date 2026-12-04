@@ -1,0 +1,141 @@
+{
+  "slug": "hr-generalist",
+  "role": "HR Generalist",
+  "roleLower": "HR generalist",
+  "article": "an",
+  "family": "hr-admin",
+  "updated": "2026-12-05",
+  "metaDescription": "See how to tailor an HR generalist resume to a job description, with a sample posting, a before and after example and human resources keywords to use.",
+  "intro": [
+    "HR generalist postings cover a wide range, from onboarding and benefits to employee relations and compliance, and each company needs a different mix. A hiring manager reading your resume wants to see the size of the workforce you supported, which parts of the cycle you owned, the HRIS you used and any compliance work. General statements about people skills do not show it.",
+    "This guide uses a sample posting for a generalist at a 300-employee manufacturer, and a fictional candidate named Delphine. Her generic resume lists duties. The tailored version names her headcount, her processes and her systems, drawn only from what she actually did."
+  ],
+  "posting": {
+    "title": "HR Generalist, Manufacturing",
+    "company": "Redwater Components",
+    "location": "Greenville, SC",
+    "summary": "Redwater makes precision parts with about 300 employees in one plant. The HR generalist supports employees and supervisors across onboarding, benefits, employee relations and compliance.",
+    "responsibilities": [
+      "Run onboarding for 8 to 12 new hires a month and maintain employee files in UKG",
+      "Administer benefits enrollment and answer employee questions",
+      "Investigate and document employee relations concerns with supervisors",
+      "Support compliance, including FMLA, ADA and OSHA recordkeeping",
+      "Help with recruiting, job postings and interview scheduling"
+    ],
+    "requirements": [
+      "Two or more years of HR generalist experience",
+      "Knowledge of employment law and HR compliance",
+      "Experience with an HRIS such as UKG",
+      "Strong communication and confidentiality",
+      "SHRM-CP or PHR is a plus"
+    ]
+  },
+  "signals": [
+    { "phrase": "300 employees", "means": "Workforce scale.", "prove": "State your headcount." },
+    { "phrase": "8 to 12 new hires a month", "means": "Onboarding volume.", "prove": "State your hires." },
+    { "phrase": "UKG", "means": "Their HRIS.", "prove": "Name yours." },
+    { "phrase": "FMLA, ADA and OSHA", "means": "Compliance knowledge.", "prove": "Name what you handled." },
+    { "phrase": "employee relations concerns", "means": "Investigations.", "prove": "Describe your role." },
+    { "phrase": "SHRM-CP or PHR", "means": "A plus.", "prove": "State your certification." }
+  ],
+  "candidate": {
+    "name": "Delphine",
+    "background": "Delphine has three years of HR experience at a regional distribution company.",
+    "facts": [
+      "Supported about 250 employees and a team of supervisors",
+      "Onboarded about 10 new hires a month and kept employee files in Paycor",
+      "Helped employees with benefits enrollment each open enrollment period",
+      "Documented employee relations concerns and helped supervisors with corrective action",
+      "Tracked FMLA leave and kept OSHA injury logs",
+      "Posted jobs and scheduled interviews",
+      "Passed the SHRM-CP exam last year"
+    ]
+  },
+  "before": {
+    "summary": "People-oriented HR professional with three years of experience. Strong communicator who builds trust with employees and managers.",
+    "bullets": [
+      "Managed onboarding and employee records",
+      "Supported benefits administration",
+      "Assisted with employee relations and compliance",
+      "Helped with recruiting"
+    ],
+    "skills": ["Onboarding", "Benefits", "Employee relations", "FMLA", "OSHA", "Paycor", "Recruiting", "SHRM-CP", "Confidentiality"]
+  },
+  "after": {
+    "summary": "[[HR generalist]] with three years supporting about 250 employees, onboarding about 10 new hires a month. Experienced with [[FMLA]] and [[OSHA]] recordkeeping and [[employee relations]], and holds the [[SHRM-CP]].",
+    "bullets": [
+      {
+        "text": "Ran [[onboarding]] for about 10 new hires a month and kept employee files in Paycor, an HRIS similar to [[UKG]]",
+        "why": "Matches the onboarding volume and links her real system to the posting's."
+      },
+      {
+        "text": "Helped employees with [[benefits enrollment]] each open enrollment period",
+        "why": "Mirrors the benefits responsibility."
+      },
+      {
+        "text": "Documented [[employee relations concerns]] and helped supervisors with corrective action",
+        "why": "Answers the employee relations responsibility."
+      },
+      {
+        "text": "Tracked [[FMLA]] leave, kept [[OSHA]] injury logs, posted jobs and scheduled interviews",
+        "why": "Covers compliance and recruiting support."
+      }
+    ],
+    "skills": ["Onboarding", "Benefits enrollment", "Employee relations", "FMLA tracking", "OSHA recordkeeping", "Paycor", "Recruiting support", "SHRM-CP"]
+  },
+  "tips": [
+    {
+      "title": "State your headcount and mix",
+      "body": "Supporting 250 hourly and salaried employees at a plant is not like supporting 250 office workers. State the number and the type of workforce, such as manufacturing or distribution. If the posting says 300, compare honestly. The match in size and setting gives a hiring manager confidence that you know the daily issues."
+    },
+    {
+      "title": "Give onboarding and hiring volumes",
+      "body": "HR work is easier to understand with counts. State the number of hires you onboarded per month, jobs you posted or interviews you scheduled. If you handled seasonal surges, say so. Volume tells a manager whether you have run a process at their pace and what you can take on quickly."
+    },
+    {
+      "title": "Name compliance areas precisely",
+      "body": "FMLA, ADA, OSHA and wage and hour have different tasks. Name the ones you handled and what you did, such as tracking leave or keeping injury logs. Do not claim to be an employment law expert. Honest, specific statements are more reliable than a broad claim of compliance knowledge."
+    },
+    {
+      "title": "Describe employee relations carefully",
+      "body": "Employee relations is sensitive. Describe your role in general terms, such as documenting concerns and supporting supervisors with corrective action, without details about people. Mention training you have in investigations or coaching. This shows judgment and discretion, which hiring managers look for before anything else in this area."
+    },
+    {
+      "title": "List certifications and systems",
+      "body": "SHRM-CP and PHR are common. State the one you hold and the year, or your progress. Name your HRIS, and say it is comparable if it differs from the posting's. Systems and credentials are quick checks that help a recruiter place your resume with the right group. If you have trained others on the system, such as showing supervisors how to approve time off, add that, because it shows you can teach as well as operate."
+    }
+  ],
+  "mistakes": [
+    {
+      "title": "Writing people person as a skill",
+      "body": "Show it with processes you ran, numbers you can state and results that a former manager could confirm."
+    },
+    {
+      "title": "Sharing details about employees",
+      "body": "Keep examples general and respect confidentiality."
+    },
+    {
+      "title": "Listing every HR function equally",
+      "body": "Put the posting's functions first."
+    }
+  ],
+  "keywords": {
+    "Employee lifecycle": ["onboarding", "benefits enrollment", "employee relations", "performance management", "offboarding", "recruiting support"],
+    "Compliance": ["FMLA", "ADA", "OSHA recordkeeping", "wage and hour", "I-9", "policy updates"],
+    "Systems and credentials": ["UKG", "Paycor", "HRIS", "SHRM-CP", "PHR", "Excel"]
+  },
+  "faq": [
+    {
+      "q": "Do I need an HR certification?",
+      "a": "It is a plus in many postings and rarely required for a generalist. List the SHRM-CP or PHR if you hold it, with the year, or say that you are preparing and when you plan to sit the exam. Experience with real processes, systems and compliance matters most, so keep your certification line short and put the weight on what you have actually run."
+    },
+    {
+      "q": "How do I move into HR from another field?",
+      "a": "Look for HR-like work you did, such as training new staff, scheduling, onboarding or supervising a small team. Describe it in the posting's terms and give numbers, such as how many people you trained. Add coursework or a certificate if you have one. Be honest about your title, and show your interest in the people side of the business and in learning the compliance basics."
+    },
+    {
+      "q": "How should I describe employee relations experience?",
+      "a": "Use general, professional terms, such as supporting supervisors with documentation and corrective action, and give a count if you can, such as the number of cases a year. Mention the training you have, for example in investigations or coaching conversations. Avoid any detail that could identify a person, which also shows the discretion the job requires."
+    }
+  ]
+}

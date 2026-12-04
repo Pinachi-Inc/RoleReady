@@ -31,12 +31,36 @@
     ]
   },
   "signals": [
-    { "phrase": "150 or more cases an hour", "means": "Productivity rate is the key measure.", "prove": "State your picks per hour." },
-    { "phrase": "voice or scanner system", "means": "They need someone used to guided picking.", "prove": "Name the systems you used." },
-    { "phrase": "pallet jack", "means": "Equipment skill matters.", "prove": "List equipment you operate." },
-    { "phrase": "Forklift certification", "means": "A plus that opens other roles.", "prove": "State your certification and date." },
-    { "phrase": "work in cold areas", "means": "Grocery warehouses have coolers and freezers.", "prove": "Mention any cold work." },
-    { "phrase": "Reliable attendance", "means": "Coverage and punctuality are valued.", "prove": "Give your attendance record." }
+    {
+      "phrase": "150 or more cases an hour",
+      "means": "Productivity rate is the key measure.",
+      "prove": "State your picks per hour."
+    },
+    {
+      "phrase": "voice or scanner system",
+      "means": "They need someone used to guided picking.",
+      "prove": "Name the systems you used."
+    },
+    {
+      "phrase": "pallet jack",
+      "means": "Equipment skill matters.",
+      "prove": "List equipment you operate."
+    },
+    {
+      "phrase": "Forklift certification",
+      "means": "A plus that opens other roles.",
+      "prove": "State your certification and date."
+    },
+    {
+      "phrase": "work in cold areas",
+      "means": "Grocery warehouses have coolers and freezers.",
+      "prove": "Mention any cold work."
+    },
+    {
+      "phrase": "Reliable attendance",
+      "means": "Coverage and punctuality are valued.",
+      "prove": "Give your attendance record."
+    }
   ],
   "candidate": {
     "name": "Luther",
@@ -44,7 +68,7 @@
     "facts": [
       "Picked orders with a handheld scanner at about 160 units an hour",
       "Operated a pallet jack and an electric pallet jack daily",
-      "Checked pick [[accuracy]] and labeled pallets, with an accuracy rate near 99.5 percent",
+      "Checked pick accuracy and labeled pallets, with an accuracy rate near 99.5 percent",
       "Held an OSHA forklift certification issued last year",
       "Worked night shift and regular overtime during peak season",
       "Lifted boxes of up to 50 pounds and worked in a cooled area of the warehouse",
@@ -59,7 +83,17 @@
       "Maintained a clean and safe work area",
       "Worked overtime when needed"
     ],
-    "skills": ["Order picking", "Scanner", "Pallet jack", "Forklift certified", "Packing", "Labeling", "Safety", "Teamwork", "Overtime"]
+    "skills": [
+      "Order picking",
+      "Scanner",
+      "Pallet jack",
+      "Forklift certified",
+      "Packing",
+      "Labeling",
+      "Safety",
+      "Teamwork",
+      "Overtime"
+    ]
   },
   "after": {
     "summary": "[[Warehouse associate]] with two years of order picking experience at about 160 units an hour using a scanner. OSHA [[forklift certification]], comfortable on [[nights]] and in cooled areas, with no missed shifts in six months.",
@@ -81,7 +115,17 @@
         "why": "Covers shift, overtime, lifting and attendance."
       }
     ],
-    "skills": ["Order picking", "Scanner", "Pallet jack", "Electric pallet jack", "Forklift certified", "Labeling", "Pick accuracy", "Night shift", "Overtime"]
+    "skills": [
+      "Order picking",
+      "Scanner",
+      "Pallet jack",
+      "Electric pallet jack",
+      "Forklift certified",
+      "Labeling",
+      "Pick accuracy",
+      "Night shift",
+      "Overtime"
+    ]
   },
   "tips": [
     {
@@ -120,9 +164,29 @@
     }
   ],
   "keywords": {
-    "Picking": ["order picking", "scanner", "voice picking", "picks per hour", "pick accuracy", "labeling"],
-    "Equipment": ["pallet jack", "electric pallet jack", "forklift", "reach truck", "order picker"],
-    "Conditions": ["night shift", "overtime", "cold storage", "lifting 50 pounds", "OSHA", "attendance"]
+    "Picking": [
+      "order picking",
+      "scanner",
+      "voice picking",
+      "picks per hour",
+      "pick accuracy",
+      "labeling"
+    ],
+    "Equipment": [
+      "pallet jack",
+      "electric pallet jack",
+      "forklift",
+      "reach truck",
+      "order picker"
+    ],
+    "Conditions": [
+      "night shift",
+      "overtime",
+      "cold storage",
+      "lifting 50 pounds",
+      "OSHA",
+      "attendance"
+    ]
   },
   "faq": [
     {

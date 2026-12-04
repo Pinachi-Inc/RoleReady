@@ -1,0 +1,140 @@
+{
+  "slug": "office-manager",
+  "role": "Office Manager",
+  "roleLower": "office manager",
+  "article": "an",
+  "family": "hr-admin",
+  "updated": "2026-12-05",
+  "metaDescription": "See how to tailor an office manager resume to a job description, with a sample small business posting, a before and after example and keywords to use.",
+  "intro": [
+    "Office manager postings can mean very different jobs: some are mostly administrative, while others include bookkeeping, vendor contracts and human resources tasks. A business owner reading your resume wants to know the size of the office you ran, the budget you handled, the vendors you managed and the systems you set up. Words like organized are not enough for them.",
+    "This guide uses a sample posting for an office manager at a 40-person accounting firm, and a fictional candidate named Harriet. Her generic resume lists duties. The tailored version names her office size, her budget, her vendors and her tools, drawn only from what she actually did."
+  ],
+  "posting": {
+    "title": "Office Manager, Professional Services Firm",
+    "company": "Alder and Finch Advisors",
+    "location": "Columbus, OH",
+    "summary": "Alder and Finch is a 40-person advisory firm in a single office. The office manager keeps the workplace running, supports the partners and manages vendors, supplies and onboarding of new staff.",
+    "responsibilities": [
+      "Manage the office budget of about 250,000 dollars a year and approve purchases",
+      "Manage vendors and contracts for the lease, IT support, cleaning and equipment",
+      "Onboard new employees, including equipment, accounts and orientation",
+      "Plan events, client meetings and the holiday party",
+      "Support the partners with calendars, travel and expense reports"
+    ],
+    "requirements": [
+      "Three or more years of office management or administrative experience",
+      "Experience with budgets and vendor contracts",
+      "Proficiency in Microsoft 365 and expense software",
+      "Strong organization and problem solving",
+      "Discretion with confidential information"
+    ]
+  },
+  "signals": [
+    { "phrase": "office budget of about 250,000 dollars", "means": "Financial trust.", "prove": "State the budget you managed." },
+    { "phrase": "vendors and contracts", "means": "Negotiation and oversight.", "prove": "Name vendors and savings." },
+    { "phrase": "Onboard new employees", "means": "Process ownership.", "prove": "State the volume." },
+    { "phrase": "40-person", "means": "Office size.", "prove": "State your office size." },
+    { "phrase": "Plan events", "means": "Event logistics.", "prove": "Give examples." },
+    { "phrase": "Discretion", "means": "Confidential work.", "prove": "Mention it." }
+  ],
+  "candidate": {
+    "name": "Harriet",
+    "background": "Harriet has five years of experience managing the office of a 30-person architecture firm.",
+    "facts": [
+      "Managed an office budget of about 180,000 dollars and approved purchases under a set limit",
+      "Managed contracts with the landlord, an IT provider, the cleaning service and a copier vendor, and renegotiated the copier contract to save about 15 percent",
+      "Onboarded about eight new employees a year, including equipment, accounts and an orientation day",
+      "Planned client meetings and two office events a year",
+      "Supported two principals with calendars, travel and expense reports in Microsoft 365 and Expensify",
+      "Handled confidential personnel and financial files"
+    ]
+  },
+  "before": {
+    "summary": "Organized office manager with five years of experience keeping offices running smoothly. Excellent problem solver and communicator.",
+    "bullets": [
+      "Managed office operations and supplies",
+      "Coordinated with vendors and service providers",
+      "Onboarded new employees",
+      "Supported leadership with administrative tasks"
+    ],
+    "skills": ["Office management", "Budgeting", "Vendor management", "Onboarding", "Microsoft 365", "Expensify", "Event planning", "Calendar management", "Confidentiality"]
+  },
+  "after": {
+    "summary": "[[Office manager]] with five years running the office of a 30-person firm, managing a budget of about 180,000 dollars and [[vendors]] for the lease, IT, cleaning and copier. Skilled in [[Microsoft 365]].",
+    "bullets": [
+      {
+        "text": "Managed an office [[budget]] of about 180,000 dollars and approved purchases under a set limit",
+        "why": "Matches the budget responsibility with a comparable figure."
+      },
+      {
+        "text": "Managed [[vendors]] and contracts with the landlord, an IT provider, the cleaning service and a copier vendor, and renegotiated the copier contract to save about 15 percent",
+        "why": "Mirrors the vendor responsibility with a savings result."
+      },
+      {
+        "text": "Ran [[onboarding]] for about eight new employees a year, including equipment, accounts and an orientation day",
+        "why": "Answers the onboarding responsibility."
+      },
+      {
+        "text": "Planned client meetings and two office [[events]] a year, and supported two principals with calendars, travel and expense reports in [[Microsoft 365]] and Expensify",
+        "why": "Covers events and partner support with the named tools."
+      }
+    ],
+    "skills": ["Office management", "Budgeting", "Vendor management", "Contract renegotiation", "Onboarding", "Microsoft 365", "Expensify", "Event planning", "Confidential files"]
+  },
+  "tips": [
+    {
+      "title": "State the size of the office and the budget",
+      "body": "An office of 30 people and an office of 300 are different jobs. State your headcount, the number of locations and the budget you managed. If the posting's budget is larger, say what you did with yours, such as approvals and tracking. Scale helps an owner see whether you can step into their office without a long ramp-up."
+    },
+    {
+      "title": "Show savings from vendor management",
+      "body": "Owners value office managers who save money. Name the vendors you handled and give one result, such as renegotiating a contract and saving about 15 percent. If you cannot share dollar amounts, give the percentage. A specific saving is memorable, and it shows you look after the business, not only the supplies."
+    },
+    {
+      "title": "Describe the onboarding process you run",
+      "body": "New hires reflect on the office from day one. Say how many you onboarded per year and what you handled, such as equipment, accounts and orientation. If you built a checklist, mention it. A process makes you look reliable, and it matches the posting's responsibility directly while telling the owner that you can be trusted with it."
+    },
+    {
+      "title": "Include events and meetings with scale",
+      "body": "Events take planning and budget. Mention how many you ran per year, the size, and any notable details such as a client open house. Keep it brief. For an office manager, event experience helps show your range of skills, from logistics to dealing with outside vendors and guests."
+    },
+    {
+      "title": "Show discretion and executive support",
+      "body": "An office manager often sees salary, contracts and personal information. State plainly that you handled confidential files, without details. Mention supporting senior staff with calendars, travel and expenses. It shows you can be trusted and that you can work at the level of leadership, which matches the posting."
+    }
+  ],
+  "mistakes": [
+    {
+      "title": "Writing organized as the headline",
+      "body": "Show organization through budgets, vendors and processes you ran."
+    },
+    {
+      "title": "Not giving the headcount",
+      "body": "Office size is the first thing a hiring owner compares."
+    },
+    {
+      "title": "Listing every admin task",
+      "body": "Highlight the ones in the posting and keep the rest short."
+    }
+  ],
+  "keywords": {
+    "Operations": ["office management", "budget management", "vendor management", "contract renewal", "facilities", "supplies"],
+    "People": ["onboarding", "orientation", "executive support", "event planning", "calendar management"],
+    "Tools": ["Microsoft 365", "Expensify", "Concur", "confidentiality", "purchasing"]
+  },
+  "faq": [
+    {
+      "q": "What is the difference between an office manager and an administrative assistant?",
+      "a": "An office manager runs the workplace, with a budget, vendors and onboarding, while an assistant mainly supports individuals. A resume for a manager role should show budgets, vendor results and processes, and the number of people you serve. Check the posting for the mix of duties it expects."
+    },
+    {
+      "q": "How do I move from administrative assistant to office manager?",
+      "a": "Look for work you did that was bigger than assisting, such as ordering, vendor contacts, onboarding or event planning. Describe it with numbers. State any budgets you tracked, even small ones, and your tools. Be honest about your title, and show readiness for more responsibility."
+    },
+    {
+      "q": "Should I include HR or bookkeeping tasks?",
+      "a": "Yes, if you did them and the posting mentions them. State what you did, such as entering invoices or tracking time off. Do not claim to be a bookkeeper or HR professional if you were not. Describe the tasks and any training you completed."
+    }
+  ]
+}
