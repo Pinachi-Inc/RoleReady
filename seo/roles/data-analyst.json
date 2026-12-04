@@ -1,0 +1,140 @@
+{
+  "slug": "data-analyst",
+  "role": "Data Analyst",
+  "roleLower": "data analyst",
+  "article": "a",
+  "family": "software-it",
+  "updated": "2026-12-05",
+  "metaDescription": "See how to tailor a data analyst resume to a job description, with a sample SQL and Tableau posting, a before and after example and keywords to use.",
+  "intro": [
+    "Data analyst postings tend to list tools first, but the hiring manager is really asking one question: can this person answer business questions with our data and explain the answer to someone who is not technical? A resume that is a list of tools does not answer it.",
+    "This guide uses a sample posting for an analyst at a subscription meal-kit company, and a fictional candidate named Lucia. Her generic resume lists software. The tailored version ties each tool to a question she answered and a decision it changed, using only what she did."
+  ],
+  "posting": {
+    "title": "Data Analyst, Customer Insights",
+    "company": "Fernhill Kitchen",
+    "location": "Portland, OR (hybrid)",
+    "summary": "Fernhill delivers weekly meal kits to subscribers. The analyst partners with marketing and operations to explain churn, test offers and report on the numbers that run the business.",
+    "responsibilities": [
+      "Write SQL queries against our data warehouse to answer business questions",
+      "Build and maintain Tableau dashboards for marketing and operations",
+      "Analyze subscriber churn and recommend changes to offers",
+      "Support A/B tests by sizing samples and reading results",
+      "Present findings to non-technical stakeholders"
+    ],
+    "requirements": [
+      "Two or more years of experience in an analyst role",
+      "Strong SQL and experience with Tableau or a similar tool",
+      "Working knowledge of statistics and experiment design",
+      "Experience with Python or R is a plus",
+      "Ability to explain results clearly in writing and in meetings"
+    ]
+  },
+  "signals": [
+    { "phrase": "SQL queries against our data warehouse", "means": "You will pull your own data without waiting for an engineer.", "prove": "Name the warehouse you used and one question you answered with SQL." },
+    { "phrase": "Tableau dashboards", "means": "They expect reports other teams use weekly.", "prove": "State how many dashboards you maintained and who used them." },
+    { "phrase": "subscriber churn", "means": "The core business question is retention.", "prove": "Describe any retention or cancellation analysis and what it changed." },
+    { "phrase": "A/B tests", "means": "Experiments drive decisions, so statistical sense is screened.", "prove": "Say what you did in a test: sample size, reading the result, or both." },
+    { "phrase": "non-technical stakeholders", "means": "Your explanation matters as much as your analysis.", "prove": "Mention who you presented to and one decision that followed." },
+    { "phrase": "Python or R is a plus", "means": "Optional, but a tiebreaker between similar candidates.", "prove": "Name the library or task you used it for, if you did." }
+  ],
+  "candidate": {
+    "name": "Lucia",
+    "background": "Lucia has three years of experience as an analyst at an online education company and wants to work on a subscription product.",
+    "facts": [
+      "Wrote SQL queries in Snowflake to answer weekly questions from marketing and support",
+      "Built and maintained six Tableau dashboards used by marketing every Monday",
+      "Found that learners who did not finish the first lesson in a week were far more likely to cancel, and the finding led to a reminder email",
+      "Calculated sample sizes and read the results for four A/B tests",
+      "Presented findings to a team of eight marketers each month",
+      "Used Python with pandas to clean survey data"
+    ]
+  },
+  "before": {
+    "summary": "Analytical data professional with three years of experience turning data into insights. Skilled in data visualization and storytelling.",
+    "bullets": [
+      "Analyzed data to support business decisions",
+      "Created dashboards and reports",
+      "Supported testing and experimentation",
+      "Communicated findings to stakeholders"
+    ],
+    "skills": ["SQL", "Tableau", "Excel", "Python", "pandas", "Snowflake", "Statistics", "Data visualization", "Communication"]
+  },
+  "after": {
+    "summary": "[[Data analyst]] with three years of experience writing [[SQL]] in Snowflake, maintaining [[Tableau dashboards]] and supporting [[A/B tests]]. Found a [[churn]] signal that led to a new reminder email.",
+    "bullets": [
+      {
+        "text": "Wrote [[SQL queries]] in Snowflake to answer weekly questions from marketing and support",
+        "why": "Mirrors the SQL responsibility and names the warehouse she used."
+      },
+      {
+        "text": "Built and maintained six [[Tableau dashboards]] that marketing used every Monday",
+        "why": "Answers the dashboard responsibility with a count and a real audience."
+      },
+      {
+        "text": "Found that learners who missed the first lesson in a week were far more likely to cancel, which led to a reminder email, an early [[churn]] insight",
+        "why": "Ties analysis to a recommendation, as the posting's churn responsibility asks."
+      },
+      {
+        "text": "Calculated sample sizes and read the results of four [[A/B tests]], and presented findings to eight marketers each month",
+        "why": "Covers test support and presenting to non-technical stakeholders."
+      }
+    ],
+    "skills": ["SQL", "Snowflake", "Tableau", "A/B test analysis", "Churn analysis", "Python", "pandas", "Excel", "Statistics", "Data visualization"]
+  },
+  "tips": [
+    {
+      "title": "Tie each tool to a question",
+      "body": "SQL and Tableau appear on every analyst resume, so the tool names alone prove little. Pair each with the question you answered and what happened because of it. A bullet that says you found where subscribers drop off and a reminder followed is more convincing than a list. It also shows the thinking a manager hires for."
+    },
+    {
+      "title": "Name your data environment",
+      "body": "Say which warehouse or database you queried, such as Snowflake, BigQuery or Redshift, and roughly how large or messy the data was. If you worked in a smaller setting, such as a reporting database or spreadsheets, say so honestly. Reviewers want to judge how quickly you will be useful in their stack."
+    },
+    {
+      "title": "Show statistical judgment, not just charts",
+      "body": "When a posting mentions experiments, it wants someone who knows what a result can and cannot say. Describe your part, such as sample sizing, checking for imbalance or reading a result with a stated confidence. Keep it simple and true. Overclaiming advanced modeling you did not do will show in the first technical interview."
+    },
+    {
+      "title": "Describe your audience and the decision",
+      "body": "Analysts are valued for changing a decision. For each major project, name who you presented to and what they did with it. If the recommendation was not adopted, say what you learned. Even a small outcome, like a changed email or a retired report, shows you connect numbers to action."
+    },
+    {
+      "title": "Be honest about programming depth",
+      "body": "Python and R are often marked as a plus. If you use pandas for cleaning and charts, say that exactly, and name the task. Do not list machine learning libraries you only followed a tutorial for. Honest depth is easier to defend, and a plus becomes a tiebreaker only if the interview confirms it."
+    }
+  ],
+  "mistakes": [
+    {
+      "title": "Listing tools without outcomes",
+      "body": "A skills line shows what you can touch. Bullets should show what you found and what changed."
+    },
+    {
+      "title": "Describing dashboards as pretty",
+      "body": "Say who used the dashboard and how often. Usage is the evidence that it helped."
+    },
+    {
+      "title": "Using jargon in the summary",
+      "body": "A hiring manager outside data may read first. Write the summary so a marketer would understand it."
+    }
+  ],
+  "keywords": {
+    "Data and tools": ["SQL", "Snowflake", "Tableau", "Excel", "Python", "pandas", "data warehouse"],
+    "Analysis": ["churn analysis", "A/B testing", "sample size", "cohort analysis", "statistics", "KPI reporting"],
+    "Communication": ["dashboards", "stakeholder presentations", "data storytelling", "requirements gathering"]
+  },
+  "faq": [
+    {
+      "q": "Do I need Python to be a data analyst?",
+      "a": "Not always. Many analyst jobs run on SQL and a dashboard tool, with Python as a plus. If you know it, name what you did with it. If you do not, focus on your SQL, statistics and communication, and say that you are learning it if that is true. Honest depth beats a long list."
+    },
+    {
+      "q": "How do I describe projects from school or courses?",
+      "a": "Use them if your work experience is thin. Choose one or two with real data, state the question, the method and the finding, and link a repository or notebook. Mark them as projects, not jobs. A clear question and answer on a real dataset is more convincing than a long list of courses."
+    },
+    {
+      "q": "What if I have not worked with Tableau?",
+      "a": "Say which dashboard tool you used, such as Power BI or Looker, and describe what you built. The concepts transfer. If you have made a Tableau public workbook, link it. Do not claim Tableau experience you cannot demonstrate, since many interviews include a short dashboard exercise."
+    }
+  ]
+}

@@ -1,0 +1,141 @@
+{
+  "slug": "it-support-specialist",
+  "role": "IT Support Specialist",
+  "roleLower": "IT support specialist",
+  "article": "an",
+  "family": "software-it",
+  "updated": "2026-12-05",
+  "metaDescription": "See how to tailor an IT support specialist resume to a job description, with a sample help desk posting, a before and after example and keywords to use.",
+  "intro": [
+    "IT support postings look alike, but the environment differs a lot: a hospital with strict access rules, a small office with one server, or a remote company with only laptops. Reviewers read for the systems you have supported, how many people, and how fast and calmly you resolved problems. Generic lines about troubleshooting do not show it.",
+    "This guide uses a sample posting for a help desk role at a regional accounting firm, and a fictional candidate named Omar. His generic resume lists skills. The tailored version names the platforms, the ticket volume and the user count, using only what he actually handled."
+  ],
+  "posting": {
+    "title": "IT Support Specialist, Help Desk",
+    "company": "Greystone Advisory",
+    "location": "Milwaukee, WI",
+    "summary": "Greystone is a 180-person accounting and advisory firm. The help desk supports staff on Windows laptops, Microsoft 365 and a handful of business applications, in the office and remotely.",
+    "responsibilities": [
+      "Respond to help desk tickets in ServiceNow and resolve most within one business day",
+      "Set up, image and deploy Windows laptops and mobile devices",
+      "Manage user accounts, passwords and permissions in Active Directory and Microsoft 365",
+      "Support remote staff over video and remote desktop tools",
+      "Document solutions and keep the knowledge base current"
+    ],
+    "requirements": [
+      "One or more years of help desk or IT support experience",
+      "Working knowledge of Windows, Microsoft 365 and Active Directory",
+      "Experience with a ticketing system such as ServiceNow",
+      "Clear, patient communication with non-technical users",
+      "Basic understanding of networking, including DHCP and DNS"
+    ]
+  },
+  "signals": [
+    { "phrase": "tickets in ServiceNow", "means": "You must work inside a ticket queue with response expectations.", "prove": "Name the system and your daily ticket volume." },
+    { "phrase": "resolve most within one business day", "means": "Resolution time is tracked.", "prove": "Give your typical resolution time or share resolved on first contact." },
+    { "phrase": "Active Directory and Microsoft 365", "means": "Account management is a daily task.", "prove": "List the tasks you did, such as password resets, group changes and onboarding." },
+    { "phrase": "image and deploy Windows laptops", "means": "Hardware setup is part of the job.", "prove": "State how many devices you set up and the tool, such as a deployment image." },
+    { "phrase": "remote staff over video and remote desktop tools", "means": "Many users are not in the office.", "prove": "Mention the remote tools used and how often you supported remote users." },
+    { "phrase": "DHCP and DNS", "means": "Basic network understanding is expected for fault finding.", "prove": "Give one network problem you solved, such as a DNS issue." }
+  ],
+  "candidate": {
+    "name": "Omar",
+    "background": "Omar has two years of experience on the help desk of a local school district and is applying to a corporate environment.",
+    "facts": [
+      "Handled about 25 tickets a day in ServiceNow for roughly 600 staff",
+      "Resolved most tickets the same day and escalated the rest with clear notes",
+      "Reset passwords, created accounts and changed group membership in Active Directory and Microsoft 365",
+      "Imaged and set up about 150 Windows laptops before the school year began",
+      "Supported teachers remotely with remote desktop software",
+      "Fixed a recurring connection problem that turned out to be a DNS setting",
+      "Wrote 20 knowledge base articles for common issues"
+    ]
+  },
+  "before": {
+    "summary": "Customer-focused IT professional with two years of experience in technical support. Quick learner who enjoys solving problems and helping people.",
+    "bullets": [
+      "Provided technical support to staff",
+      "Set up computers and accounts",
+      "Troubleshot hardware and software issues",
+      "Created documentation for users"
+    ],
+    "skills": ["Windows", "Microsoft 365", "Active Directory", "ServiceNow", "Troubleshooting", "Remote desktop", "Hardware repair", "Customer service", "DNS", "Documentation"]
+  },
+  "after": {
+    "summary": "[[IT support specialist]] with two years of [[help desk]] experience supporting about 600 staff in [[ServiceNow]]. Experienced with [[Active Directory]], [[Microsoft 365]] and [[Windows]] laptop deployment.",
+    "bullets": [
+      {
+        "text": "Handled about 25 [[tickets]] a day in [[ServiceNow]] for roughly 600 staff, resolving most the same day and escalating the rest with clear notes",
+        "why": "Matches the ticket responsibility and the one-day resolution expectation."
+      },
+      {
+        "text": "Reset passwords, created accounts and changed group membership in [[Active Directory]] and [[Microsoft 365]]",
+        "why": "Mirrors the account management responsibility using the same systems."
+      },
+      {
+        "text": "Imaged and set up about 150 [[Windows]] laptops before the school year, and supported teachers over remote desktop",
+        "why": "Covers device deployment and remote support."
+      },
+      {
+        "text": "Traced a recurring connection problem to a [[DNS]] setting and wrote 20 knowledge base articles for common issues",
+        "why": "Shows basic network skill and the documentation responsibility."
+      }
+    ],
+    "skills": ["ServiceNow", "Active Directory", "Microsoft 365", "Windows", "Laptop imaging", "Remote desktop", "DNS", "Knowledge base writing", "Troubleshooting", "Hardware repair"]
+  },
+  "tips": [
+    {
+      "title": "State the size of the user base",
+      "body": "Supporting 600 staff and supporting 30 are different jobs. Give the number of users and the kinds of devices, such as laptops, phones and printers. If the posting says 180 people, a reader will compare. Do not worry if your number is larger or smaller, but make the scale clear in the first bullet of each role."
+    },
+    {
+      "title": "Show ticket volume and resolution speed",
+      "body": "Help desk managers think in tickets per day and time to resolve. Give your typical volume and how many were solved on first contact or the same day. If you do not track exact numbers, use an honest range. Mention escalation too, since writing clear notes for the next team is a skill they check."
+    },
+    {
+      "title": "Name the admin tasks in the posting's words",
+      "body": "Active Directory and Microsoft 365 tasks are specific: resets, groups, licenses, mailboxes, MFA. List the ones you performed and leave out those you only observed. If the posting names a tool you have not used, name the closest one you have, and show that you learn systems quickly."
+    },
+    {
+      "title": "Include a story that shows diagnosis",
+      "body": "Support work is detective work. Pick one problem that took more than a reset, such as a recurring connection fault, and describe the clue that led you to the cause. Keep it to one line. It shows how you think and gives the interviewer something specific to ask about."
+    },
+    {
+      "title": "Show that you explain things well",
+      "body": "Users are not technical, so the posting stresses patience. Prove it with something tangible, such as knowledge base articles you wrote or training you gave. A number helps, like 20 articles. Positive feedback or satisfaction scores also count if you have them and can state them honestly."
+    }
+  ],
+  "mistakes": [
+    {
+      "title": "Listing certifications you are only studying for",
+      "body": "Say in progress and give the expected date, or leave it off. Reviewers check."
+    },
+    {
+      "title": "Only listing hardware skills",
+      "body": "Replacing parts matters less than accounts, software and remote support in most office roles."
+    },
+    {
+      "title": "Skipping the environment",
+      "body": "Windows, Mac, cloud or on-premises: name the one you supported so the reader can compare."
+    }
+  ],
+  "keywords": {
+    "Systems": ["Active Directory", "Microsoft 365", "Windows 11", "ServiceNow", "Intune", "MFA", "VPN"],
+    "Tasks": ["password resets", "account provisioning", "laptop imaging", "remote support", "ticket escalation", "knowledge base"],
+    "Networking": ["DNS", "DHCP", "Wi-Fi troubleshooting", "printers", "TCP/IP"]
+  },
+  "faq": [
+    {
+      "q": "Do I need CompTIA certifications for an IT support job?",
+      "a": "They are common in entry-level postings and can help if you have little experience. List A+ or Network+ with the year if you hold them. They matter less than real ticket experience, so lead with your hands-on work and let the certifications sit in a short section below."
+    },
+    {
+      "q": "How do I tailor a resume with no professional IT experience?",
+      "a": "Use informal support you have done, such as helping a school or family business, and any home lab. Describe the problems, the tools and the outcome. Add coursework or certifications. Be clear about what was formal and what was not, and state the systems you know best."
+    },
+    {
+      "q": "Should I include soft skills on an IT support resume?",
+      "a": "Show them through examples instead of listing them. Knowledge base articles, positive feedback and clear escalation notes demonstrate communication. A line that says good communicator does not carry the same weight, and it takes up space that your systems and ticket numbers could use."
+    }
+  ]
+}

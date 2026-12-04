@@ -1,0 +1,141 @@
+{
+  "slug": "devops-engineer",
+  "role": "DevOps Engineer",
+  "roleLower": "DevOps engineer",
+  "article": "a",
+  "family": "software-it",
+  "updated": "2026-12-05",
+  "metaDescription": "See how to tailor a DevOps engineer resume to a job description, with a sample Kubernetes and Terraform posting, a before and after example and keywords.",
+  "intro": [
+    "DevOps postings combine a long tool list with a short list of real worries: deployments that break, servers nobody can reproduce, and incidents that repeat. A reviewer wants to see which of those you have fixed, in which environment, and how you know it worked. A flat list of tools does not show it.",
+    "This guide uses a sample posting for a platform team, and a fictional engineer named Viktor. His generic resume names tools. The tailored version connects each one to a deployment, an incident or a cost, using only what he did on his team."
+  ],
+  "posting": {
+    "title": "DevOps Engineer, Platform Team",
+    "company": "Quarrybrook Software",
+    "location": "Remote, US",
+    "summary": "Quarrybrook runs a scheduling product for service businesses on AWS. The platform team keeps deployments fast and safe, and the DevOps engineer owns infrastructure as code, pipelines and monitoring.",
+    "responsibilities": [
+      "Manage AWS infrastructure with Terraform",
+      "Run and improve CI/CD pipelines in GitHub Actions",
+      "Operate Kubernetes clusters and containerized services",
+      "Build monitoring and alerts with Datadog and respond to incidents",
+      "Reduce cloud costs and document runbooks"
+    ],
+    "requirements": [
+      "Three or more years of DevOps or site reliability experience",
+      "Strong experience with AWS and Terraform",
+      "Hands-on Kubernetes and Docker",
+      "Scripting in Python or Bash",
+      "Experience with on-call and incident response"
+    ]
+  },
+  "signals": [
+    { "phrase": "AWS infrastructure with Terraform", "means": "They want infrastructure as code, not hand-built servers.", "prove": "Name the AWS services you defined in Terraform and the number of environments." },
+    { "phrase": "CI/CD pipelines in GitHub Actions", "means": "Delivery speed is part of the job.", "prove": "State how deployments changed, such as time per deploy or frequency." },
+    { "phrase": "Kubernetes clusters", "means": "They run containers at scale and need someone who has operated them.", "prove": "State the cluster size and what you handled, such as upgrades or scaling." },
+    { "phrase": "monitoring and alerts with Datadog", "means": "Observability is how the team catches problems early.", "prove": "Describe an alert or dashboard you built and what it caught." },
+    { "phrase": "Reduce cloud costs", "means": "Cost awareness is an expectation, not a bonus.", "prove": "Give a dollar or percent saving and how you achieved it." },
+    { "phrase": "on-call and incident response", "means": "You will carry a pager and write postmortems.", "prove": "Mention rotation frequency and one incident you helped resolve." }
+  ],
+  "candidate": {
+    "name": "Viktor",
+    "background": "Viktor has four years of experience on an infrastructure team at an online marketplace and wants to join a smaller platform team.",
+    "facts": [
+      "Defined AWS networking, databases and compute for three environments in Terraform",
+      "Moved the team's pipelines to GitHub Actions and cut deploy time from 25 minutes to 11 minutes",
+      "Helped run a Kubernetes cluster of about 30 nodes, including two version upgrades",
+      "Built Datadog dashboards and alerts for the checkout service that caught a memory leak before customers noticed",
+      "Reduced monthly AWS spend by about 18 percent by rightsizing instances and removing unused volumes",
+      "Was on call one week in five and wrote runbooks for the five most common alerts",
+      "Wrote Python and Bash scripts to automate backups"
+    ]
+  },
+  "before": {
+    "summary": "DevOps engineer with four years of experience automating infrastructure and deployments. Strong collaborator who loves solving complex problems.",
+    "bullets": [
+      "Managed cloud infrastructure and deployment pipelines",
+      "Worked with Kubernetes and Docker in production",
+      "Set up monitoring and alerting",
+      "Participated in on-call and incident response"
+    ],
+    "skills": ["AWS", "Terraform", "Kubernetes", "Docker", "GitHub Actions", "Datadog", "Python", "Bash", "Linux", "Git", "CI/CD"]
+  },
+  "after": {
+    "summary": "[[DevOps engineer]] with four years of experience on [[AWS]] and [[Terraform]], [[GitHub Actions]] pipelines and [[Kubernetes]]. Carried [[on-call]] one week in five and cut cloud spend about 18 percent.",
+    "bullets": [
+      {
+        "text": "Defined [[AWS]] networking, databases and compute for three environments in [[Terraform]]",
+        "why": "Mirrors the first responsibility and shows the scale of the infrastructure."
+      },
+      {
+        "text": "Moved pipelines to [[GitHub Actions]] and cut deploy time from 25 to 11 minutes",
+        "why": "Answers the CI/CD responsibility with a measured improvement."
+      },
+      {
+        "text": "Helped run a [[Kubernetes]] cluster of about 30 nodes, including two version upgrades, and built [[Datadog]] alerts that caught a memory leak before customers noticed",
+        "why": "Covers cluster operation and monitoring in one line."
+      },
+      {
+        "text": "Reduced monthly AWS spend by about 18 percent by rightsizing instances, and wrote runbooks for the five most common alerts while on [[on-call]]",
+        "why": "Matches the cost reduction, runbook and on-call expectations."
+      }
+    ],
+    "skills": ["AWS", "Terraform", "Kubernetes", "Docker", "GitHub Actions", "Datadog", "Python", "Bash", "Linux", "Git", "CI/CD", "Runbooks"]
+  },
+  "tips": [
+    {
+      "title": "Show infrastructure as code with its size",
+      "body": "A claim of Terraform experience is easier to believe with a scope. State the services you defined and the number of environments they covered. If you modified existing modules instead of creating them, say so. Reviewers on platform teams ask about state handling and reviews, so keep the description to what you actually did."
+    },
+    {
+      "title": "Quantify pipeline changes",
+      "body": "Deploy time, frequency and failure rate are the numbers platform teams use. Give one before and after for a pipeline you owned and say what changed, such as caching or parallel jobs. If you migrated between systems, name both. A single measured gain says more than a list of the stages your pipeline had."
+    },
+    {
+      "title": "Describe the cluster honestly",
+      "body": "Kubernetes experience ranges from deploying a service to operating the control plane. State the size of the cluster and which parts you handled, such as upgrades, ingress or autoscaling. If a platform team managed it and you deployed to it, say that. Honest scope earns trust in the technical interview."
+    },
+    {
+      "title": "Attach a result to every monitoring tool",
+      "body": "A bullet that says set up Datadog says little. Name what you monitored and what it caught, such as a leak found before customers saw it. If you reduced alert noise, give the change. Observability work is judged by incidents avoided or shortened, so show one."
+    },
+    {
+      "title": "Include cost work with a number",
+      "body": "Cost savings are easy to verify and valued. State the percent or dollar change, the period, and the method, such as rightsizing or removing unused volumes. If you cannot share the amount, give the percent. Make sure the claim is something you can explain, because cost questions often come up in interviews."
+    }
+  ],
+  "mistakes": [
+    {
+      "title": "Listing every cloud service",
+      "body": "A page of AWS service names reads like a console menu. Name the ones you configured and used most."
+    },
+    {
+      "title": "Hiding on-call experience",
+      "body": "Teams want to know you have carried a pager. State the rotation frequency and one learning from an incident."
+    },
+    {
+      "title": "Claiming ownership of a shared system",
+      "body": "If you contributed to a platform, say what part you owned. Interviewers will ask for the details."
+    }
+  ],
+  "keywords": {
+    "Infrastructure": ["AWS", "Terraform", "infrastructure as code", "Kubernetes", "Docker", "Linux", "networking"],
+    "Delivery": ["CI/CD", "GitHub Actions", "deployment automation", "rollbacks", "release process"],
+    "Operations": ["Datadog", "monitoring", "alerting", "on-call", "incident response", "runbooks", "cost optimization"]
+  },
+  "faq": [
+    {
+      "q": "Do I need certifications for a DevOps role?",
+      "a": "They help but rarely decide. An AWS or Kubernetes certification can support a claim, especially early in your career. List the ones you hold with the year. Hands-on evidence, such as an environment you built or an incident you handled, usually carries more weight in the interview."
+    },
+    {
+      "q": "How do I show DevOps skills without a DevOps title?",
+      "a": "Describe the infrastructure and deployment work you did as a developer or administrator. Name the tools, the scope and the result, such as a pipeline you built or a server migration. Use the posting's terms where they are accurate, and be honest about which parts were part of your own job."
+    },
+    {
+      "q": "Should I put personal projects on my resume?",
+      "a": "Yes if they show infrastructure skills you lack in your job, such as a small Kubernetes cluster managed with Terraform. Keep it to one or two lines and link the repository. Make sure the readme explains the setup. Do not let projects crowd out the work experience that matches the posting."
+    }
+  ]
+}
