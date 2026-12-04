@@ -1,0 +1,140 @@
+{
+  "slug": "sales-representative",
+  "role": "Sales Representative",
+  "roleLower": "sales representative",
+  "article": "a",
+  "family": "sales",
+  "updated": "2026-12-05",
+  "metaDescription": "See how to tailor a sales representative resume to a job description, with a sample inside sales posting, a before and after example and keywords to use.",
+  "intro": [
+    "Sales hiring managers read resumes the way they read pipelines: they look for numbers first. A posting for a sales representative tells you the deal size, the sales cycle, the customer type and the tools the team uses. If your resume shows the same shape of work, with figures, you are easy to forecast as a hire. If it describes enthusiasm and relationships, you are not.",
+    "This guide uses a sample inside sales posting for a company that sells equipment-tracking software to construction firms, and a fictional rep named Marcus. His generic resume says he exceeded goals. The tailored version names his quota, his attainment, his average deal and the systems he worked in, all from what he actually did."
+  ],
+  "posting": {
+    "title": "Inside Sales Representative, Construction Software",
+    "company": "Ironwood Fleet Systems",
+    "location": "Denver, CO",
+    "summary": "We sell equipment-tracking software to mid-sized construction companies. You will handle inbound leads and outbound prospecting, running demos and closing deals worth between 8,000 and 25,000 dollars a year.",
+    "responsibilities": [
+      "Prospect into construction and contracting accounts by phone, email and LinkedIn",
+      "Qualify inbound leads and run product demos over video",
+      "Manage a pipeline of 40 to 60 open opportunities in Salesforce",
+      "Negotiate pricing and close new business against a monthly quota",
+      "Hand off closed customers to onboarding with clear notes"
+    ],
+    "requirements": [
+      "Two or more years of B2B inside sales experience",
+      "Consistent quota attainment, with numbers to show it",
+      "Experience with Salesforce and outbound sales tools",
+      "Comfort running demos and handling objections",
+      "Experience selling to small and mid-sized businesses"
+    ]
+  },
+  "signals": [
+    { "phrase": "closing deals worth between 8,000 and 25,000 dollars", "means": "They want someone used to short cycles and mid-sized contracts, not enterprise or low-ticket sales.", "prove": "State your typical deal size and cycle length in your first bullet." },
+    { "phrase": "quota attainment, with numbers", "means": "The first filter is whether you hit goals, and by how much.", "prove": "Give quota and attainment as a percent for each year, in a line the eye lands on." },
+    { "phrase": "Salesforce", "means": "They need no training on pipeline hygiene or forecasting.", "prove": "Name Salesforce and how many open opportunities you managed at once." },
+    { "phrase": "outbound sales tools", "means": "Self-generated pipeline is part of the job, not only inbound leads.", "prove": "Mention how many calls or emails you did, and what share of deals you sourced." },
+    { "phrase": "run product demos over video", "means": "Your sales motion is remote and demo-led.", "prove": "State how many demos you ran per week and your demo-to-close rate if known." },
+    { "phrase": "small and mid-sized businesses", "means": "Customer type matters; selling to owners differs from selling to committees.", "prove": "Name the customer segment you sold to and roles you spoke with." }
+  ],
+  "candidate": {
+    "name": "Marcus",
+    "background": "Marcus has sold software to small businesses for three years and wants to move to a team that sells to a specific industry.",
+    "facts": [
+      "Carried a quota of 45,000 dollars in new monthly recurring revenue and reached 112 percent in his best year",
+      "Closed deals averaging about 12,000 dollars a year with small and mid-sized businesses",
+      "Managed 50 or so open opportunities in Salesforce at any time",
+      "Made around 60 outbound calls and sent 40 emails a day to build his own pipeline",
+      "Ran four to six video demos a week and handled pricing questions",
+      "Wrote notes in Salesforce for the onboarding team after every closed deal"
+    ]
+  },
+  "before": {
+    "summary": "Motivated sales professional with a track record of exceeding goals. Excellent communicator who builds strong relationships with customers.",
+    "bullets": [
+      "Exceeded sales targets in a fast-paced environment",
+      "Built relationships with prospects and customers",
+      "Conducted demos and presentations",
+      "Used CRM to track leads and manage tasks"
+    ],
+    "skills": ["Sales", "Cold calling", "Negotiation", "CRM", "Salesforce", "Presentations", "Relationship building", "Lead generation", "Communication", "Microsoft Office"]
+  },
+  "after": {
+    "summary": "Inside [[sales]] rep with three years of [[B2B]] software experience selling to [[small and mid-sized businesses]]. Reached 112 percent of [[quota]] in the best year, with a pipeline built in [[Salesforce]].",
+    "bullets": [
+      {
+        "text": "Reached 112 percent of a 45,000 dollar monthly [[quota]] in the best year, closing deals averaging about 12,000 dollars a year",
+        "why": "Gives the quota attainment and deal size the posting asks for."
+      },
+      {
+        "text": "Built pipeline through about 60 outbound calls and 40 emails a day, and managed around 50 open opportunities in [[Salesforce]]",
+        "why": "Matches outbound prospecting and the 40 to 60 opportunity pipeline."
+      },
+      {
+        "text": "Ran four to six [[demos]] a week over video and handled pricing questions with owners and managers",
+        "why": "Speaks to the demo and negotiation responsibilities."
+      },
+      {
+        "text": "Wrote clear [[Salesforce]] notes for the onboarding team after every closed deal",
+        "why": "Answers the handoff responsibility in the posting."
+      }
+    ],
+    "skills": ["Inside sales", "Outbound prospecting", "Salesforce", "Video demos", "Pricing negotiation", "Pipeline management", "CRM handoff notes", "SMB sales", "Cold calling", "Email outreach"]
+  },
+  "tips": [
+    {
+      "title": "Put quota and attainment where the eye lands",
+      "body": "Sales managers scan for two numbers: the quota you carried and the percent you reached. Put both in a bold line under your name or in the first bullet of each job. Show more than one year if you can, since consistency matters. If you missed a quota in a hard year, leave the number out rather than inventing one, and let the better years carry the page."
+    },
+    {
+      "title": "Match the deal size and cycle",
+      "body": "A rep who closed 5,000 dollar deals in a week and one who closed 250,000 dollar deals in nine months have different skills. Use the posting's deal range as your guide. State your typical deal size and sales cycle in the same units. If yours is smaller or larger, say so plainly and emphasize the parts of the process that transfer."
+    },
+    {
+      "title": "Say how much pipeline you built yourself",
+      "body": "Postings with outbound responsibilities ask whether you can create demand. Give the daily or weekly activity you ran, such as calls and emails, and the share of closed deals you sourced yourself. If most of your pipeline came from marketing leads, say that honestly, then describe what you did to convert them."
+    },
+    {
+      "title": "Name the tools you actually used",
+      "body": "Salesforce, HubSpot, Outreach, Gong and Sales Navigator show up in postings as shorthand for process. Put the one named in the posting in your first bullet and the rest in a short skills line. Do not list a tool you only logged into once. A manager may ask you to describe how you used it."
+    },
+    {
+      "title": "Show the handoff after the close",
+      "body": "In many sales teams, a closed deal that goes badly at onboarding costs credibility. If the posting mentions handoffs, give one bullet to how you prepared the next team, such as notes, a kickoff call or a record of promises made. It signals that you think about the customer after the signature."
+    }
+  ],
+  "mistakes": [
+    {
+      "title": "Using adjectives instead of numbers",
+      "body": "Top performer and results-driven are claims. A quota, a percent and a deal size are evidence. Replace the words with the figures wherever you have them."
+    },
+    {
+      "title": "Hiding the customer type",
+      "body": "If you sold to owners of small firms and the posting wants the same, say so in the first line. A reader should not need to guess whether your experience fits."
+    },
+    {
+      "title": "Rounding numbers up",
+      "body": "A reference check can confirm quota attainment. Use the real figure, rounded only as far as honest rounding allows."
+    }
+  ],
+  "keywords": {
+    "Sales process": ["quota attainment", "outbound prospecting", "cold calling", "demos", "objection handling", "pipeline management", "closing"],
+    "Tools": ["Salesforce", "HubSpot", "LinkedIn Sales Navigator", "Outreach", "Zoom"],
+    "Segments": ["B2B", "SMB", "inside sales", "software sales"]
+  },
+  "faq": [
+    {
+      "q": "How many numbers should a sales representative resume include?",
+      "a": "Aim for a number in most bullets, but choose the ones that matter: quota and attainment, deal size, pipeline volume and activity. Too many figures make a page hard to read. Put the strongest at the top, and keep supporting figures in the bullets that explain how you reached them."
+    },
+    {
+      "q": "What if I have not hit quota every year?",
+      "a": "Show the years you did, and be ready to explain the others in an interview. You do not have to list every year's attainment. If a territory change or product launch affected one year, a short factual note is fine. Never claim attainment you did not reach, as managers often check."
+    },
+    {
+      "q": "Can retail or service experience count toward a sales resume?",
+      "a": "Yes, when you can show sales results. Targets, upsell rates, repeat customers and average transaction size all work. Describe them in the same terms as the posting, and be clear about the difference in cycle length. Emphasize skills that transfer, such as handling objections and following up."
+    }
+  ]
+}

@@ -1,0 +1,140 @@
+{
+  "slug": "registered-nurse",
+  "role": "Registered Nurse",
+  "roleLower": "registered nurse",
+  "article": "a",
+  "family": "healthcare",
+  "updated": "2026-12-05",
+  "metaDescription": "See how to tailor a registered nurse resume to a job description, with a sample med-surg posting, a before and after example and nursing keywords.",
+  "intro": [
+    "Nursing postings look similar from a distance, but each unit and hospital is hiring for a specific kind of nurse. A medical-surgical unit wants someone steady with high patient ratios, a step-down unit wants telemetry comfort, and a clinic wants someone who handles scheduling and education. A resume that lists every skill you have ever used makes the reviewer guess which of those you are.",
+    "This guide takes one sample posting for a medical-surgical nurse and shows how a fictional nurse rewrites a generic resume around it. Everything in the tailored version comes from what she really did. The changes are mostly about order, wording and which licenses and systems appear near the top."
+  ],
+  "posting": {
+    "title": "Registered Nurse, Medical-Surgical Unit",
+    "company": "Lakeshore Community Hospital",
+    "location": "Columbus, OH",
+    "summary": "Our 32-bed medical-surgical unit is hiring a registered nurse for night shifts. You will care for adult patients recovering from surgery or managing acute illness, working closely with physicians, therapists and families.",
+    "responsibilities": [
+      "Assess patients, administer medications and document care in Epic",
+      "Coordinate discharge planning and patient education with case management",
+      "Respond to changes in patient condition and escalate to the rapid response team",
+      "Mentor new graduate nurses and nursing students during clinical rotations",
+      "Maintain safe handoff communication at every shift change"
+    ],
+    "requirements": [
+      "Active Ohio RN license",
+      "BLS certification required, ACLS preferred",
+      "One year of acute care experience in a medical-surgical setting",
+      "Experience with electronic health records, Epic preferred",
+      "Ability to manage a patient load of five to six on night shift"
+    ]
+  },
+  "signals": [
+    { "phrase": "Active Ohio RN license", "means": "The hospital cannot interview anyone who cannot work legally in this state on day one.", "prove": "Put your license state and expiry in the first lines, next to your name." },
+    { "phrase": "BLS certification required, ACLS preferred", "means": "BLS is a filter; ACLS decides between two similar candidates.", "prove": "List both in a Certifications line directly under the summary, with expiry years." },
+    { "phrase": "medical-surgical setting", "means": "They want proof you have run a full floor, not observed one.", "prove": "Name the unit type and bed count in your most recent job's first bullet." },
+    { "phrase": "Epic preferred", "means": "Training on a new records system costs them time, so Epic familiarity shortens your ramp-up.", "prove": "Name Epic in a bullet about documentation or medication administration, not only in skills." },
+    { "phrase": "patient load of five to six on night shift", "means": "They are checking that you will not struggle with ratios or the pace of nights.", "prove": "State your usual patient load and the shift you worked in your latest role." },
+    { "phrase": "Mentor new graduate nurses", "means": "The unit needs people who can help train, not only take assignments.", "prove": "Mention precepting or orientation work with the number of nurses or students." }
+  ],
+  "candidate": {
+    "name": "Maria",
+    "background": "Maria has worked as a nurse on a medical-surgical floor for three years and is applying to a similar unit at a different hospital.",
+    "facts": [
+      "Holds an active Ohio RN license and current BLS and ACLS cards",
+      "Worked night shift on a 28-bed medical-surgical unit, usually with five or six patients",
+      "Documented assessments and gave medications in Epic every shift",
+      "Precepted four new graduate nurses during their unit orientation",
+      "Worked with case managers on discharge teaching for post-surgical patients",
+      "Called the rapid response team when patients showed early signs of decline"
+    ]
+  },
+  "before": {
+    "summary": "Dedicated nurse with three years of experience providing quality patient care in fast-paced settings. Strong communicator and team player.",
+    "bullets": [
+      "Provided patient care on a hospital floor",
+      "Worked with doctors and other staff to meet patient needs",
+      "Trained new employees",
+      "Completed required documentation and followed hospital policies"
+    ],
+    "skills": ["Patient care", "Teamwork", "Communication", "Time management", "Medication administration", "Documentation", "Electronic records", "Compassion", "BLS"]
+  },
+  "after": {
+    "summary": "[[Registered nurse]] with three years of night-shift [[medical-surgical]] experience, holding an active [[Ohio RN license]] with BLS and ACLS. Comfortable managing [[five to six]] patients and documenting in [[Epic]].",
+    "bullets": [
+      {
+        "text": "Managed care for [[five to six]] patients per night on a 28-bed [[medical-surgical]] unit, from assessment through [[medication]] administration",
+        "why": "Answers the patient load requirement and the medical-surgical experience requirement in one line."
+      },
+      {
+        "text": "Documented assessments and administered medications in [[Epic]] on every shift",
+        "why": "Names the records system the posting prefers, tied to real daily work."
+      },
+      {
+        "text": "Escalated early signs of decline to the [[rapid response team]], supporting safe patient outcomes",
+        "why": "Matches the responsibility about responding to changes in patient condition."
+      },
+      {
+        "text": "Precepted four [[new graduate nurses]] through unit orientation and coordinated [[discharge planning]] teaching with case managers",
+        "why": "Covers both the mentoring and the discharge planning responsibilities from the posting."
+      }
+    ],
+    "skills": ["Medical-surgical nursing", "Epic", "Medication administration", "Discharge planning", "Rapid response escalation", "Patient education", "Preceptorship", "Night shift", "BLS", "ACLS", "Teamwork", "Time management"]
+  },
+  "tips": [
+    {
+      "title": "Put your license and certifications in the first three lines",
+      "body": "A nursing reviewer checks license state, BLS and ACLS before anything else, and a missing one ends the read. Put a single line under your name with your license state, your certifications and their expiry years. If you hold a compact state license, say so, because it widens where you can be hired. Do not bury this in an education section."
+    },
+    {
+      "title": "Name the unit type, bed count and your usual patient load",
+      "body": "Nurse is not one job. A 28-bed med-surg floor, a 12-bed ICU and a 40-bed telemetry unit are different work, and the posting tells you which one it wants. Use the same unit type in your latest job's first bullet, and state how many patients you usually had. If your ratio was higher than the posting asks, say that too."
+    },
+    {
+      "title": "Say which records system you used, and what you did in it",
+      "body": "Epic, Cerner and Meditech are different tools, and units that run one prefer people who already know it. Name the system in a bullet about documentation, medication scanning or order review, not only in a skills list. If you used a different system from the posting, name yours and note how quickly you picked it up."
+    },
+    {
+      "title": "Use the posting's patient population words",
+      "body": "Adult post-surgical, geriatric, oncology, cardiac and behavioral health patients need different knowledge. If the posting names a population and you cared for it, use their phrase for it. If you only partly overlap, lead with the part that does and describe the rest briefly instead of leaving it out, since reviewers look for transferable experience."
+    },
+    {
+      "title": "Turn preceptor and committee work into bullets",
+      "body": "Units hiring for nights often need nurses who can orient new staff. If you precepted graduates, trained on a new device, sat on a falls committee or served as charge nurse, give each one a bullet with a number: how many nurses, how long, which unit. Leave out classes you attended unless the posting asks for that specific training."
+    }
+  ],
+  "mistakes": [
+    {
+      "title": "Listing duties instead of the care you delivered",
+      "body": "Lines like responsible for patient care could appear on any nurse's resume. Name the patients, the unit, the procedures and the ratios, so the reader sees a specific floor in your story."
+    },
+    {
+      "title": "Hiding a lapsed or pending credential",
+      "body": "If your ACLS expires next month or your license transfer is in progress, say so plainly with the date. Reviewers check cards and verification, and a mismatch costs more trust than an honest pending note."
+    },
+    {
+      "title": "Using one resume for every unit",
+      "body": "An ICU resume sent to a clinic posting leads with the wrong things. Reorder bullets to match each unit's population and routines, and drop skills that the posting never mentions."
+    }
+  ],
+  "keywords": {
+    "Licenses and certifications": ["RN license", "BLS", "ACLS", "PALS", "NCLEX-RN"],
+    "Clinical skills": ["medication administration", "patient assessment", "IV therapy", "wound care", "telemetry", "discharge planning", "patient education"],
+    "Systems and settings": ["Epic", "electronic health records", "medical-surgical", "rapid response team", "charge nurse", "night shift"]
+  },
+  "faq": [
+    {
+      "q": "Should my registered nurse resume be one page?",
+      "a": "Early-career nurses can usually fit a strong resume on one page. With several roles, a certification list and precepting work, two pages is normal in nursing. What matters is that the license, certifications and your most relevant unit appear on the first page, so a reviewer does not have to scroll to confirm you are eligible for the job."
+    },
+    {
+      "q": "How do I tailor a nursing resume if I am moving to a new specialty?",
+      "a": "Start with the overlap. Medication safety, assessment, documentation and escalation work look similar across units. Put the transferable bullets first, name the new population in your summary as a goal, and list any related courses or certifications you hold. Do not claim experience on the new unit that you have not had."
+    },
+    {
+      "q": "Do I need to list every certification I have?",
+      "a": "List the ones the posting asks for first, then others that relate to the unit, such as stroke or chemotherapy training for the right posting. Remove expired cards and anything unrelated to nursing. A short, current list reads more clearly than a long one that mixes old and relevant items."
+    }
+  ]
+}

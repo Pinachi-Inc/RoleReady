@@ -1,0 +1,140 @@
+{
+  "slug": "operations-manager",
+  "role": "Operations Manager",
+  "roleLower": "operations manager",
+  "article": "an",
+  "family": "operations",
+  "updated": "2026-12-05",
+  "metaDescription": "See how to tailor an operations manager resume to a job description, with a sample fulfillment posting, a before and after example and keywords to use.",
+  "intro": [
+    "Operations manager postings combine people, process and numbers, and the weight of each changes by company. One wants someone who can run a shift of forty people, another wants process improvement and cost control. The reviewer is looking for scale: how many people, how many orders, how much budget, and what changed while you were in charge.",
+    "This guide uses a sample posting for an operations manager at a regional e-commerce fulfillment center, and a fictional candidate named Grace. Her generic resume lists managing day-to-day operations. The tailored version states the team size, the volume and the improvements, using only what she actually did."
+  ],
+  "posting": {
+    "title": "Operations Manager, Fulfillment Center",
+    "company": "Pinecrest Order Services",
+    "location": "Louisville, KY",
+    "summary": "We fulfill orders for online retailers from a 90,000 square foot facility. The operations manager leads two shifts, owns daily output and keeps service levels and safety on track.",
+    "responsibilities": [
+      "Lead a team of 35 associates and three shift leads across two shifts",
+      "Manage daily order volume of up to 6,000 orders and meet shipping deadlines",
+      "Track productivity, accuracy and on-time shipment metrics",
+      "Lead continuous improvement projects that reduce cost and errors",
+      "Enforce safety standards and run weekly safety meetings"
+    ],
+    "requirements": [
+      "Four or more years in warehouse or fulfillment operations, including two in a leadership role",
+      "Experience with a warehouse management system",
+      "Track record of improving productivity or reducing errors",
+      "Strong scheduling and budgeting skills",
+      "OSHA training or equivalent safety experience"
+    ]
+  },
+  "signals": [
+    { "phrase": "team of 35 associates and three shift leads", "means": "They need someone who has led people at this size, not only managed a process.", "prove": "State the team size you led and your direct reports in your latest role." },
+    { "phrase": "up to 6,000 orders", "means": "Volume is how they judge whether you can handle peak days.", "prove": "State the daily or peak order volume you ran, in the same units." },
+    { "phrase": "productivity, accuracy and on-time shipment", "means": "These are the numbers you will be held to every week.", "prove": "Give a before and after on at least one of the three." },
+    { "phrase": "continuous improvement projects", "means": "They want someone who finds and fixes problems, not only keeps things running.", "prove": "Describe one project: the problem, the change, and the measurable result." },
+    { "phrase": "warehouse management system", "means": "Daily work happens in a system, and training costs time.", "prove": "Name the WMS you used and what you did in it." },
+    { "phrase": "OSHA training", "means": "Safety is a compliance and cultural expectation here.", "prove": "List your OSHA certification and the safety routines you ran." }
+  ],
+  "candidate": {
+    "name": "Grace",
+    "background": "Grace has six years in warehouse operations, the last three as a supervisor at a regional distribution center.",
+    "facts": [
+      "Supervised 22 associates and two team leads on a single day shift",
+      "Handled up to 3,500 orders a day, with peaks above 5,000 in the holiday season",
+      "Tracked picks per hour and order accuracy weekly using the warehouse management system, Manhattan",
+      "Cut mis-picks by 30 percent by changing the pick path and adding a scan check at packing",
+      "Built weekly staffing schedules and managed overtime within budget",
+      "Completed OSHA 30 training and ran a short safety meeting every week"
+    ]
+  },
+  "before": {
+    "summary": "Experienced operations professional with six years of experience managing teams and improving processes. Strong leader with a focus on efficiency.",
+    "bullets": [
+      "Managed day-to-day warehouse operations and team members",
+      "Improved processes to reduce errors",
+      "Monitored performance metrics",
+      "Ensured compliance with safety standards"
+    ],
+    "skills": ["Team leadership", "Warehouse operations", "Process improvement", "Scheduling", "Safety compliance", "WMS", "Inventory control", "Excel", "Problem solving"]
+  },
+  "after": {
+    "summary": "Fulfillment supervisor with six years in warehouse operations, leading a team of 22 and handling up to 3,500 [[orders]] a day. Experienced with a [[warehouse management system]], [[continuous improvement]] and [[OSHA]] 30 safety.",
+    "bullets": [
+      {
+        "text": "Led 22 associates and two team leads on a day shift, handling up to 3,500 [[orders]] a day with peaks above 5,000 in the holiday season",
+        "why": "Shows leadership at close to the posting's scale and the order volume it names."
+      },
+      {
+        "text": "Tracked [[productivity]] and [[accuracy]] weekly in the [[warehouse management system]], and cut mis-picks by 30 percent with a new pick path and a scan check at packing",
+        "why": "Pairs the tracking responsibility with an improvement result."
+      },
+      {
+        "text": "Built weekly [[scheduling]] for the shift and managed overtime within budget",
+        "why": "Answers the scheduling and budgeting requirement using her real duties."
+      },
+      {
+        "text": "Completed [[OSHA]] 30 training and ran a weekly [[safety meeting]] for the team",
+        "why": "Matches the safety responsibility and the OSHA requirement."
+      }
+    ],
+    "skills": ["Fulfillment operations", "Team leadership", "Warehouse management system", "Manhattan", "Continuous improvement", "Staffing and scheduling", "Productivity tracking", "OSHA 30", "Inventory accuracy", "Excel"]
+  },
+  "tips": [
+    {
+      "title": "State the size of what you ran",
+      "body": "Operations roles are judged on scale. Use the same units as the posting: people led, orders per day, square feet, shifts. If your numbers are smaller, state them plainly and focus on what you improved. A reader can judge fit better from a real number than from a vague phrase like large-scale operations."
+    },
+    {
+      "title": "Show what you changed, with a before and after",
+      "body": "Continuous improvement bullets work when they show the problem, the change and the result in one line. Mis-picks down 30 percent after a pick-path change is more persuasive than a list of methods. If you used a named method such as 5S or Lean, mention it once, with the result it produced."
+    },
+    {
+      "title": "Name the metrics you were held to",
+      "body": "Productivity, accuracy, on-time shipment and cost per order are the numbers managers live by. Say which ones you tracked, how often, and which moved. If you did not own a metric, say which you influenced. Match the posting's vocabulary so the reader sees the same measures in your history."
+    },
+    {
+      "title": "Show how you lead, not only supervise",
+      "body": "A leadership requirement means people management: scheduling, coaching, handling conflict, and developing team leads. Give one bullet to something you did for your team, such as training a new lead, reducing turnover or changing the schedule. Keep it concrete and leave out personality adjectives."
+    },
+    {
+      "title": "Put safety credentials near the top",
+      "body": "Safety is a compliance matter in warehouse roles, so credentials matter. Put OSHA training and any forklift or equipment certifications in a short line below your summary. Pair them with one example of your safety routine, such as weekly meetings or incident follow-up, so the credential shows in practice."
+    }
+  ],
+  "mistakes": [
+    {
+      "title": "Describing responsibility instead of results",
+      "body": "Responsible for daily operations says little. Name the volume you handled and one metric you improved."
+    },
+    {
+      "title": "Hiding a smaller scale",
+      "body": "If you led 22 and the posting wants 35, say 22 and show the growth in responsibility. Inflated numbers fail reference checks."
+    },
+    {
+      "title": "Ignoring the system named in the posting",
+      "body": "If they use a WMS, say which one you know, or which similar one you used, so they can judge the learning curve."
+    }
+  ],
+  "keywords": {
+    "Operations metrics": ["productivity", "order accuracy", "on-time shipment", "cost per order", "throughput", "inventory accuracy"],
+    "Leadership and planning": ["shift leadership", "staffing", "scheduling", "budgeting", "coaching", "cross-training"],
+    "Systems and safety": ["warehouse management system", "Manhattan", "OSHA", "safety meetings", "continuous improvement", "Lean", "5S"]
+  },
+  "faq": [
+    {
+      "q": "Should I list my certifications on an operations manager resume?",
+      "a": "Yes, when they relate to the job. OSHA training, forklift certification, Lean or Six Sigma belts and PMP all help in the right setting. Put them in a short line near the top with the issue year, and leave out anything unrelated to operations or older certificates that have expired."
+    },
+    {
+      "q": "How do I show leadership without a manager title?",
+      "a": "Describe what you led: the number of people you trained, a shift you ran when the supervisor was out, or a project you owned. State the size and the result. Titles matter less than scope, and a clear, accurate description of responsibility usually reads better than a stretched title."
+    },
+    {
+      "q": "How do I tailor a resume when I have only worked in a different industry?",
+      "a": "Operations skills transfer across industries when you describe them by measures: volume, people, accuracy and cost. Translate your terms into the posting's, and be honest about what is new. If you have a new system to learn, say that you are comfortable learning systems and name one you learned quickly."
+    }
+  ]
+}

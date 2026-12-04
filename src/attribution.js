@@ -40,6 +40,7 @@ export const sourceLabel = (touch) => {
 const CHANNELS = {
   meta: ['meta', 'facebook', 'fb', 'instagram', 'ig', 'facebook.com', 'm.facebook.com', 'l.facebook.com', 'lm.facebook.com', 'instagram.com', 'l.instagram.com'],
   reddit: ['reddit', 'reddit.com', 'old.reddit.com', 'out.reddit.com'],
+  seo: ['seo'],
 };
 export const channelOf = (source) => {
   const s = String(source || '').toLowerCase();

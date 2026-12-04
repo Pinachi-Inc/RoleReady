@@ -1,0 +1,140 @@
+{
+  "slug": "software-engineer",
+  "role": "Software Engineer",
+  "roleLower": "software engineer",
+  "article": "a",
+  "family": "software-it",
+  "updated": "2026-12-05",
+  "metaDescription": "See how to tailor a software engineer resume to a job description, with a sample backend posting, a before and after example and keywords to use.",
+  "intro": [
+    "Software engineering postings are long, and most of the list is wish-list. A hiring manager reading your resume wants to see the two or three things the team is really short of: the language they write in, the kind of system they run, and the scale they care about. A resume that lists every tool you have touched hides the match you are trying to show.",
+    "This guide uses one sample backend posting and a fictional engineer, Daniel, whose generic resume is rewritten around it. Every line in the tailored version comes from what he built. The work is in choosing which projects go first, naming the stack in the posting's words, and putting numbers where he has them."
+  ],
+  "posting": {
+    "title": "Software Engineer, Payments API",
+    "company": "Northwind Ledger",
+    "location": "Remote, US",
+    "summary": "Our payments team runs the REST APIs that merchants use to take card payments. We are hiring an engineer who is comfortable owning services in production, from design through on-call.",
+    "responsibilities": [
+      "Design and build REST APIs in Go and Python for payment processing",
+      "Write PostgreSQL schemas and queries that stay fast under heavy write load",
+      "Add unit and integration tests and review teammates' pull requests",
+      "Take part in the on-call rotation and lead incident reviews",
+      "Improve CI/CD pipelines so services deploy several times a day"
+    ],
+    "requirements": [
+      "Three or more years of backend development experience",
+      "Strong skills in Go or Python and in PostgreSQL",
+      "Experience running services on AWS with Docker",
+      "Familiarity with idempotency, retries and other reliability patterns",
+      "Clear written communication in a remote team"
+    ]
+  },
+  "signals": [
+    { "phrase": "REST APIs in Go and Python", "means": "The team wants a person who has shipped real APIs, not just consumed them.", "prove": "Lead your top role with an API you built, the language, and who called it." },
+    { "phrase": "PostgreSQL schemas and queries", "means": "Database skill is part of the job, not a specialist handoff.", "prove": "Name a query or schema change and its measured effect, such as latency or load." },
+    { "phrase": "on-call rotation", "means": "They need someone who has owned production and stayed calm during incidents.", "prove": "Mention on-call duty, how often, and one incident you helped resolve." },
+    { "phrase": "AWS with Docker", "means": "You should be able to deploy without waiting for a platform team.", "prove": "Name the AWS services and containers in a deployment bullet, not only in skills." },
+    { "phrase": "idempotency, retries", "means": "Payments fail in subtle ways, so they screen for reliability thinking.", "prove": "Describe any place you made an operation safe to repeat or handled duplicate requests." },
+    { "phrase": "written communication in a remote team", "means": "Decisions are made in documents and pull requests, not meetings.", "prove": "Mention design docs, runbooks or review work you wrote for others." }
+  ],
+  "candidate": {
+    "name": "Daniel",
+    "background": "Daniel has four years of backend experience at a logistics software company and wants to move into payments.",
+    "facts": [
+      "Built and maintained REST APIs in Python for a shipment tracking product used by about 40 customers",
+      "Designed PostgreSQL tables for tracking events and cut a slow report query from 9 seconds to under 1 second with an index and a rewrite",
+      "Deployed services in Docker containers on AWS using a GitHub Actions pipeline",
+      "Added retry handling and a request key so repeated webhook calls did not create duplicates",
+      "Was on call one week in every six and wrote the runbook for the webhook service",
+      "Reviewed around ten pull requests a week for a team of five"
+    ]
+  },
+  "before": {
+    "summary": "Software engineer with four years of experience building scalable applications. Passionate about clean code and solving hard problems.",
+    "bullets": [
+      "Developed backend features for a logistics web application",
+      "Worked with databases to improve performance",
+      "Helped deploy applications to the cloud",
+      "Collaborated with team members on code reviews and bug fixes"
+    ],
+    "skills": ["Python", "JavaScript", "SQL", "PostgreSQL", "Docker", "AWS", "Git", "GitHub Actions", "REST", "Linux", "Agile"]
+  },
+  "after": {
+    "summary": "Backend [[software engineer]] with four years of experience building [[REST APIs]] in [[Python]] and tuning [[PostgreSQL]]. Experienced running services on [[AWS]] with [[Docker]] and carrying [[on-call]].",
+    "bullets": [
+      {
+        "text": "Built and maintained [[REST APIs]] in [[Python]] for a shipment tracking product used by about 40 customers",
+        "why": "Mirrors the first responsibility and the Python requirement with the real scale of the product."
+      },
+      {
+        "text": "Cut a slow report query from 9 seconds to under 1 second with a new index and rewrite in [[PostgreSQL]]",
+        "why": "Shows the database skill the posting asks for with a measured result."
+      },
+      {
+        "text": "Added [[retries]] and a request key so repeated webhook calls did not create duplicates, a form of [[idempotency]]",
+        "why": "Speaks directly to the reliability patterns line in the requirements."
+      },
+      {
+        "text": "Deployed services with [[Docker]] on [[AWS]] through a GitHub Actions pipeline, and wrote the runbook for the webhook service while taking an [[on-call]] shift one week in six",
+        "why": "Covers deployment, CI/CD and the on-call responsibility in one bullet."
+      }
+    ],
+    "skills": ["Python", "PostgreSQL", "REST APIs", "Docker", "AWS", "GitHub Actions", "Retries and idempotency", "Code review", "JavaScript", "SQL", "Git", "Linux"]
+  },
+  "tips": [
+    {
+      "title": "Match the language and database before anything else",
+      "body": "A backend posting that names Go or Python and PostgreSQL is filtering on those first. Put those two in your summary and in the first bullet of your latest job. If you know a neighbouring language but not the exact one, say what you know honestly and show the work in it, rather than adding the posting's language to your skills list."
+    },
+    {
+      "title": "Describe the system, not just your task",
+      "body": "Engineers read resumes for scope. One short phrase on what the service did, who called it and roughly how many users or requests it handled tells the reader far more than a list of frameworks. Keep the numbers real and modest. About 40 customers, stated plainly, is more believable than a vague claim of massive scale."
+    },
+    {
+      "title": "Show you have owned production",
+      "body": "Postings that mention on-call want people who stay calm at 2 a.m. Say how often you were on call, name one incident, and say what changed afterwards, such as a runbook, an alert or a retry fix. That tells a hiring manager you finish the loop instead of only closing tickets."
+    },
+    {
+      "title": "Use links your reader will actually open",
+      "body": "A GitHub profile helps only if the first screen shows relevant code. Pin the two repositories closest to the posting, with a clear readme. If your best work is private, describe it in the resume and leave the profile link off rather than pointing to old coursework that distracts from your strongest evidence."
+    },
+    {
+      "title": "Put reliability words next to concrete changes",
+      "body": "Words like idempotency, retries, timeouts and backpressure only count when attached to something you did. Pair each with a specific change and its result, such as duplicate webhook calls no longer creating duplicate records. Reviewers who write payments code will notice the difference between knowing the vocabulary and having fixed the bug."
+    }
+  ],
+  "mistakes": [
+    {
+      "title": "Listing every technology you have touched",
+      "body": "A fifteen-item skills line with a dozen frameworks makes it harder to see the two the job needs. Cut anything you have not used in the last two years and order the rest by the posting."
+    },
+    {
+      "title": "Describing duties instead of changes",
+      "body": "Worked on backend features says little. Name what changed in the system, for whom, and what got faster, safer or cheaper because of it."
+    },
+    {
+      "title": "Claiming a stack you cannot discuss",
+      "body": "If a posting lists Go and you wrote a weekend project in it, an interviewer will test that. Be accurate about depth, and let the Python work you can defend carry the resume."
+    }
+  ],
+  "keywords": {
+    "Languages and data": ["Go", "Python", "PostgreSQL", "SQL", "REST APIs", "gRPC"],
+    "Infrastructure": ["AWS", "Docker", "Kubernetes", "GitHub Actions", "CI/CD", "Terraform"],
+    "Practices": ["unit tests", "integration tests", "code review", "on-call", "incident review", "idempotency", "runbooks"]
+  },
+  "faq": [
+    {
+      "q": "Should a software engineer resume list every programming language?",
+      "a": "No. List the languages the posting names and any you use daily, ordered by relevance. A long list of languages from coursework signals breadth but hides depth. If you are strong in one language and competent in two others, say that, and let the projects show how you used each."
+    },
+    {
+      "q": "How do I tailor a resume when I have no experience with the company's exact stack?",
+      "a": "Find the closest honest match. If the posting wants Go and you wrote Python services, lead with the service design, tests and production work, which carry over. Say that you are learning the language if you are, and point to any small project that proves it. Do not list a language you cannot discuss in an interview."
+    },
+    {
+      "q": "Do projects matter more than job experience?",
+      "a": "Job experience usually comes first, because it shows work under real constraints. Projects help when you are early in your career, or when a personal project matches the posting closely. Keep them to two, give each a one-line description and a link, and place them after your work history."
+    }
+  ]
+}

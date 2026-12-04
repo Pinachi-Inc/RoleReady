@@ -1,0 +1,140 @@
+{
+  "slug": "marketing-manager",
+  "role": "Marketing Manager",
+  "roleLower": "marketing manager",
+  "article": "a",
+  "family": "marketing",
+  "updated": "2026-12-05",
+  "metaDescription": "See how to tailor a marketing manager resume to a job description, with a sample posting, a before and after example and marketing keywords by channel.",
+  "intro": [
+    "Marketing manager postings usually describe a mix of channels, a budget, and a team or agency to coordinate. The hiring manager wants to know which of those you have run, how big it was, and what it produced. A resume that says managed campaigns across multiple channels gives them none of that, and sits in the same pile as every other applicant.",
+    "This guide uses a sample posting for a marketing manager at a regional home services company, and a fictional candidate named Elena. Her generic resume lists channels. The tailored version puts the budget, the lead numbers and the tools next to each channel, using only what she really handled."
+  ],
+  "posting": {
+    "title": "Marketing Manager, Home Services",
+    "company": "Harbormist Home Care",
+    "location": "Tampa, FL",
+    "summary": "Harborview provides cleaning and repair services across three metro areas. We need a marketing manager to grow booked jobs through paid search, email and local partnerships, with a small team and one agency.",
+    "responsibilities": [
+      "Plan and manage a 15,000 dollar monthly budget across Google Ads and Meta",
+      "Own the email calendar and lifecycle campaigns in HubSpot",
+      "Report weekly on leads, cost per lead and booked jobs",
+      "Manage one freelance designer and an outside agency",
+      "Build local partnerships and track the leads they produce"
+    ],
+    "requirements": [
+      "Four or more years of marketing experience, including paid media",
+      "Hands-on experience with Google Ads and HubSpot",
+      "Ability to turn analytics into clear recommendations",
+      "Experience managing a team or vendors",
+      "Strong writing and project management skills"
+    ]
+  },
+  "signals": [
+    { "phrase": "15,000 dollar monthly budget", "means": "You must be trusted with a real spend, and they want to know what you have managed before.", "prove": "State the largest monthly budget you managed and across which channels." },
+    { "phrase": "Google Ads and Meta", "means": "Paid acquisition is the main lever, so platform skill matters.", "prove": "Name the platforms and one change you made that reduced cost per lead." },
+    { "phrase": "lifecycle campaigns in HubSpot", "means": "Email is run in-house, on a specific tool.", "prove": "Name HubSpot and describe a campaign sequence with its open or conversion rate." },
+    { "phrase": "cost per lead and booked jobs", "means": "The role is judged on leads and revenue-linked outcomes, not impressions.", "prove": "Use leads, cost per lead and conversions in your bullets, not reach." },
+    { "phrase": "Manage one freelance designer and an outside agency", "means": "You will brief and direct others rather than do all the work yourself.", "prove": "Mention who you managed, how many, and how you reviewed work." },
+    { "phrase": "local partnerships", "means": "Offline and relationship channels matter alongside digital ones.", "prove": "Give an example of a partnership you built and the leads it produced." }
+  ],
+  "candidate": {
+    "name": "Elena",
+    "background": "Elena has five years of marketing experience at a regional fitness company and manages most of its digital channels.",
+    "facts": [
+      "Managed a monthly budget of about 12,000 dollars across Google Ads and Meta",
+      "Cut cost per lead from 38 dollars to 27 dollars by rewriting search ads and removing weak keywords",
+      "Ran email campaigns in HubSpot, including a welcome sequence that converted about 8 percent of new leads to trial sign-ups",
+      "Built a weekly report of leads, cost per lead and memberships sold for the leadership team",
+      "Directed one freelance designer and one outside agency on seasonal campaigns",
+      "Set up partnerships with eight local businesses that produced about 60 leads a month"
+    ]
+  },
+  "before": {
+    "summary": "Creative marketing professional with five years of experience developing and executing integrated campaigns. Passionate about growing brands.",
+    "bullets": [
+      "Managed digital marketing campaigns across several channels",
+      "Created email marketing content and newsletters",
+      "Analyzed marketing data and prepared reports",
+      "Worked with designers and agencies on creative projects"
+    ],
+    "skills": ["Digital marketing", "Social media", "Email marketing", "Google Ads", "Meta Ads", "HubSpot", "SEO", "Analytics", "Project management", "Copywriting", "Adobe Creative Suite"]
+  },
+  "after": {
+    "summary": "[[Marketing manager]] with five years of experience running [[Google Ads]] and [[Meta]] on a 12,000 dollar monthly budget, with lifecycle email in [[HubSpot]] and weekly reporting on [[cost per lead]].",
+    "bullets": [
+      {
+        "text": "Managed about 12,000 dollars a month in [[Google Ads]] and [[Meta]] spend, cutting [[cost per lead]] from 38 to 27 dollars by rewriting search ads and removing weak keywords",
+        "why": "Answers the budget and paid media requirement with a cost per lead result."
+      },
+      {
+        "text": "Ran email campaigns in [[HubSpot]], including a welcome sequence that converted about 8 percent of new leads to trial sign-ups",
+        "why": "Matches the email calendar and lifecycle campaign responsibility on the named tool."
+      },
+      {
+        "text": "Built a weekly report of leads, [[cost per lead]] and memberships sold for the leadership team",
+        "why": "Mirrors the reporting responsibility and the analytics-to-recommendations requirement."
+      },
+      {
+        "text": "Directed one freelance [[designer]] and one outside [[agency]], and built [[local partnerships]] with eight businesses that produced about 60 leads a month",
+        "why": "Covers vendor management and the partnership responsibility together."
+      }
+    ],
+    "skills": ["Google Ads", "Meta Ads", "HubSpot", "Lifecycle email", "Cost per lead reporting", "Vendor management", "Local partnerships", "Analytics", "Copywriting", "Project management"]
+  },
+  "tips": [
+    {
+      "title": "Show the size of the budget you managed",
+      "body": "A marketing manager is partly a steward of money. State the largest monthly or annual budget you ran, and in which channels. If you did not own the budget but influenced it, say that you recommended allocations and what happened. A reader who sees a budget near the posting's will assume you are used to the stakes."
+    },
+    {
+      "title": "Tie every channel to a cost or a conversion",
+      "body": "Impressions, reach and followers rarely answer a hiring manager's question. Pair each channel with a cost per lead, a conversion rate, or revenue it influenced. If your channel was awareness-focused, choose the closest measurable result, such as branded search growth, and state how you tracked it."
+    },
+    {
+      "title": "Name the tools in the same words as the posting",
+      "body": "If the posting names HubSpot or Google Ads, use those names in a bullet that shows how you used them. Describe what you built: a sequence, an audience, a conversion tracking setup. A list of tools without examples looks the same on every marketing resume, so connect each one to a result."
+    },
+    {
+      "title": "Describe how you lead people you do not manage",
+      "body": "Many marketing managers work through freelancers and agencies. Say how many vendors you directed, how you briefed them and how you checked results. If you led a team, give its size and one improvement you made. Do not claim line management you did not have, but do show that you can direct work."
+    },
+    {
+      "title": "Include offline and local work when it matters",
+      "body": "For service businesses, partnerships, events and referrals often produce good leads. If you built one, give the number of partners, the monthly leads and how you tracked them. It shows range beyond ad platforms, and it answers a posting that expects you to build local relationships."
+    }
+  ],
+  "mistakes": [
+    {
+      "title": "Describing channels without outcomes",
+      "body": "Managed social media and email is a list of places you worked. Add what each produced in leads, sign-ups or revenue, or the reader will assume it produced little."
+    },
+    {
+      "title": "Listing every tool you have used",
+      "body": "A skills line with twenty platforms hides the three the job needs. Keep the ones in the posting at the front and trim the rest."
+    },
+    {
+      "title": "Claiming credit for results the team produced",
+      "body": "Say we where it was shared and describe your part exactly. Interviewers ask how you reached a figure, and a clear answer builds trust."
+    }
+  ],
+  "keywords": {
+    "Paid and search": ["Google Ads", "Meta Ads", "cost per lead", "conversion tracking", "keyword research", "budget management"],
+    "Email and CRM": ["HubSpot", "lifecycle email", "email calendar", "segmentation", "welcome sequence"],
+    "Management": ["vendor management", "agency management", "weekly reporting", "local partnerships", "project management"]
+  },
+  "faq": [
+    {
+      "q": "Should a marketing manager resume show a portfolio?",
+      "a": "A portfolio helps for creative or content-heavy roles. For a performance-focused role like this, a short results section with budget, cost per lead and conversions persuades more. If you link a portfolio, choose two campaigns related to the posting, and describe the goal and result next to each."
+    },
+    {
+      "q": "How do I tailor my resume if my industry is different?",
+      "a": "Keep the channels and measures that carry over, such as paid search, email and lead reporting, and rewrite the context in the posting's industry terms where it is honest. Say what your leads and customers were, and how the cycle compared. Interviewers care that you understand the mechanics, not only the sector."
+    },
+    {
+      "q": "How long should a marketing manager resume be?",
+      "a": "One page for under five years of experience, two pages if you have managed teams, budgets and several campaigns. Put the posting's key channels and tools on the first page. Any line that does not support the application can be cut or shortened, especially old roles outside marketing."
+    }
+  ]
+}

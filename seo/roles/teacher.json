@@ -1,0 +1,141 @@
+{
+  "slug": "teacher",
+  "role": "Teacher",
+  "roleLower": "teacher",
+  "article": "a",
+  "family": "education",
+  "updated": "2026-12-05",
+  "metaDescription": "See how to tailor a teacher resume to a job description, with a sample middle school posting, a before and after example and education keywords to use.",
+  "intro": [
+    "Teaching postings read similarly at first, but each school is hiring for a grade band, a subject, a curriculum and a student population. A principal reading your resume wants to see whether you have taught those students, with those materials, and what happened to their learning. A resume that lists a love of teaching does not answer any of that.",
+    "This guide uses a sample posting for a middle school math teacher, and a fictional candidate named Jordan. His generic resume describes lesson planning in general terms. The tailored version names the grade levels, the curriculum, the student growth and the supports he used, drawn only from what he did in his classroom."
+  ],
+  "posting": {
+    "title": "Middle School Math Teacher, Grades 6 to 8",
+    "company": "Riverbend Academy",
+    "location": "Charlotte, NC",
+    "summary": "Riverbend is a public charter school serving about 450 students in grades 6 to 8. We are hiring a math teacher who plans clear lessons, uses data to guide instruction and works closely with families.",
+    "responsibilities": [
+      "Teach five sections of math for grades 6 to 8 using the Illustrative Mathematics curriculum",
+      "Use assessment data to plan small-group instruction and interventions",
+      "Support students with IEPs and English learners in an inclusive classroom",
+      "Communicate regularly with families about progress",
+      "Take part in weekly team planning and after-school tutoring"
+    ],
+    "requirements": [
+      "North Carolina teaching license in middle grades math or eligibility to obtain one",
+      "Two or more years of classroom teaching experience",
+      "Experience using data to improve student results",
+      "Classroom management skills with middle school students",
+      "Comfort using technology such as Google Classroom"
+    ]
+  },
+  "signals": [
+    { "phrase": "five sections of math for grades 6 to 8", "means": "They want someone who has managed a full middle school load, with several preparations.", "prove": "State the grades, subjects and number of sections you taught each day." },
+    { "phrase": "Illustrative Mathematics curriculum", "means": "Using the adopted curriculum well reduces training time.", "prove": "Name the curriculum you used, and any training you completed in it." },
+    { "phrase": "assessment data to plan small-group instruction", "means": "They want data-informed teaching, not just grades.", "prove": "Describe a time you used assessment results to group students and what improved." },
+    { "phrase": "students with IEPs and English learners", "means": "The class is inclusive, so they screen for experience with a range of learners.", "prove": "State the supports you used, such as accommodations or co-teaching." },
+    { "phrase": "North Carolina teaching license", "means": "Licensure is a hiring requirement that determines eligibility.", "prove": "List your license state, area and status in the top lines." },
+    { "phrase": "after-school tutoring", "means": "They expect staff to contribute beyond class hours.", "prove": "Mention tutoring, clubs or teams you ran and how often." }
+  ],
+  "candidate": {
+    "name": "Jordan",
+    "background": "Jordan has taught middle school math for four years at a public school in Georgia and is relocating to North Carolina.",
+    "facts": [
+      "Taught five sections of seventh and eighth grade math each day using Illustrative Mathematics",
+      "Used unit assessment results to form small groups and ran a 20 minute intervention block twice a week",
+      "Raised the share of students meeting grade-level standards on the unit exams from 52 percent to 68 percent over one year",
+      "Co-taught with a special education teacher and followed accommodations for students with IEPs",
+      "Sent a weekly family update and held conferences twice a year",
+      "Ran after-school math tutoring two days a week",
+      "Holds a Georgia middle grades math license and has applied for North Carolina reciprocity"
+    ]
+  },
+  "before": {
+    "summary": "Passionate teacher with four years of experience creating engaging lessons for middle school students. Committed to helping every student succeed.",
+    "bullets": [
+      "Planned and delivered lessons in middle school math",
+      "Assessed student progress and provided feedback",
+      "Worked with students with different learning needs",
+      "Communicated with parents and colleagues"
+    ],
+    "skills": ["Lesson planning", "Classroom management", "Differentiated instruction", "Google Classroom", "Assessment", "Parent communication", "Curriculum development", "Collaboration"]
+  },
+  "after": {
+    "summary": "Middle school [[math]] teacher with four years of experience teaching [[five sections]] of seventh and eighth grade with [[Illustrative Mathematics]]. Uses [[assessment data]] to plan small groups and holds a Georgia license with North Carolina reciprocity in progress.",
+    "bullets": [
+      {
+        "text": "Taught [[five sections]] of seventh and eighth grade [[math]] daily with the [[Illustrative Mathematics]] curriculum",
+        "why": "Matches the course load and curriculum named in the first responsibility."
+      },
+      {
+        "text": "Used unit [[assessment data]] to form small groups and ran a 20 minute intervention block twice a week; students meeting grade-level standards rose from 52 to 68 percent",
+        "why": "Answers the data requirement with a measured result."
+      },
+      {
+        "text": "Co-taught with a special education teacher and followed accommodations for students with [[IEPs]]",
+        "why": "Reflects the inclusive classroom responsibility using real supports."
+      },
+      {
+        "text": "Sent a weekly update to [[families]] and ran after-school [[tutoring]] two days a week",
+        "why": "Covers family communication and the after-school expectation."
+      }
+    ],
+    "skills": ["Middle school math", "Illustrative Mathematics", "Small-group intervention", "Assessment data", "IEP accommodations", "Co-teaching", "Family communication", "Google Classroom", "After-school tutoring", "Classroom management"]
+  },
+  "tips": [
+    {
+      "title": "Put your license status in the first lines",
+      "body": "Principals screen by license before anything else. Give your state, subject area and grade band, and say clearly if you are eligible for reciprocity or a transfer. If a license is pending, include the date you applied. A short, honest line is far better than leaving the reader to guess whether you can be hired in time."
+    },
+    {
+      "title": "Name the grade levels, sections and curriculum",
+      "body": "Teaching eighth grade algebra differs from teaching sixth grade pre-algebra. Use the same grade band and subject as the posting, and state how many sections you taught. If the school uses a named curriculum and you have used it, say so with the number of years. If you used another, say which, and note how you adapted."
+    },
+    {
+      "title": "Show student growth with a real figure",
+      "body": "Principals want evidence of learning. If you have a before and after figure, such as the share of students meeting grade-level standards, include it with the time period and the assessment. If you cannot share numbers, describe the change in plain terms, such as moving from a low group to grade level, and avoid vague claims."
+    },
+    {
+      "title": "Be specific about the learners you supported",
+      "body": "Inclusive classrooms need teachers comfortable with IEPs and English learners. Name the supports you used, such as co-teaching, accommodations or sentence frames, and the size of the group. Do not claim certifications you do not hold. Describe the work, and reference any training you completed in the area."
+    },
+    {
+      "title": "Include what you did beyond the classroom",
+      "body": "Tutoring, coaching, clubs and committee work signal that you will contribute to the school. Give each a short line with frequency and scale, such as two days a week or a team of twelve. If the posting names a duty like after-school tutoring, make sure it appears in your resume in similar terms."
+    }
+  ],
+  "mistakes": [
+    {
+      "title": "Opening with a philosophy statement",
+      "body": "A line about believing every child can learn does not distinguish you. Open with grades, subjects, curriculum and one result."
+    },
+    {
+      "title": "Describing duties instead of student outcomes",
+      "body": "Planned lessons is expected. Add what students achieved, even if modest, and how you measured it."
+    },
+    {
+      "title": "Omitting license details",
+      "body": "A missing license line forces the reviewer to search or skip. State the license, state and status in the top third of the page."
+    }
+  ],
+  "keywords": {
+    "Instruction": ["lesson planning", "small-group instruction", "intervention", "differentiation", "assessment data", "formative assessment"],
+    "Learners and families": ["IEP", "English learners", "co-teaching", "family communication", "inclusive classroom"],
+    "Curriculum and tools": ["Illustrative Mathematics", "Common Core", "Google Classroom", "classroom management", "after-school tutoring"]
+  },
+  "faq": [
+    {
+      "q": "Should a teacher resume include a teaching philosophy?",
+      "a": "Usually not as a separate statement. Schools often ask for one in the application, and your resume has limited space. Let your bullets show your approach through what you did, such as small-group intervention or family updates. If you want a short summary line, keep it to two sentences and tie it to results."
+    },
+    {
+      "q": "How do I tailor a teacher resume when changing states?",
+      "a": "Put your current license and your reciprocity or transfer status near the top, with dates. Use the new state's terms for standards and grade bands when you know them. Describe your curriculum and results the same way, because those carry over. Applicants who make the license path clear are easier for schools to consider."
+    },
+    {
+      "q": "How long should a teaching resume be?",
+      "a": "One page for fewer than ten years of experience, with the license, the grades and the curriculum on the first screen. Two pages is acceptable for a long career with leadership roles. Remove older jobs outside education, and keep professional development to training that relates to the posting."
+    }
+  ]
+}

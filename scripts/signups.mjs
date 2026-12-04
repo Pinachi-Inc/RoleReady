@@ -3,7 +3,7 @@
 //   npm run signups                      all time
 //   npm run signups -- --since 2026-10-27
 //   npm run signups -- --since 2026-10-27 --by content    (or: campaign, method)
-//   npm run signups -- --by channel                       meta / reddit / other
+//   npm run signups -- --by channel                       meta / reddit / seo / other
 //
 // Needs FIREBASE_SERVICE_ACCOUNT (read from .env). Accounts created before tracking existed
 // have no source and are counted as "untracked".

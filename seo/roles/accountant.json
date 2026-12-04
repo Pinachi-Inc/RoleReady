@@ -1,0 +1,141 @@
+{
+  "slug": "accountant",
+  "role": "Accountant",
+  "roleLower": "accountant",
+  "article": "an",
+  "family": "finance",
+  "updated": "2026-12-05",
+  "metaDescription": "See how to tailor an accountant resume to a job description, with a sample staff accountant posting, a before and after example and accounting keywords.",
+  "intro": [
+    "Accounting postings are specific about software, the close process and the kind of entity you will support, and reviewers check for those words quickly. A resume that says detail-oriented and proficient in accounting software gets passed over for one that names the general ledger system, the number of entities and the days it took to close the books.",
+    "This guide uses a sample staff accountant posting at a mid-sized distribution company, and a fictional accountant named Tomas. His generic resume lists tasks. The tailored version puts the close timeline, the reconciliations and the software he used in the order the posting asks, using only what he really did."
+  ],
+  "posting": {
+    "title": "Staff Accountant, Month-End Close",
+    "company": "Cedarpoint Distribution",
+    "location": "Indianapolis, IN",
+    "summary": "Cedarpoint distributes industrial supplies from four warehouses. We need a staff accountant to support the month-end close, own account reconciliations and help prepare financial statements for two entities.",
+    "responsibilities": [
+      "Prepare journal entries and account reconciliations for the month-end close",
+      "Reconcile bank, inventory and accounts payable balances",
+      "Support preparation of financial statements for two entities",
+      "Assist with the annual audit by providing schedules and support",
+      "Identify and resolve variances between the ledger and subledgers"
+    ],
+    "requirements": [
+      "Bachelor's degree in accounting",
+      "Two or more years of general ledger experience",
+      "Working knowledge of NetSuite or a similar ERP and advanced Excel",
+      "Experience with inventory accounting is a plus",
+      "CPA or progress toward the CPA exam preferred"
+    ]
+  },
+  "signals": [
+    { "phrase": "month-end close", "means": "Timeliness is the job, so they want to know you have worked under close deadlines.", "prove": "State the close calendar you supported, such as day 5, and what you owned in it." },
+    { "phrase": "account reconciliations", "means": "Accuracy and documentation are being screened.", "prove": "Name the accounts you reconciled, how many, and how often." },
+    { "phrase": "two entities", "means": "They need someone who can handle intercompany items and more than one ledger.", "prove": "State the number of entities you supported, even if it was fewer." },
+    { "phrase": "NetSuite or a similar ERP and advanced Excel", "means": "You should work in the system without training, and handle large datasets in Excel.", "prove": "Name your ERP and the Excel functions you used, such as pivot tables and lookups." },
+    { "phrase": "inventory accounting", "means": "Their balance sheet is driven by stock, so this experience reduces risk.", "prove": "Mention inventory reconciliations, cost adjustments or count work you handled." },
+    { "phrase": "progress toward the CPA exam", "means": "They like candidates who are still moving forward in the profession.", "prove": "List which exam sections you passed and your planned timeline." }
+  ],
+  "candidate": {
+    "name": "Tomas",
+    "background": "Tomas has three years of experience as a staff accountant at a regional building supply company and is applying to a distribution business.",
+    "facts": [
+      "Prepared journal entries and reconciled bank and accounts payable accounts every month in NetSuite",
+      "Supported a month-end close completed by business day 6, down from day 9 before he built a checklist",
+      "Supported financial statements for one entity and helped with intercompany entries for a second",
+      "Reconciled inventory balances to the warehouse system and investigated variances",
+      "Provided schedules to external auditors for two annual audits",
+      "Passed two sections of the CPA exam and is preparing for the other two",
+      "Used pivot tables, XLOOKUP and Power Query in Excel for reconciliations"
+    ]
+  },
+  "before": {
+    "summary": "Detail-oriented accountant with three years of experience in general accounting. Strong analytical skills and a commitment to accuracy.",
+    "bullets": [
+      "Performed general ledger accounting and monthly reconciliations",
+      "Assisted with month-end close and financial reporting",
+      "Worked with auditors during annual audits",
+      "Used accounting software and Excel to prepare reports"
+    ],
+    "skills": ["General ledger", "Reconciliations", "NetSuite", "Excel", "Accounts payable", "Financial reporting", "GAAP", "Attention to detail", "QuickBooks"]
+  },
+  "after": {
+    "summary": "[[Staff accountant]] with three years of [[month-end close]] and [[account reconciliations]] experience in [[NetSuite]]. Passed two sections of the CPA exam, with [[inventory]] and two-entity reporting experience.",
+    "bullets": [
+      {
+        "text": "Prepared [[journal entries]] and completed [[account reconciliations]] for bank and accounts payable in [[NetSuite]] each month, and cut the [[month-end close]] from day 9 to day 6 with a checklist",
+        "why": "Matches the core close responsibility and shows a measurable improvement."
+      },
+      {
+        "text": "Reconciled [[inventory]] balances to the warehouse system and investigated variances",
+        "why": "Directly answers the inventory reconciliation and variance responsibilities."
+      },
+      {
+        "text": "Supported [[financial statements]] for one entity and intercompany entries for a second",
+        "why": "Shows the closest real match to the two-entity requirement without overstating it."
+      },
+      {
+        "text": "Built reconciliations with pivot tables, XLOOKUP and Power Query in Excel, and provided schedules to external auditors for two annual [[audit]]s",
+        "why": "Covers advanced Excel and the audit support responsibility."
+      }
+    ],
+    "skills": ["Month-end close", "Account reconciliations", "NetSuite", "Advanced Excel", "Inventory accounting", "Intercompany entries", "Audit support", "Accounts payable", "GAAP", "CPA candidate (2 of 4 sections)"]
+  },
+  "tips": [
+    {
+      "title": "Give your close timeline in business days",
+      "body": "The speed and reliability of the close is the first thing an accounting manager wants to know. State the business day your team closed by, and what you were responsible for inside it. If you shortened it, say from what to what. Even a modest improvement shows you notice process, which a title list does not."
+    },
+    {
+      "title": "Name the ledger and the volume",
+      "body": "Reconciling five accounts and reconciling fifty are different jobs. Give the number of accounts, entities, or transactions you handled and the system you used. If you worked in QuickBooks and the posting wants NetSuite, say that you know the ledger logic and have used a comparable ERP, and do not claim the one you did not use."
+    },
+    {
+      "title": "Be specific with Excel",
+      "body": "Advanced Excel means different things to different managers. Name the functions you actually relied on, such as pivot tables, XLOOKUP, or Power Query, and one reconciliation or report you built with them. Specific tools make the claim believable and show you can work with large datasets without exporting them to someone else."
+    },
+    {
+      "title": "Show the CPA path honestly",
+      "body": "If the posting prefers a CPA or progress toward it, list the sections you have passed and the sections you plan to take. Do not write CPA candidate unless you have passed a section or are officially eligible. A clear timeline helps a hiring manager plan, and a vague claim leads to an awkward question in the interview."
+    },
+    {
+      "title": "Describe how you handled variances",
+      "body": "Accountants are valued for finding what does not tie out. Give one example of a variance you traced, what caused it, and what you changed so it did not happen again. Keep the details general enough to protect your employer, but specific enough to show how you think."
+    }
+  ],
+  "mistakes": [
+    {
+      "title": "Writing detail-oriented as a skill",
+      "body": "Every accountant claims it. Show it with a reconciliation you finished with zero unexplained items, or an error you caught before the audit."
+    },
+    {
+      "title": "Leaving out the ERP and entity count",
+      "body": "The reviewer is checking whether you can start work quickly. Put the system and the number of entities in your first bullet."
+    },
+    {
+      "title": "Listing duties from every job in the same detail",
+      "body": "Older roles deserve one line. Give the most space to the experience that matches this month-end close job."
+    }
+  ],
+  "keywords": {
+    "Close and reporting": ["month-end close", "journal entries", "account reconciliations", "financial statements", "intercompany", "variance analysis"],
+    "Systems": ["NetSuite", "QuickBooks", "Excel", "pivot tables", "XLOOKUP", "Power Query"],
+    "Credentials and standards": ["CPA", "GAAP", "audit support", "inventory accounting", "accounts payable"]
+  },
+  "faq": [
+    {
+      "q": "Do I need a CPA to be an accountant?",
+      "a": "Not for every role. Many staff accountant postings prefer a CPA or progress toward it, but accept strong experience without one. If you are partway through, list the sections you have passed. If you are not pursuing it, focus on systems, close experience and accuracy, and be prepared to say why."
+    },
+    {
+      "q": "How should I describe software I know only partly?",
+      "a": "Separate daily-use tools from ones you have touched. List the ERP and Excel features you use regularly first, and mention others only if the posting asks for them and you can describe what you did. Overstating a system leads to a practical test in the interview that is hard to pass."
+    },
+    {
+      "q": "What if my experience is in a different industry?",
+      "a": "The close, reconciliations and audit support carry over. Describe them in the posting's terms and note any related areas, such as inventory, revenue or payroll. Briefly say what is different and how you plan to learn it. Hiring managers usually prefer a candidate who is honest about the gap."
+    }
+  ]
+}
