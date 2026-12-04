@@ -1,0 +1,140 @@
+{
+  "slug": "digital-marketing-specialist",
+  "role": "Digital Marketing Specialist",
+  "roleLower": "digital marketing specialist",
+  "article": "a",
+  "family": "marketing",
+  "updated": "2026-12-05",
+  "metaDescription": "See how to tailor a digital marketing specialist resume to a job description, with a sample posting, a before and after example and keywords to use.",
+  "intro": [
+    "Digital marketing specialist postings list a stack of channels, but the person hiring usually needs one or two done well: paid search, email, search optimization or analytics. They read your resume for the channels you have actually run, the budget or list size you handled and the metric that moved. Skills lists with every platform give no sense of depth.",
+    "This guide uses a sample posting for a specialist at an online pet supplies shop, and a fictional candidate named Nadia. Her generic resume lists platforms. The tailored version names her campaigns, her numbers and her tools, taken only from what she really did."
+  ],
+  "posting": {
+    "title": "Digital Marketing Specialist, E-commerce",
+    "company": "Wagtail Pet Supply",
+    "location": "Remote, US",
+    "summary": "Wagtail is an online shop for pet food and supplies. The digital marketing specialist runs email, paid social and search optimization to grow repeat orders.",
+    "responsibilities": [
+      "Plan and send weekly email campaigns and automated flows in Klaviyo",
+      "Run paid social campaigns on Meta with a 6,000 dollar monthly budget",
+      "Improve product page content for search with keyword research",
+      "Report on revenue, conversion rate and return on ad spend in Google Analytics",
+      "Test subject lines, creative and landing pages"
+    ],
+    "requirements": [
+      "Two or more years of digital marketing experience, preferably in e-commerce",
+      "Hands-on experience with Klaviyo or a similar email platform",
+      "Experience managing paid social budgets",
+      "Working knowledge of SEO and Google Analytics",
+      "Strong copywriting skills"
+    ]
+  },
+  "signals": [
+    { "phrase": "weekly email campaigns and automated flows in Klaviyo", "means": "Email drives much of their revenue.", "prove": "Name the platform, the list size and a flow you built." },
+    { "phrase": "6,000 dollar monthly budget", "means": "Paid spend responsibility is real but modest.", "prove": "State the largest monthly budget you managed." },
+    { "phrase": "keyword research", "means": "Search content is part of the role.", "prove": "Describe pages you improved and the effect." },
+    { "phrase": "return on ad spend", "means": "They judge paid work by revenue, not clicks.", "prove": "Give a return on ad spend figure." },
+    { "phrase": "Test subject lines, creative and landing pages", "means": "A testing mindset is expected.", "prove": "Describe one test and its result." },
+    { "phrase": "Strong copywriting skills", "means": "You will write most of the content.", "prove": "Mention what you wrote, such as email and ad copy." }
+  ],
+  "candidate": {
+    "name": "Nadia",
+    "background": "Nadia has two years of marketing experience at an online jewelry retailer.",
+    "facts": [
+      "Sent weekly emails to a list of about 40,000 in Klaviyo and built a welcome flow and an abandoned cart flow",
+      "The abandoned cart flow brought in about 9 percent of monthly email revenue",
+      "Managed a Meta ads budget of about 5,000 dollars a month with a return on ad spend near 2.8",
+      "Rewrote 30 product page titles and descriptions after keyword research and saw organic traffic to those pages rise 22 percent",
+      "Ran subject line tests on about half of the campaigns",
+      "Wrote the email and ad copy herself and reported weekly in Google Analytics"
+    ]
+  },
+  "before": {
+    "summary": "Results-driven digital marketer with two years of experience in e-commerce. Skilled in email, social media and SEO.",
+    "bullets": [
+      "Managed email marketing campaigns",
+      "Ran social media advertising campaigns",
+      "Optimized website content for search engines",
+      "Analyzed marketing performance data"
+    ],
+    "skills": ["Klaviyo", "Meta Ads", "SEO", "Google Analytics", "Copywriting", "A/B testing", "Email automation", "Keyword research", "Social media"]
+  },
+  "after": {
+    "summary": "[[Digital marketing]] specialist with two years in e-commerce, running weekly [[email campaigns]] to about 40,000 subscribers in [[Klaviyo]] and [[paid social]] on about 5,000 dollars a month with a return on ad spend near 2.8.",
+    "bullets": [
+      {
+        "text": "Sent weekly [[email campaigns]] to about 40,000 subscribers in [[Klaviyo]] and built a welcome flow and an abandoned cart flow that brought in about 9 percent of monthly email revenue",
+        "why": "Matches the email and automation responsibility with list size and results."
+      },
+      {
+        "text": "Managed a Meta budget of about 5,000 dollars a month with a [[return on ad spend]] near 2.8",
+        "why": "Answers the paid social budget responsibility with the return metric."
+      },
+      {
+        "text": "Rewrote 30 product page titles and descriptions after [[keyword research]], and organic traffic to them rose 22 percent",
+        "why": "Mirrors the search content responsibility with a measured result."
+      },
+      {
+        "text": "Ran subject line tests on about half of campaigns, wrote the email and ad copy, and reported weekly in [[Google Analytics]]",
+        "why": "Covers testing, copywriting and reporting."
+      }
+    ],
+    "skills": ["Klaviyo", "Meta Ads", "SEO", "Google Analytics", "Copywriting", "A/B testing", "Email automation", "Keyword research", "Abandoned cart flows"]
+  },
+  "tips": [
+    {
+      "title": "Say which two channels you are best at",
+      "body": "Hiring managers for generalist roles still want depth. Lead with the one or two channels the posting weights most, such as email and paid social, and give their scale. Smaller channels can sit in one line. A resume that lists a dozen channels at equal weight leaves them guessing about where you would actually be useful."
+    },
+    {
+      "title": "Use list size and revenue share for email",
+      "body": "Email results mean more with a base. Give your list size, send cadence and what share of revenue email or a specific flow drove. If you cannot share dollars, share percentages. Name the platform, since Klaviyo and similar tools have different automation features. An abandoned cart flow with a revenue share is a particularly clear proof."
+    },
+    {
+      "title": "Report return, not just clicks",
+      "body": "Paid social results are judged by what they earned. Give the monthly budget and your return on ad spend or cost per purchase. If you worked with a small test budget, state it honestly. Reviewers who see a return figure assume you understand profit, which separates specialists from people who only run ads."
+    },
+    {
+      "title": "Show a test with a result",
+      "body": "Testing is easy to claim and hard to show. Describe one test, such as subject lines, with what you tried and what you learned. It does not have to be a big win. A clear description shows method, and it shows that you decide with data, which the posting names as an expectation."
+    },
+    {
+      "title": "Let your writing show",
+      "body": "Copywriting appears in nearly every digital marketing posting. Make sure your own resume is clear and free of errors, and say what you wrote, such as emails, ad copy or product descriptions. If you can link a few examples, choose ones that match the posting's brand style and keep them short."
+    }
+  ],
+  "mistakes": [
+    {
+      "title": "Listing platforms without scale",
+      "body": "Name the list size, budget or traffic that went with each platform."
+    },
+    {
+      "title": "Reporting vanity metrics",
+      "body": "Impressions and followers rarely matter here. Prefer revenue, orders and return."
+    },
+    {
+      "title": "Claiming SEO expertise from a single task",
+      "body": "Describe exactly what you did, such as rewriting product pages."
+    }
+  ],
+  "keywords": {
+    "Email": ["Klaviyo", "email campaigns", "automated flows", "abandoned cart", "segmentation", "subject line tests"],
+    "Paid and search": ["paid social", "Meta Ads", "return on ad spend", "keyword research", "SEO", "landing pages"],
+    "Analytics": ["Google Analytics", "conversion rate", "revenue reporting", "A/B testing", "copywriting"]
+  },
+  "faq": [
+    {
+      "q": "Do I need certifications for digital marketing?",
+      "a": "They can help early in your career, such as Google Analytics or platform certificates. List the ones related to the posting with the year. Evidence from real campaigns, with numbers, is usually more persuasive than a certificate."
+    },
+    {
+      "q": "How do I show results if I only worked on a small budget?",
+      "a": "State the budget honestly and focus on efficiency and learning, such as return, cost per order or tests run. Hiring managers know that small accounts teach discipline. Do not inflate. A clear small result is more credible than a vague large one."
+    },
+    {
+      "q": "What if I have no e-commerce experience?",
+      "a": "Describe your campaigns in terms that transfer, such as list size, conversion and revenue. Name the tools you used. Show interest in the posting's industry and any related projects, such as a small shop you ran, and say plainly what is new."
+    }
+  ]
+}
