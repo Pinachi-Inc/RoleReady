@@ -1,0 +1,140 @@
+{
+  "slug": "supply-chain-analyst",
+  "role": "Supply Chain Analyst",
+  "roleLower": "supply chain analyst",
+  "article": "a",
+  "family": "operations",
+  "updated": "2026-12-05",
+  "metaDescription": "See how to tailor a supply chain analyst resume to a job description, with a sample posting, a before and after example and supply chain keywords to use.",
+  "intro": [
+    "Supply chain analyst postings blend data skill with operations knowledge. The reviewer wants to see the part of the chain you worked on, such as demand planning, inventory or transportation, the volume and the systems you used, and what your analysis changed. A list of skills such as problem solving and Excel does not show it.",
+    "This guide uses a sample posting for an inventory-focused analyst at a food distributor, and a fictional candidate named Mateo. His generic resume lists analysis tasks. The tailored version names his forecasts, his inventory results and his tools, drawn only from what he actually did."
+  ],
+  "posting": {
+    "title": "Supply Chain Analyst, Inventory Planning",
+    "company": "Greenfurrow Foods",
+    "location": "Memphis, TN",
+    "summary": "Greenfurrow distributes refrigerated and dry foods to restaurants and grocers from two warehouses. The analyst keeps inventory levels right, supports demand forecasting and works with buyers and warehouse managers.",
+    "responsibilities": [
+      "Maintain demand forecasts for about 4,000 SKUs and review accuracy monthly",
+      "Set safety stock and reorder points to reduce stockouts and spoilage",
+      "Analyze inventory turns, fill rate and excess stock in SAP and Excel",
+      "Build dashboards in Power BI for buyers and warehouse managers",
+      "Work with suppliers and buyers to resolve shortages"
+    ],
+    "requirements": [
+      "Two or more years in supply chain, inventory or demand planning",
+      "Advanced Excel and experience with SAP or a similar ERP",
+      "Experience with Power BI or Tableau",
+      "Understanding of safety stock and inventory metrics",
+      "Clear communication with buyers and operations"
+    ]
+  },
+  "signals": [
+    { "phrase": "demand forecasts for about 4,000 SKUs", "means": "Forecasting at scale is the core task.", "prove": "State the number of SKUs and your forecast accuracy." },
+    { "phrase": "safety stock and reorder points", "means": "They want inventory policy knowledge.", "prove": "Describe how you set them and the result." },
+    { "phrase": "stockouts and spoilage", "means": "Food-specific risk.", "prove": "Give a stockout or waste number." },
+    { "phrase": "SAP", "means": "Their ERP.", "prove": "Name your ERP." },
+    { "phrase": "fill rate", "means": "A service metric they track.", "prove": "State the fill rate you supported." },
+    { "phrase": "resolve shortages", "means": "Day-to-day firefighting.", "prove": "Describe a shortage you handled." }
+  ],
+  "candidate": {
+    "name": "Mateo",
+    "background": "Mateo has three years of experience as an inventory analyst at a regional hardware distributor.",
+    "facts": [
+      "Maintained demand forecasts for about 3,000 SKUs and reviewed forecast accuracy monthly",
+      "Reset safety stock and reorder points for the top 400 items and cut stockouts on them by about a quarter",
+      "Tracked inventory turns, fill rate and excess stock in SAP and Excel",
+      "Built three Power BI dashboards used by buyers and the warehouse manager",
+      "Called suppliers and worked with buyers on shortages on weekly calls",
+      "Lifted fill rate from 93 percent to 96 percent over a year"
+    ]
+  },
+  "before": {
+    "summary": "Analytical supply chain professional with three years of experience in inventory management. Strong problem solver with advanced Excel skills.",
+    "bullets": [
+      "Forecasted demand and managed inventory levels",
+      "Analyzed inventory data to identify issues",
+      "Created reports and dashboards",
+      "Worked with suppliers and buyers"
+    ],
+    "skills": ["Demand forecasting", "Inventory management", "SAP", "Excel", "Power BI", "Safety stock", "Fill rate", "Supplier communication", "Data analysis"]
+  },
+  "after": {
+    "summary": "[[Supply chain analyst]] with three years of experience maintaining [[demand forecasts]] for about 3,000 SKUs, setting [[safety stock]] and tracking [[fill rate]] in SAP. Lifted fill rate from 93 to 96 percent in a year.",
+    "bullets": [
+      {
+        "text": "Maintained [[demand forecasts]] for about 3,000 SKUs and reviewed forecast accuracy monthly",
+        "why": "Matches the forecasting responsibility with comparable scale."
+      },
+      {
+        "text": "Reset [[safety stock]] and reorder points for the top 400 items, cutting stockouts on them by about a quarter",
+        "why": "Answers the inventory policy responsibility with a result."
+      },
+      {
+        "text": "Tracked inventory turns, [[fill rate]] and excess stock in SAP and Excel, lifting fill rate from 93 to 96 percent over a year",
+        "why": "Mirrors the analysis responsibility and the named metric."
+      },
+      {
+        "text": "Built three [[Power BI]] dashboards for buyers and the warehouse manager, and worked with buyers on weekly calls to resolve [[shortages]]",
+        "why": "Covers dashboards and shortage resolution."
+      }
+    ],
+    "skills": ["Demand forecasting", "Inventory management", "SAP", "Excel", "Power BI", "Safety stock", "Fill rate", "Reorder points", "Supplier communication"]
+  },
+  "tips": [
+    {
+      "title": "Give the number of items you planned",
+      "body": "Planning 300 SKUs and planning 4,000 are different jobs. Give your SKU count and the category, such as fresh, dry or hardware. If the posting is bigger, say so plainly and focus on how you handled the top items and exceptions. Scale helps an operations manager judge how quickly you could take over."
+    },
+    {
+      "title": "Show a service and inventory result together",
+      "body": "A change in fill rate is stronger when paired with the cost side, such as inventory turns or excess stock. If you improved one at the expense of the other, explain the balance. Give a before and after, with the time frame. Planners are judged on both, and this shows you can think about the trade-off."
+    },
+    {
+      "title": "Explain how you set inventory targets",
+      "body": "Safety stock and reorder points are core concepts. Describe your method in a line, such as using demand variability and lead time, and give a result. If you used the system's default settings, say what you changed. It shows that you understand the basis for the numbers, which interviewers often test."
+    },
+    {
+      "title": "Name your ERP and reporting tools",
+      "body": "SAP, Oracle, NetSuite and Epicor store the same ideas in different ways. Name yours and the reports or tables you used. If the posting names Power BI or Tableau, say which you used and who looked at your dashboards. A dashboard with named users is more credible than a claim of reporting skills."
+    },
+    {
+      "title": "Show you work with buyers and suppliers",
+      "body": "Analysis alone does not fill shelves. Mention regular conversations with buyers, warehouse managers or suppliers, and one shortage you helped solve. This signals communication and follow-through, which operations leaders consider as important as your Excel skills, and it matches the posting's expectation."
+    }
+  ],
+  "mistakes": [
+    {
+      "title": "Listing metrics without results",
+      "body": "Name the metric and what happened to it."
+    },
+    {
+      "title": "Skipping the product type",
+      "body": "Perishables, hardware and apparel behave differently. Name yours."
+    },
+    {
+      "title": "Describing dashboards without users",
+      "body": "State who used them and for what decisions."
+    }
+  ],
+  "keywords": {
+    "Planning": ["demand forecasting", "safety stock", "reorder points", "forecast accuracy", "SKU rationalization", "S&OP"],
+    "Metrics": ["fill rate", "inventory turns", "stockouts", "excess stock", "service level"],
+    "Tools": ["SAP", "Excel", "Power BI", "Tableau", "SQL", "ERP"]
+  },
+  "faq": [
+    {
+      "q": "Do I need APICS certification?",
+      "a": "It can help but is rarely required for analyst roles. List a CPIM or CSCP if you have one, or note that you are studying for it. Hands-on planning and analysis experience matters more."
+    },
+    {
+      "q": "How do I move into supply chain from another field?",
+      "a": "Use data analysis, inventory or purchasing experience from your previous work. Describe volumes, metrics and tools. Add training, such as a supply chain course. Say honestly where you are new."
+    },
+    {
+      "q": "Which Excel skills should I list?",
+      "a": "Name the ones you use for planning, such as pivot tables, lookups, scenarios and Power Query. Tie them to a task, such as monthly forecast accuracy. Avoid listing skills you have not used on real data."
+    }
+  ]
+}

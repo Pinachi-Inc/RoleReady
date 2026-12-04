@@ -1,0 +1,140 @@
+{
+  "slug": "content-writer",
+  "role": "Content Writer",
+  "roleLower": "content writer",
+  "article": "a",
+  "family": "marketing",
+  "updated": "2026-12-05",
+  "metaDescription": "See how to tailor a content writer resume to a job description, with a sample B2B blog posting, a before and after example and keywords to use.",
+  "intro": [
+    "Content writer postings are read by people who judge writing for a living, so your resume is the first sample. They look for the kind of content you have written, the audience, how much and how often, and whether the writing produced traffic or leads. A list of adjectives like creative and detail-oriented does not show that.",
+    "This guide uses a sample posting for a writer at a B2B payroll software company, and a fictional candidate named Colin. His generic resume lists writing types. The tailored version names his articles, his traffic results and his tools, drawn only from what he actually did."
+  ],
+  "posting": {
+    "title": "Content Writer, B2B Software Blog",
+    "company": "Paperlark Payroll",
+    "location": "Remote, US",
+    "summary": "Paperlark makes payroll software for small businesses. The content writer produces blog posts, guides and email newsletters for owners and office managers, working with an SEO lead and a designer.",
+    "responsibilities": [
+      "Write four to six blog posts a month, 1,200 to 2,000 words each",
+      "Research topics with SEO keywords and interview subject matter experts",
+      "Write and edit email newsletters and one long guide each quarter",
+      "Update older articles to keep them accurate and ranking",
+      "Report on organic traffic and sign-ups from content"
+    ],
+    "requirements": [
+      "Two or more years of professional content writing, preferably B2B",
+      "Portfolio of published articles",
+      "Working knowledge of SEO and tools like Ahrefs or Semrush",
+      "Strong editing skills and a clear, practical voice",
+      "Ability to explain complex topics simply"
+    ]
+  },
+  "signals": [
+    { "phrase": "four to six blog posts a month, 1,200 to 2,000 words", "means": "They need volume and length.", "prove": "State posts per month and typical length." },
+    { "phrase": "SEO keywords", "means": "Articles are planned around search demand.", "prove": "Name your keyword tool and an article that ranked." },
+    { "phrase": "interview subject matter experts", "means": "Accuracy comes from conversations, not just research.", "prove": "Mention interviews you conducted." },
+    { "phrase": "Update older articles", "means": "Content maintenance is a real task.", "prove": "Describe refreshes and their traffic effect." },
+    { "phrase": "organic traffic and sign-ups", "means": "Content is judged by business results.", "prove": "Give a traffic or lead number." },
+    { "phrase": "Portfolio of published articles", "means": "They will read your clips.", "prove": "Link three clips close to the topic." }
+  ],
+  "candidate": {
+    "name": "Colin",
+    "background": "Colin has three years of content writing experience at an HR software company.",
+    "facts": [
+      "Wrote five blog posts a month of about 1,500 words for HR managers at small companies",
+      "Used Semrush for keyword research and planned articles around search terms",
+      "Interviewed HR consultants and customers for about a third of his articles",
+      "Refreshed 20 older posts and organic traffic to them rose about 35 percent",
+      "Wrote a monthly newsletter sent to about 12,000 subscribers",
+      "Three of his articles ranked on the first page of Google for their main keyword"
+    ]
+  },
+  "before": {
+    "summary": "Versatile content writer with three years of experience creating engaging content. Skilled storyteller with strong research and editing abilities.",
+    "bullets": [
+      "Wrote blog posts and articles for an HR software company",
+      "Researched topics and optimized content for search",
+      "Interviewed experts and customers",
+      "Managed email newsletters"
+    ],
+    "skills": ["Blog writing", "SEO writing", "Semrush", "Editing", "Interviewing", "Email newsletters", "Content calendar", "WordPress", "Research"]
+  },
+  "after": {
+    "summary": "[[Content writer]] with three years of B2B experience, writing five [[blog posts]] a month of about 1,500 words. Plans articles with [[SEO keywords]] in Semrush, and three ranked on the first page of Google.",
+    "bullets": [
+      {
+        "text": "Wrote five [[blog posts]] a month of about 1,500 words for HR managers at small companies, with three ranking on the first page of Google",
+        "why": "Matches the volume and length, with a search result."
+      },
+      {
+        "text": "Planned articles around [[SEO keywords]] using Semrush, and interviewed [[subject matter experts]] such as HR consultants and customers for about a third of them",
+        "why": "Mirrors the research and interview responsibility."
+      },
+      {
+        "text": "Refreshed 20 older articles and lifted [[organic traffic]] to them about 35 percent",
+        "why": "Answers the update responsibility with a measured effect."
+      },
+      {
+        "text": "Wrote a monthly [[email newsletter]] sent to about 12,000 subscribers",
+        "why": "Covers the newsletter responsibility with a list size."
+      }
+    ],
+    "skills": ["Blog writing", "SEO writing", "Semrush", "Editing", "Interviewing", "Email newsletters", "Content refreshes", "WordPress", "Research"]
+  },
+  "tips": [
+    {
+      "title": "Give posts per month and typical length",
+      "body": "An editor wants to know whether you can keep pace. State how many pieces you wrote per month and their usual length, as the posting does. If your output was higher or lower, say so honestly. A reader who sees five 1,500 word posts a month can picture your workload and how it compares to theirs."
+    },
+    {
+      "title": "Connect articles to search results",
+      "body": "B2B writers are judged by whether articles bring traffic. Mention keywords, rankings and the tool you used to find them. If three articles reached the first page, say so. If you did not have access to rankings, describe how you chose topics. Be accurate about what was your decision and what the SEO team set."
+    },
+    {
+      "title": "Show you talk to real people",
+      "body": "Interviews separate useful articles from generic ones. State how many pieces included interviews and with whom, such as customers or consultants. It tells the editor that you add original material, and that you can handle accuracy and quotes, which is critical for a company that sells to small business owners."
+    },
+    {
+      "title": "Include updates, not only new posts",
+      "body": "Many content programs depend on refreshing older articles. If you did, say how many and what happened to traffic. This is a measurable result that shows you care about accuracy and the long life of content. It also directly matches a responsibility that most applicants ignore."
+    },
+    {
+      "title": "Pick portfolio clips with care",
+      "body": "Link three pieces that match the audience and subject of the job, with a short note on each saying the goal and result. Make sure the pages load and credit you correctly. Include one long guide if you have written it. Do not link everything, since a focused set is easier to read."
+    }
+  ],
+  "mistakes": [
+    {
+      "title": "Describing writing in general terms",
+      "body": "Name the audience, topic, length and the number of pieces."
+    },
+    {
+      "title": "Typos or unclear sentences on the resume",
+      "body": "The resume is your first writing sample. Edit it hard."
+    },
+    {
+      "title": "Claiming SEO ownership you did not have",
+      "body": "State what you did, such as keyword research for your own articles."
+    }
+  ],
+  "keywords": {
+    "Writing": ["blog posts", "long-form guides", "email newsletters", "editing", "subject matter experts", "interviews"],
+    "SEO": ["SEO keywords", "Semrush", "Ahrefs", "organic traffic", "content refreshes", "search intent"],
+    "Process": ["content calendar", "WordPress", "style guide", "B2B", "case studies"]
+  },
+  "faq": [
+    {
+      "q": "How many writing samples should I link?",
+      "a": "Three is a good number. Choose pieces that match the posting's audience and format, and add a one-line note on each. Make sure the links work and credit you. If your best work is unpublished or under agreement, share a document and explain."
+    },
+    {
+      "q": "Can I be a B2B writer without B2B experience?",
+      "a": "Yes, if you show you can write for business audiences. Use samples about business or technical topics, and describe interviews and research. Be honest that your clients were different, and show how you learn a new subject quickly."
+    },
+    {
+      "q": "Do I need to know SEO?",
+      "a": "Most content writer postings expect basic knowledge. Know how to choose a keyword and structure an article around it. Name the tool you used and one result. If you have limited experience, say what you learned and where you worked with an SEO specialist."
+    }
+  ]
+}

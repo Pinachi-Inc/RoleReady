@@ -1,0 +1,205 @@
+{
+  "slug": "warehouse-associate",
+  "role": "Warehouse Associate",
+  "roleLower": "warehouse associate",
+  "article": "a",
+  "family": "operations",
+  "updated": "2026-12-05",
+  "metaDescription": "See how to tailor a warehouse associate resume to a job description, with a sample posting, a before and after example and warehouse keywords to use.",
+  "intro": [
+    "Warehouse associate postings are screened on a few practical things: the equipment you can operate, the pace you can sustain, your safety record and whether you can work the shift. A supervisor reading your resume wants to see numbers such as picks per hour and the type of operation, and they want it to be easy to find and clear.",
+    "This guide uses a sample posting for an associate at a regional grocery distribution center, and a fictional candidate named Luther. His generic resume lists duties. The tailored version names his equipment, his rates and his shifts, drawn only from what he actually did."
+  ],
+  "posting": {
+    "title": "Warehouse Associate, Order Selector",
+    "company": "Bayfield Distribution",
+    "location": "Jacksonville, FL",
+    "summary": "Bayfield runs a 250,000 square foot distribution center for grocery stores. Order selectors pick cases to pallets for store deliveries on night and early morning shifts.",
+    "responsibilities": [
+      "Pick orders using a voice or scanner system at 150 or more cases an hour",
+      "Operate a pallet jack and stack pallets safely",
+      "Check orders for accuracy and label pallets correctly",
+      "Keep aisles clear and follow safety rules",
+      "Work overtime when volume is high"
+    ],
+    "requirements": [
+      "Previous warehouse or distribution experience preferred",
+      "Ability to lift 50 pounds repeatedly and work in cold areas",
+      "Forklift certification is a plus",
+      "Reliable attendance and ability to work nights",
+      "Basic math and reading skills"
+    ]
+  },
+  "signals": [
+    {
+      "phrase": "150 or more cases an hour",
+      "means": "Productivity rate is the key measure.",
+      "prove": "State your picks per hour."
+    },
+    {
+      "phrase": "voice or scanner system",
+      "means": "They need someone used to guided picking.",
+      "prove": "Name the systems you used."
+    },
+    {
+      "phrase": "pallet jack",
+      "means": "Equipment skill matters.",
+      "prove": "List equipment you operate."
+    },
+    {
+      "phrase": "Forklift certification",
+      "means": "A plus that opens other roles.",
+      "prove": "State your certification and date."
+    },
+    {
+      "phrase": "work in cold areas",
+      "means": "Grocery warehouses have coolers and freezers.",
+      "prove": "Mention any cold work."
+    },
+    {
+      "phrase": "Reliable attendance",
+      "means": "Coverage and punctuality are valued.",
+      "prove": "Give your attendance record."
+    }
+  ],
+  "candidate": {
+    "name": "Luther",
+    "background": "Luther has two years of experience at a packaging warehouse.",
+    "facts": [
+      "Picked orders with a handheld scanner at about 160 units an hour",
+      "Operated a pallet jack and an electric pallet jack daily",
+      "Checked pick accuracy and labeled pallets, with an accuracy rate near 99.5 percent",
+      "Held an OSHA forklift certification issued last year",
+      "Worked night shift and regular overtime during peak season",
+      "Lifted boxes of up to 50 pounds and worked in a cooled area of the warehouse",
+      "Did not miss a shift in his last six months"
+    ]
+  },
+  "before": {
+    "summary": "Hardworking warehouse associate with two years of experience in fast-paced environments. Reliable team player with strong work ethic.",
+    "bullets": [
+      "Picked and packed orders",
+      "Operated warehouse equipment",
+      "Maintained a clean and safe work area",
+      "Worked overtime when needed"
+    ],
+    "skills": [
+      "Order picking",
+      "Scanner",
+      "Pallet jack",
+      "Forklift certified",
+      "Packing",
+      "Labeling",
+      "Safety",
+      "Teamwork",
+      "Overtime"
+    ]
+  },
+  "after": {
+    "summary": "[[Warehouse associate]] with two years of order picking experience at about 160 units an hour using a scanner. OSHA [[forklift certification]], comfortable on [[nights]] and in cooled areas, with no missed shifts in six months.",
+    "bullets": [
+      {
+        "text": "Picked orders with a handheld [[scanner]] at about 160 units an hour",
+        "why": "Matches the pick rate and the guided picking system."
+      },
+      {
+        "text": "Operated a [[pallet jack]] and an electric pallet jack daily, and held an OSHA [[forklift certification]] issued last year",
+        "why": "Answers the equipment responsibility and the certification plus."
+      },
+      {
+        "text": "Checked pick [[accuracy]] and labeled pallets, with an accuracy rate near 99.5 percent",
+        "why": "Mirrors the accuracy responsibility with a figure."
+      },
+      {
+        "text": "Worked [[nights]] and regular [[overtime]] in peak season, lifted boxes of up to 50 pounds, and did not miss a shift in the last six months",
+        "why": "Covers shift, overtime, lifting and attendance."
+      }
+    ],
+    "skills": [
+      "Order picking",
+      "Scanner",
+      "Pallet jack",
+      "Electric pallet jack",
+      "Forklift certified",
+      "Labeling",
+      "Pick accuracy",
+      "Night shift",
+      "Overtime"
+    ]
+  },
+  "tips": [
+    {
+      "title": "Give your pick rate",
+      "body": "Supervisors measure order selectors by units or cases per hour. If you know your rate, put it in the first bullet. If you are slower or faster than the posting's goal, state it anyway, since the hiring team can train for pace if you are accurate and reliable. A real number is better than saying fast."
+    },
+    {
+      "title": "List the equipment you are comfortable with",
+      "body": "Name the machines you have used, such as manual and electric pallet jacks, order pickers, reach trucks and forklifts. Add certification dates for any that require them. Do not list equipment you only observed, since a floor test is common. A precise list helps a supervisor place you on the right shift."
+    },
+    {
+      "title": "Show accuracy next to speed",
+      "body": "A fast selector who makes mistakes causes returns and rework. State your accuracy rate if you know it, or describe how you checked your picks. Many warehouses track mispicks per thousand, so a number such as 99.5 percent is easy for them to compare with their standard."
+    },
+    {
+      "title": "Mention conditions and shifts",
+      "body": "Cold rooms, nights and overtime are part of this job. If you have worked in them, say so briefly and with specifics, such as night shift and peak season overtime. This answers the posting's practical requirements and tells the supervisor that you will not be surprised by the schedule."
+    },
+    {
+      "title": "Include safety and attendance",
+      "body": "A clean safety record and good attendance are valued highly. State how long you worked without a lost-time incident if you know, and any safety training such as OSHA courses. Attendance is a common problem for warehouses, so a line like no missed shifts in six months helps."
+    }
+  ],
+  "mistakes": [
+    {
+      "title": "Writing hard worker as the headline",
+      "body": "Replace it with your rate, accuracy and attendance."
+    },
+    {
+      "title": "Leaving out certifications",
+      "body": "Forklift and safety training should be near the top."
+    },
+    {
+      "title": "Making the resume too long",
+      "body": "One page is enough. Supervisors scan for numbers and equipment."
+    }
+  ],
+  "keywords": {
+    "Picking": [
+      "order picking",
+      "scanner",
+      "voice picking",
+      "picks per hour",
+      "pick accuracy",
+      "labeling"
+    ],
+    "Equipment": [
+      "pallet jack",
+      "electric pallet jack",
+      "forklift",
+      "reach truck",
+      "order picker"
+    ],
+    "Conditions": [
+      "night shift",
+      "overtime",
+      "cold storage",
+      "lifting 50 pounds",
+      "OSHA",
+      "attendance"
+    ]
+  },
+  "faq": [
+    {
+      "q": "Do I need forklift certification?",
+      "a": "Not always. It is a plus for many warehouse jobs and required for forklift roles. If you hold it, list it with the date. Some employers train and certify new hires, so you can also say you are willing to be certified."
+    },
+    {
+      "q": "What if I have no warehouse experience?",
+      "a": "Use related work, such as retail stocking or delivery, with specifics like lifting and pace. Mention your reliability and the shifts you can work, since many distribution centers struggle to fill nights. Any safety or equipment training helps. Be honest that you are new to warehouses, and show that you are eager to learn the systems and the pace."
+    },
+    {
+      "q": "How should I describe physical requirements?",
+      "a": "State that you can meet them, and give examples such as lifting boxes or working in cooled areas. Do not overstate. If you have restrictions, discuss them with the employer when asked."
+    }
+  ]
+}

@@ -1,0 +1,140 @@
+{
+  "slug": "retail-sales-associate",
+  "role": "Retail Sales Associate",
+  "roleLower": "retail sales associate",
+  "article": "a",
+  "family": "sales",
+  "updated": "2026-12-05",
+  "metaDescription": "See how to tailor a retail sales associate resume to a job description, with a sample store posting, a before and after example and keywords to use.",
+  "intro": [
+    "Retail postings get a stack of resumes that all say friendly and reliable. The store manager is looking for something more specific: how much you sold, whether you can handle a cash register and a busy floor, and whether you can work the hours the store needs. Numbers and specifics move you to the top of a pile quickly.",
+    "This guide uses a sample posting for a sales associate at a home furnishings store, and a fictional candidate named Marisol. Her generic resume lists duties. The tailored version states her sales results, her transaction handling and her availability, using only what she actually did."
+  ],
+  "posting": {
+    "title": "Sales Associate, Home Furnishings",
+    "company": "Hollowbrook Home",
+    "location": "Scottsdale, AZ",
+    "summary": "Hollowbrook is a home furnishings store with a showroom of furniture, rugs and decor. Sales associates greet customers, suggest products and complete sales at the register.",
+    "responsibilities": [
+      "Greet and assist customers and suggest additional items to complete a room",
+      "Meet personal sales goals and contribute to store goals",
+      "Operate the register, process payments and handle returns",
+      "Keep displays and the sales floor clean and well stocked",
+      "Promote the store credit card and loyalty program"
+    ],
+    "requirements": [
+      "One or more years of retail sales experience",
+      "Ability to meet sales goals and add-on targets",
+      "Experience with a point-of-sale system and cash handling",
+      "Weekend and evening availability",
+      "Ability to lift 30 pounds and stand for long periods"
+    ]
+  },
+  "signals": [
+    { "phrase": "personal sales goals", "means": "Individual performance is tracked.", "prove": "State your sales goal and what percent you reached." },
+    { "phrase": "suggest additional items", "means": "Add-on sales matter to the store's average ticket.", "prove": "Give an add-on or units per transaction result." },
+    { "phrase": "point-of-sale system and cash handling", "means": "They want someone ready to run a register.", "prove": "Name the system and daily cash volume you handled." },
+    { "phrase": "store credit card and loyalty program", "means": "Sign-ups are a store goal.", "prove": "State your sign-up numbers." },
+    { "phrase": "Weekend and evening availability", "means": "Scheduling is a practical filter.", "prove": "Say your availability in your summary." },
+    { "phrase": "lift 30 pounds", "means": "A physical requirement they must confirm.", "prove": "Say that you meet it if true." }
+  ],
+  "candidate": {
+    "name": "Marisol",
+    "background": "Marisol has two years of retail experience at a clothing store.",
+    "facts": [
+      "Reached 108 percent of her monthly sales goal on average",
+      "Sold an add-on item in about four of ten transactions by suggesting accessories",
+      "Ran a Square register and handled up to 4,000 dollars in cash and card sales on a weekend shift",
+      "Signed up 25 customers for the store credit card in her last holiday season",
+      "Restocked displays and kept the fitting rooms and floor tidy",
+      "Worked weekends and evenings and lifted boxes of up to 40 pounds"
+    ]
+  },
+  "before": {
+    "summary": "Friendly and energetic sales associate with two years of retail experience. Passionate about helping customers find what they need.",
+    "bullets": [
+      "Provided excellent customer service",
+      "Operated cash register and handled transactions",
+      "Maintained store appearance and stocked shelves",
+      "Worked with team to meet sales goals"
+    ],
+    "skills": ["Customer service", "Cash handling", "Point of sale", "Merchandising", "Upselling", "Teamwork", "Communication", "Inventory", "Flexible schedule"]
+  },
+  "after": {
+    "summary": "[[Sales associate]] with two years in retail, reaching 108 percent of [[sales goals]] on average. Experienced with a [[point-of-sale]] system and [[cash handling]], available for [[weekend and evening]] shifts.",
+    "bullets": [
+      {
+        "text": "Reached 108 percent of the monthly [[sales goals]] on average and sold an [[add-on]] item in about four of ten transactions by suggesting accessories",
+        "why": "Matches the personal goal and add-on expectations with numbers."
+      },
+      {
+        "text": "Ran a Square register as a [[point-of-sale]] system and handled up to 4,000 dollars in cash and card sales on a weekend shift",
+        "why": "Answers the register and cash handling requirement with a volume."
+      },
+      {
+        "text": "Signed up 25 customers for the store [[credit card]] in the last holiday season",
+        "why": "Mirrors the store credit card responsibility with a result."
+      },
+      {
+        "text": "Restocked displays, kept the floor tidy, and worked [[weekend and evening]] shifts while lifting boxes of up to 40 pounds",
+        "why": "Covers the floor upkeep, availability and lifting requirements."
+      }
+    ],
+    "skills": ["Customer service", "Cash handling", "Square POS", "Merchandising", "Add-on sales", "Credit card sign-ups", "Stocking", "Weekend availability"]
+  },
+  "tips": [
+    {
+      "title": "Put your sales result in numbers",
+      "body": "Store managers hire people who sell. Give a percent of goal, a monthly total or a ranking if you have one. If your store did not track personal goals, use something you can measure, such as add-on items or credit card sign-ups. Specific numbers help a manager see you as someone who contributes to the store's results."
+    },
+    {
+      "title": "Show how you build the sale",
+      "body": "Suggesting additional items is a skill. Describe one approach you used, such as suggesting a matching item, and the result. If your store measured units per transaction, give your number. This shows the manager how you sell without claiming to be a great salesperson, which every other candidate also writes."
+    },
+    {
+      "title": "Name your register system and cash volume",
+      "body": "Store managers want to avoid training someone on basic cash handling. Say which point-of-sale system you used and roughly how much you processed in a shift. If you balanced a drawer, say that. If you handled returns and exceptions, mention it, since they are where mistakes tend to occur."
+    },
+    {
+      "title": "State your availability up front",
+      "body": "Retail scheduling is a major hiring factor. If the posting asks for weekends and evenings, say that you can work them, near the top of the resume. If your availability is limited, be honest. A clear statement saves time and shows that you read the posting carefully."
+    },
+    {
+      "title": "Include the physical parts of the job",
+      "body": "Retail work involves lifting and standing. If you have done it, mention the weights and tasks, such as unloading deliveries or restocking displays. The posting lists a lifting requirement, and a short matching line shows you can meet it. It also shows you are used to the work beyond the register."
+    }
+  ],
+  "mistakes": [
+    {
+      "title": "Listing personality traits",
+      "body": "Friendly and energetic are expected. Add results and responsibilities that show them."
+    },
+    {
+      "title": "Leaving out the store type",
+      "body": "A furniture showroom and a convenience store are different. Name the kind of store."
+    },
+    {
+      "title": "Ignoring availability",
+      "body": "Managers schedule around it. State it plainly."
+    }
+  ],
+  "keywords": {
+    "Selling": ["sales goals", "add-on sales", "units per transaction", "customer engagement", "product knowledge", "loyalty program"],
+    "Register": ["point-of-sale", "cash handling", "returns", "credit card sign-ups", "payment processing"],
+    "Store": ["merchandising", "restocking", "visual displays", "weekend availability", "inventory"]
+  },
+  "faq": [
+    {
+      "q": "What if I have no retail experience?",
+      "a": "Use other customer-facing work, such as food service or volunteering, and describe the volume and the tasks, such as handling payments. Mention your availability and the physical parts of the job. Be honest about what is new, and show that you are reliable and quick to learn."
+    },
+    {
+      "q": "Should I include my sales numbers?",
+      "a": "Yes, if you can state them accurately, and express them as percentages if you prefer not to give dollar amounts. Managers value performance. If you were new and still building, say that, and give the trend over time."
+    },
+    {
+      "q": "How long should a retail resume be?",
+      "a": "One page. Put your strongest numbers and your availability in the top half. Keep older jobs to a line each. Managers read quickly, and a clean single page is better than a long one with details that do not match the posting."
+    }
+  ]
+}

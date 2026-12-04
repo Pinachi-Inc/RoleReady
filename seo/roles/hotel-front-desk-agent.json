@@ -1,0 +1,141 @@
+{
+  "slug": "hotel-front-desk-agent",
+  "role": "Hotel Front Desk Agent",
+  "roleLower": "hotel front desk agent",
+  "article": "a",
+  "family": "service",
+  "updated": "2026-12-05",
+  "metaDescription": "See how to tailor a hotel front desk agent resume to a job description, with a sample posting, a before and after example and keywords hotels look for.",
+  "intro": [
+    "Hotel front desk postings are screened by managers who care about guest scores, accuracy with payments and how you handle problems at the desk. They look for the size of the hotel, the property management system you used and the number of check-ins you handled. Descriptions such as welcoming and polite are common to every applicant.",
+    "This guide uses a sample posting for a front desk agent at a 140-room hotel, and a fictional candidate named Camille. Her generic resume lists duties. The tailored version names her hotel size, her systems and her guest results, drawn only from what she actually did."
+  ],
+  "posting": {
+    "title": "Front Desk Agent, Full-Service Hotel",
+    "company": "Seabreeze Inn and Suites",
+    "location": "Savannah, GA",
+    "summary": "Seabreeze is a 140-room hotel near the historic district. Front desk agents check guests in and out, answer questions about the area and resolve issues quickly.",
+    "responsibilities": [
+      "Check in and check out guests and process payments in Opera",
+      "Handle reservations and changes by phone and email",
+      "Resolve guest complaints and room issues with the housekeeping and maintenance teams",
+      "Balance the cash drawer at the end of each shift",
+      "Recommend local restaurants and activities and promote room upgrades"
+    ],
+    "requirements": [
+      "One or more years of hotel front desk or hospitality experience",
+      "Experience with Opera or a similar property management system",
+      "Ability to work overnight, weekend and holiday shifts",
+      "Strong communication skills, with a second language a plus",
+      "Ability to stay calm and professional with upset guests"
+    ]
+  },
+  "signals": [
+    { "phrase": "140-room hotel", "means": "Property size.", "prove": "State your property size." },
+    { "phrase": "Opera", "means": "Their PMS.", "prove": "Name your system." },
+    { "phrase": "Resolve guest complaints", "means": "Service recovery matters.", "prove": "Give an example." },
+    { "phrase": "Balance the cash drawer", "means": "Money handling.", "prove": "State your record." },
+    { "phrase": "room upgrades", "means": "Upselling.", "prove": "Give a number." },
+    { "phrase": "overnight, weekend and holiday shifts", "means": "Availability.", "prove": "State it." }
+  ],
+  "candidate": {
+    "name": "Camille",
+    "background": "Camille has two years of experience at the front desk of a 90-room hotel.",
+    "facts": [
+      "Checked guests in and out and took payments at a 90-room hotel, about 35 check-ins on a busy day",
+      "Used Opera for reservations and billing",
+      "Resolved complaints about noise and room cleanliness by working with housekeeping and maintenance",
+      "Balanced her cash drawer every shift",
+      "Sold room upgrades to about one in five arriving guests",
+      "Worked overnight, weekend and holiday shifts",
+      "Speaks English and French"
+    ]
+  },
+  "before": {
+    "summary": "Welcoming hotel front desk agent with two years of experience. Dedicated to delivering exceptional guest experiences.",
+    "bullets": [
+      "Greeted and checked in guests",
+      "Processed payments and reservations",
+      "Resolved guest issues",
+      "Promoted hotel services"
+    ],
+    "skills": ["Opera PMS", "Check-in and check-out", "Reservations", "Cash handling", "Guest service", "Upselling", "French", "Problem solving", "Overnight shifts"]
+  },
+  "after": {
+    "summary": "[[Front desk]] agent with two years at a 90-room hotel, handling about 35 check-ins on a busy day in [[Opera]]. Fluent in English and French, and available for [[overnight, weekend and holiday shifts]].",
+    "bullets": [
+      {
+        "text": "Checked guests in and out and took [[payments]] in [[Opera]], with about 35 check-ins on a busy day at a 90-room hotel",
+        "why": "Matches the check-in responsibility and the system, with comparable scale."
+      },
+      {
+        "text": "Resolved [[guest complaints]] about noise and room cleanliness by working with housekeeping and maintenance",
+        "why": "Mirrors the complaint resolution responsibility."
+      },
+      {
+        "text": "Balanced her [[cash drawer]] every shift and sold [[room upgrades]] to about one in five arriving guests",
+        "why": "Covers drawer balancing and upselling with a number."
+      },
+      {
+        "text": "Worked [[overnight, weekend and holiday shifts]], and speaks French as a second language",
+        "why": "Answers the availability requirement and the second language plus."
+      }
+    ],
+    "skills": ["Opera PMS", "Check-in and check-out", "Reservations", "Cash handling", "Guest complaint resolution", "Room upgrades", "French", "Overnight shifts"]
+  },
+  "tips": [
+    {
+      "title": "Say how big your hotel was",
+      "body": "A 90-room property and a 400-room resort have different pace and systems. State the room count and the type of hotel, and how many check-ins you handled on busy days. If the posting is for a larger hotel, show how you coped with busy periods. A manager wants a rough sense of your fit before they call."
+    },
+    {
+      "title": "Name your property management system",
+      "body": "Opera, Cloudbeds, Maestro and others do the same jobs differently. Name yours, and say what you did in it, such as reservations, billing or night audit. If you have not used the posting's system, say yours is comparable. Training is faster when a manager knows you have used one before."
+    },
+    {
+      "title": "Give an example of recovering a bad stay",
+      "body": "Complaints are guaranteed at a hotel desk. Pick one example, such as a noise complaint that you resolved with housekeeping and a room move, and give the result, such as a guest who stayed and left a positive review. A specific story shows judgment and calm, which a general claim cannot."
+    },
+    {
+      "title": "Include cash accuracy and upsell results",
+      "body": "Balancing a drawer shows you can be trusted with money. Mention it with your record. Upgrades and add-ons are a common goal, so give your rate if you know it. Even one in five arriving guests is a number that a manager can compare to their own, and it shows you understand the commercial side."
+    },
+    {
+      "title": "Show languages and shifts",
+      "body": "A second language helps with international guests, so list it with your level. Overnight, weekend and holiday shifts are hard to fill, and your availability can set you apart. State both clearly and early. Managers reading through many applications look for these practical facts to shortlist candidates quickly."
+    }
+  ],
+  "mistakes": [
+    {
+      "title": "Writing welcoming as the headline",
+      "body": "Replace it with your property size and your results."
+    },
+    {
+      "title": "Not naming the PMS",
+      "body": "Systems are the first screen for experience."
+    },
+    {
+      "title": "Hiding overnight availability",
+      "body": "It is often the reason a hotel hires."
+    }
+  ],
+  "keywords": {
+    "Desk work": ["check-in and check-out", "reservations", "Opera", "property management system", "payments", "night audit"],
+    "Guest service": ["guest complaints", "service recovery", "room upgrades", "local recommendations", "concierge"],
+    "Skills and availability": ["cash drawer", "bilingual", "overnight shifts", "weekends", "holidays"]
+  },
+  "faq": [
+    {
+      "q": "Do I need hotel experience?",
+      "a": "It helps, but many hotels hire from restaurants, retail and call centers. Use related experience, such as restaurant or retail work, and name any systems you have used. Describe guest service in terms of volume and problems solved, not adjectives. Show your availability and your interest in hospitality, since hotels value people who are ready to learn the property and stay with the team."
+    },
+    {
+      "q": "How should I list languages?",
+      "a": "List each language with an honest level, such as fluent or conversational. If you used a language at work, say so with an example. Do not claim fluency you cannot demonstrate in an interview."
+    },
+    {
+      "q": "Should I mention guest review scores?",
+      "a": "Yes, if your name appeared in reviews or you have a satisfaction score. Give the number or a short description of the kind of praise you received, such as being named for helping a guest with a late arrival. Keep the claim true and easy for a former manager to confirm if the hotel calls to check."
+    }
+  ]
+}

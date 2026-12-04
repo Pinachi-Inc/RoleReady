@@ -1,0 +1,140 @@
+{
+  "slug": "bookkeeper",
+  "role": "Bookkeeper",
+  "roleLower": "bookkeeper",
+  "article": "a",
+  "family": "finance",
+  "updated": "2026-12-05",
+  "metaDescription": "See how to tailor a bookkeeper resume to a job description, with a sample small business posting, a before and after example and keywords to use.",
+  "intro": [
+    "Bookkeeping postings in small businesses are specific about the software and the tasks: payables, receivables, payroll entry, reconciliations and sales tax. The owner reading your resume wants to know whether you can run their books without constant help, how many transactions and clients you handled and how accurate you were.",
+    "This guide uses a sample posting for a bookkeeper at a landscaping company, and a fictional candidate named Esther. Her generic resume lists duties. The tailored version names her software, her volumes and her month-end routine, drawn only from what she actually did."
+  ],
+  "posting": {
+    "title": "Bookkeeper, Landscaping Company",
+    "company": "Fieldstone Grounds",
+    "location": "Omaha, NE",
+    "summary": "Fieldstone is a landscaping company with 35 employees and about 300 recurring customers. The bookkeeper keeps the books in QuickBooks Online and supports the owner with monthly reports.",
+    "responsibilities": [
+      "Enter and code accounts payable and accounts receivable in QuickBooks Online",
+      "Send customer invoices and follow up on late payments",
+      "Reconcile bank and credit card accounts monthly",
+      "Enter payroll and file sales tax and quarterly payroll reports",
+      "Prepare monthly profit and loss reports for the owner"
+    ],
+    "requirements": [
+      "Two or more years of bookkeeping experience",
+      "Proficiency in QuickBooks Online",
+      "Experience with accounts receivable collections",
+      "Knowledge of payroll and sales tax filing",
+      "Accuracy and a reliable monthly close"
+    ]
+  },
+  "signals": [
+    { "phrase": "QuickBooks Online", "means": "The only system; fluency is required.", "prove": "Name the version and the tasks you did daily." },
+    { "phrase": "follow up on late payments", "means": "Cash collection matters to a small business.", "prove": "Describe your collection results." },
+    { "phrase": "Reconcile bank and credit card accounts monthly", "means": "Accuracy is checked here.", "prove": "State the number of accounts and the timeline." },
+    { "phrase": "sales tax and quarterly payroll reports", "means": "Compliance deadlines are your job.", "prove": "Mention filings you handled." },
+    { "phrase": "monthly profit and loss reports", "means": "The owner relies on you for numbers.", "prove": "State when you delivered them." },
+    { "phrase": "reliable monthly close", "means": "They want predictability.", "prove": "State the day you closed." }
+  ],
+  "candidate": {
+    "name": "Esther",
+    "background": "Esther has three years of bookkeeping experience at a small construction firm.",
+    "facts": [
+      "Kept the books for a 25-person company in QuickBooks Online",
+      "Entered and coded about 150 vendor bills and 80 customer invoices a month",
+      "Followed up on overdue invoices by phone and email, and cut invoices over 60 days late from 18 to 7",
+      "Reconciled four bank and credit card accounts by the fifth of each month",
+      "Entered payroll and filed sales tax and quarterly payroll reports on time",
+      "Sent the owner a monthly profit and loss report by the eighth"
+    ]
+  },
+  "before": {
+    "summary": "Reliable bookkeeper with three years of experience in small business accounting. Detail-oriented and organized.",
+    "bullets": [
+      "Maintained financial records and processed transactions",
+      "Managed accounts payable and receivable",
+      "Reconciled accounts",
+      "Prepared financial reports"
+    ],
+    "skills": ["QuickBooks Online", "Accounts payable", "Accounts receivable", "Bank reconciliation", "Payroll", "Sales tax", "Excel", "Invoicing", "Month-end close"]
+  },
+  "after": {
+    "summary": "[[Bookkeeper]] with three years of experience keeping the books for a 25-person company in [[QuickBooks Online]]. Reconciles accounts by the fifth and delivers a monthly [[profit and loss]] report by the eighth.",
+    "bullets": [
+      {
+        "text": "Entered and coded about 150 vendor bills and 80 customer invoices a month in [[QuickBooks Online]]",
+        "why": "Matches the payables and receivables responsibility with volume."
+      },
+      {
+        "text": "Followed up on overdue invoices and cut invoices more than 60 days late from 18 to 7, improving [[late payments]]",
+        "why": "Answers the collections responsibility with a result."
+      },
+      {
+        "text": "Reconciled four [[bank and credit card accounts]] by the fifth of each month, and sent the owner a [[profit and loss]] report by the eighth",
+        "why": "Shows a reliable close and the monthly report."
+      },
+      {
+        "text": "Entered payroll and filed [[sales tax]] and quarterly payroll reports on time",
+        "why": "Covers compliance filings."
+      }
+    ],
+    "skills": ["QuickBooks Online", "Accounts payable", "Accounts receivable", "Collections", "Bank reconciliation", "Payroll entry", "Sales tax filing", "Month-end close", "Profit and loss reporting"]
+  },
+  "tips": [
+    {
+      "title": "Name the software and the volume",
+      "body": "A small business owner wants someone who can use their system from the first week. Name QuickBooks Online or the software in the posting, and give monthly volumes, such as bills and invoices entered. If you used a different system, name it and say you learned it quickly. Counts make your claim concrete and easy to compare."
+    },
+    {
+      "title": "Show collections results",
+      "body": "Late payments hurt small businesses most. Give a measure, such as the number of invoices over 60 days or the days to collect, and how it changed. Describe your method in a few words, such as calls and email reminders. Owners value a bookkeeper who protects cash flow."
+    },
+    {
+      "title": "Put your close timeline in the summary",
+      "body": "A reliable close is what owners buy from a bookkeeper. State the day you completed reconciliations and the day reports were delivered. If your timeline improved, say from when to when. A clear schedule shows discipline and tells a hiring owner that they will have numbers when they need them."
+    },
+    {
+      "title": "Be clear about payroll and tax scope",
+      "body": "Payroll and sales tax vary. State what you did, such as entering payroll, preparing filings or reconciling liabilities. If you worked with an outside payroll provider or accountant, say so. Do not claim tax preparation work that is outside a bookkeeper's role or that you have not done."
+    },
+    {
+      "title": "Mention the owner relationship",
+      "body": "In small companies you may be the only finance person. Include a line about working directly with an owner, such as monthly review meetings or answering questions about cash. It tells a hiring owner that you can communicate plainly and take responsibility, which is often the deciding factor."
+    }
+  ],
+  "mistakes": [
+    {
+      "title": "Listing every accounting term",
+      "body": "Name the tasks you did monthly and the system you did them in."
+    },
+    {
+      "title": "Not giving volumes",
+      "body": "The number of bills and invoices shows how big your job was."
+    },
+    {
+      "title": "Hiding a lack of certification",
+      "body": "Many bookkeeping jobs do not require one. Show accuracy and tool skills instead."
+    }
+  ],
+  "keywords": {
+    "Daily work": ["accounts payable", "accounts receivable", "invoicing", "collections", "data entry", "coding transactions"],
+    "Monthly work": ["bank reconciliation", "month-end close", "profit and loss", "sales tax", "payroll entry"],
+    "Software": ["QuickBooks Online", "Excel", "Gusto", "Bill.com", "Expensify"]
+  },
+  "faq": [
+    {
+      "q": "Do I need a bookkeeping certification?",
+      "a": "Often not. Some employers like a QuickBooks certification or a certified bookkeeper credential. List one if you hold it. For most small business jobs, accuracy, software skill and references matter most."
+    },
+    {
+      "q": "How do I describe freelance bookkeeping?",
+      "a": "Say that you work for several clients and give the number, their industries and the tasks. Name the software. Keep client names out unless you have permission. Describe results, such as clean reconciliations or a faster close."
+    },
+    {
+      "q": "What if I know a different software?",
+      "a": "Name the one you know and say the concepts are the same. If you have used QuickBooks Desktop, say so and note any difference. Offer to complete a short practice task in the posting's system, so the owner can see for themselves how quickly you work and how carefully you check your entries before they move on."
+    }
+  ]
+}

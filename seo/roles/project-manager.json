@@ -1,0 +1,141 @@
+{
+  "slug": "project-manager",
+  "role": "Project Manager",
+  "roleLower": "project manager",
+  "article": "a",
+  "family": "product-design",
+  "updated": "2026-12-05",
+  "metaDescription": "See how to tailor a project manager resume to a job description, with a sample construction posting, a before and after example and keywords to use.",
+  "intro": [
+    "Project manager postings differ more than the title suggests. A construction project manager lives by schedules and subcontractors, an IT one by scope and releases, and a marketing one by calendars and approvals. Reviewers look for the size of the projects you ran, how you kept them on time and budget, and the methods and tools the posting names.",
+    "This guide uses a sample posting for a project manager at a commercial renovation firm, and a fictional candidate named Beatriz. Her generic resume lists responsibilities. The tailored version states the project sizes, the schedule results and the tools, drawn only from what she actually managed."
+  ],
+  "posting": {
+    "title": "Project Manager, Commercial Renovation",
+    "company": "Stonebridge Interiors",
+    "location": "Denver, CO",
+    "summary": "Stonebridge renovates offices and retail spaces. The project manager runs several jobs at a time, from contract to closeout, and is the main contact for clients and subcontractors.",
+    "responsibilities": [
+      "Manage three to five renovation projects with budgets of 200,000 to 1.5 million dollars",
+      "Build and update project schedules in Procore and keep jobs on track",
+      "Coordinate subcontractors, vendors and inspections",
+      "Track budgets, change orders and invoices",
+      "Report weekly to clients and company leadership"
+    ],
+    "requirements": [
+      "Four or more years of project management experience, preferably in construction",
+      "Experience with Procore or similar project software",
+      "Strong budget and schedule management",
+      "Ability to manage subcontractors and resolve conflicts",
+      "PMP or similar certification is a plus"
+    ]
+  },
+  "signals": [
+    { "phrase": "three to five renovation projects", "means": "You will run several jobs at once.", "prove": "State how many projects you managed at the same time." },
+    { "phrase": "budgets of 200,000 to 1.5 million dollars", "means": "Size matters; they need someone used to this range.", "prove": "State your largest and typical project budgets." },
+    { "phrase": "Procore", "means": "Their daily system, so training costs time.", "prove": "Name Procore or your system and what you did in it." },
+    { "phrase": "subcontractors, vendors and inspections", "means": "Coordination is the core of the job.", "prove": "Mention how many subs you coordinated and a conflict you resolved." },
+    { "phrase": "change orders", "means": "Scope and cost control is a core skill.", "prove": "Describe how you handled change orders and approvals." },
+    { "phrase": "PMP or similar certification", "means": "A plus that separates close candidates.", "prove": "List the certification or state your progress honestly." }
+  ],
+  "candidate": {
+    "name": "Beatriz",
+    "background": "Beatriz has five years of project management experience at a small commercial contractor.",
+    "facts": [
+      "Managed up to four projects at once with budgets between 150,000 and 900,000 dollars",
+      "Built and updated schedules in Procore and held a weekly site meeting",
+      "Coordinated about a dozen subcontractors and scheduled inspections",
+      "Tracked budgets, wrote change orders and checked invoices before payment",
+      "Finished 11 of 14 projects on or ahead of schedule over two years",
+      "Sent a weekly status report to clients",
+      "Is studying for the PMP exam and has completed the required 35 hours of training"
+    ]
+  },
+  "before": {
+    "summary": "Organized project manager with five years of experience delivering projects on time and on budget. Strong communicator and problem solver.",
+    "bullets": [
+      "Managed multiple construction projects",
+      "Coordinated with subcontractors and clients",
+      "Tracked budgets and schedules",
+      "Prepared status reports"
+    ],
+    "skills": ["Project management", "Procore", "Scheduling", "Budgeting", "Subcontractor management", "Communication", "Microsoft Project", "Risk management", "Client relations"]
+  },
+  "after": {
+    "summary": "[[Project manager]] with five years in commercial construction, running up to four [[renovation projects]] at once with budgets between 150,000 and 900,000 dollars. Uses [[Procore]] and is studying for the [[PMP]].",
+    "bullets": [
+      {
+        "text": "Managed up to four [[renovation projects]] at once with budgets between 150,000 and 900,000 dollars, finishing 11 of 14 on or ahead of schedule over two years",
+        "why": "Matches the project count and budget range, with a schedule result."
+      },
+      {
+        "text": "Built and updated schedules in [[Procore]] and held a weekly site meeting",
+        "why": "Mirrors the scheduling responsibility and the named system."
+      },
+      {
+        "text": "Coordinated about a dozen [[subcontractors]] and scheduled [[inspections]]",
+        "why": "Answers the coordination responsibility with a count."
+      },
+      {
+        "text": "Tracked budgets, wrote [[change orders]] and checked invoices before payment, and sent a weekly status report to clients",
+        "why": "Covers cost tracking and weekly reporting."
+      }
+    ],
+    "skills": ["Project management", "Procore", "Scheduling", "Budgeting", "Subcontractor management", "Change orders", "Inspections", "Client reporting", "PMP training (35 hours)"]
+  },
+  "tips": [
+    {
+      "title": "State the size and number of projects",
+      "body": "A project manager's scale is the first thing a reader looks for. Give the number of projects you ran at once and the budget range, in the same units as the posting. If yours were smaller, say so plainly and focus on how many you managed and how consistently you delivered. An honest figure is easier to trust than a vague claim."
+    },
+    {
+      "title": "Show schedule results as a ratio",
+      "body": "On time is not a measurable claim. Eleven of fourteen projects on or ahead of schedule is. If you have a track record, state it over a defined period. If a project ran late, be ready to explain why and what you did, because reference checks often reveal it. Reviewers respect honest numbers more than perfect ones."
+    },
+    {
+      "title": "Name the project software and the method",
+      "body": "Procore, Microsoft Project, Jira and Smartsheet each fit different work. Name the system in a bullet about what you did in it, such as schedules, submittals or reporting. If the posting names a method like Agile or a certification such as PMP, say where you stand on it, with dates and without stretching."
+    },
+    {
+      "title": "Describe conflicts and how you resolved them",
+      "body": "The role involves people who do not report to you. Include one bullet about aligning subcontractors or stakeholders, such as scheduling around an inspection delay or negotiating a change. Keep the detail general, but state what you did and the outcome. It is the clearest evidence of leadership without authority."
+    },
+    {
+      "title": "Be honest about certifications",
+      "body": "A PMP in progress is useful when stated accurately. Say that you completed the training hours and when you plan to sit the exam. Do not write PMP after your name until you pass. Reviewers and background checks can verify credentials, and an honest note on progress reads as planning, not hesitation."
+    }
+  ],
+  "mistakes": [
+    {
+      "title": "Saying on time and on budget without numbers",
+      "body": "Everyone claims it. Give the number of projects and the share that met the schedule."
+    },
+    {
+      "title": "Using the same resume for every industry",
+      "body": "Construction, software and marketing projects need different details. Reorder to match the posting."
+    },
+    {
+      "title": "Omitting the money",
+      "body": "Budget size signals trust. Leave it out only if you truly cannot share it, and give a range."
+    }
+  ],
+  "keywords": {
+    "Planning": ["project schedules", "Procore", "Microsoft Project", "milestones", "critical path", "budget tracking"],
+    "People": ["subcontractor coordination", "vendor management", "client reporting", "site meetings", "conflict resolution"],
+    "Control": ["change orders", "invoices", "inspections", "closeout", "PMP", "risk management"]
+  },
+  "faq": [
+    {
+      "q": "Do I need a PMP to be a project manager?",
+      "a": "Not for every role. Many postings list it as a plus, and some industries rely on experience and licensure instead. If you have it, list it with the year. If you are working toward it, say so accurately. Strong evidence of delivery usually matters more than a certificate."
+    },
+    {
+      "q": "How do I move into project management from another role?",
+      "a": "Look for project work you already did, such as running a launch, a move or a rollout. Describe scope, budget, people and result in project terms. Add training and tools you have learned. Be clear about the title you held, and show how the work resembled the posting."
+    },
+    {
+      "q": "How long should a project manager resume be?",
+      "a": "One to two pages. Put your largest project sizes, tools and delivery record on the first page. Older jobs can be reduced to one line each. The reader should be able to see within a few seconds that you have run projects of the scale the posting describes."
+    }
+  ]
+}

@@ -1,0 +1,141 @@
+{
+  "slug": "server",
+  "role": "Server",
+  "roleLower": "server",
+  "article": "a",
+  "family": "service",
+  "updated": "2026-12-05",
+  "metaDescription": "See how to tailor a server resume to a job description, with a sample restaurant posting, a before and after example and serving keywords to use.",
+  "intro": [
+    "Server postings are read by restaurant managers who need people on the floor soon, so they scan for a few things: the type of restaurant, how many tables or covers you handled, whether you know the point-of-sale system, and what you did in sales. A resume that lists only a friendly personality gives them nothing to compare.",
+    "This guide uses a sample posting for a server at a busy steakhouse, and a fictional candidate named Imani. Her generic resume lists duties. The tailored version names her tables, her sales results and her systems, drawn only from what she actually did."
+  ],
+  "posting": {
+    "title": "Server, Steakhouse",
+    "company": "Ironbark Chop House",
+    "location": "Dallas, TX",
+    "summary": "Ironbark is a 200-seat steakhouse with a full bar and a busy private dining room. Servers handle sections of five to six tables, make wine and menu recommendations and work as a team with runners and bussers.",
+    "responsibilities": [
+      "Serve a section of five to six tables with accurate order taking and timing",
+      "Recommend wine, cocktails and appetizers to increase check averages",
+      "Enter orders in Toast and process payments accurately",
+      "Know the menu, allergens and daily specials",
+      "Work with the kitchen, bar and support staff as a team"
+    ],
+    "requirements": [
+      "One or more years of full-service restaurant experience",
+      "Knowledge of wine and alcohol service, with TABC certification",
+      "Experience with Toast or a similar POS",
+      "Ability to carry trays and stand for a full shift",
+      "Availability for evenings, weekends and holidays"
+    ]
+  },
+  "signals": [
+    { "phrase": "section of five to six tables", "means": "Workload is defined.", "prove": "State your section size." },
+    { "phrase": "increase check averages", "means": "Upselling is measured.", "prove": "Give a sales number." },
+    { "phrase": "Toast", "means": "Their POS.", "prove": "Name your POS." },
+    { "phrase": "TABC certification", "means": "A legal requirement in Texas.", "prove": "List it with the date." },
+    { "phrase": "allergens", "means": "Safety matters.", "prove": "Mention allergen handling." },
+    { "phrase": "evenings, weekends and holidays", "means": "Availability matters.", "prove": "State it." }
+  ],
+  "candidate": {
+    "name": "Imani",
+    "background": "Imani has two years of experience as a server at a busy Italian restaurant.",
+    "facts": [
+      "Worked a section of five tables in a 150-seat restaurant",
+      "Averaged about 2,800 dollars in sales on weekend nights, with the highest check average on her shift",
+      "Recommended wine pairings and appetizers, and sold a bottle of wine at about one in three tables",
+      "Used Toast daily to enter orders and process payments",
+      "Learned the menu and allergens and answered guest questions about them",
+      "Held a TABC certification",
+      "Worked evenings, weekends and holidays"
+    ]
+  },
+  "before": {
+    "summary": "Friendly and energetic server with two years of experience in restaurants. Team player with strong communication skills.",
+    "bullets": [
+      "Provided excellent service to guests",
+      "Took orders and processed payments",
+      "Made menu recommendations",
+      "Worked with kitchen and bar staff"
+    ],
+    "skills": ["Customer service", "Toast POS", "Wine knowledge", "TABC", "Upselling", "Menu knowledge", "Allergens", "Teamwork", "Multitasking"]
+  },
+  "after": {
+    "summary": "[[Server]] with two years of full-service experience working a section of five tables in a 150-seat restaurant. Averaged about 2,800 dollars on weekend nights, with a [[TABC certification]] and daily [[Toast]] use.",
+    "bullets": [
+      {
+        "text": "Worked a [[section]] of five tables in a 150-seat restaurant and averaged about 2,800 dollars in sales on weekend nights",
+        "why": "Matches the section size and gives a sales figure."
+      },
+      {
+        "text": "Recommended wine pairings and appetizers, selling a bottle of [[wine]] at about one in three tables and holding the highest check average on her shift",
+        "why": "Answers the recommendation and check average expectation."
+      },
+      {
+        "text": "Used [[Toast]] daily to enter orders and process payments, and knew the menu and [[allergens]] to answer guest questions",
+        "why": "Names the POS and covers menu and allergen knowledge."
+      },
+      {
+        "text": "Held a [[TABC certification]] and worked [[evenings, weekends and holidays]]",
+        "why": "Covers the certification and availability requirements."
+      }
+    ],
+    "skills": ["Full-service dining", "Toast POS", "Wine recommendations", "TABC certified", "Upselling", "Menu and allergen knowledge", "Teamwork", "Weekend availability"]
+  },
+  "tips": [
+    {
+      "title": "Describe the restaurant and your section",
+      "body": "A manager hiring for a steakhouse wants to know you have worked a busy floor. Name the type of restaurant, the number of seats and the size of your section. If your last job was smaller or lighter, say so, and show how you managed timing. This lets the manager picture you at their tables."
+    },
+    {
+      "title": "Show a sales number you can defend",
+      "body": "Servers who sell are valued. Give sales on a typical weekend night, your check average rank, or how often you sold wine or dessert. Use real figures from your records or your manager. If you do not have numbers, describe your technique, such as suggesting a pairing, and how often guests said yes."
+    },
+    {
+      "title": "Name your POS and certifications",
+      "body": "Toast, Square and Aloha look similar but are not the same. Name the one you used and say you can learn another. List alcohol and food handler certifications with dates, since the state requires them. These are quick checks for a manager and can decide who is scheduled first."
+    },
+    {
+      "title": "Show menu and allergen knowledge",
+      "body": "Guests rely on you for accurate information. Mention that you learned the menu, specials and allergens, and how, such as pre-shift tastings or study. Safety is a serious point for restaurants, and a short line on it reassures a manager, in a way that general statements about being detail-oriented do not."
+    },
+    {
+      "title": "State your availability up front",
+      "body": "Evenings, weekends and holidays are the money shifts. If you can work them, say so in your summary or a short line. If your availability is limited, be honest about it. Managers build schedules around availability, and clarity helps them see where you fit best."
+    }
+  ],
+  "mistakes": [
+    {
+      "title": "Using only personality words",
+      "body": "Friendly is assumed. Show it with sales and guest feedback."
+    },
+    {
+      "title": "Omitting the restaurant type",
+      "body": "A diner, a cafe and a steakhouse are different. Name yours."
+    },
+    {
+      "title": "Forgetting certifications",
+      "body": "A missing alcohol certificate can delay your start date."
+    }
+  ],
+  "keywords": {
+    "Service": ["full-service dining", "section", "table service", "guest service", "teamwork", "private dining"],
+    "Sales": ["check average", "upselling", "wine recommendations", "cocktails", "appetizers"],
+    "Systems and safety": ["Toast", "POS", "TABC", "allergens", "food handler card"]
+  },
+  "faq": [
+    {
+      "q": "Do I need experience to be a server?",
+      "a": "Many restaurants hire newer servers, and some start people in support roles such as host, runner or busser. Use related experience, such as customer service or catering, and emphasize your availability and reliability. Add any required certifications before you apply, since that can speed up your start date. Be honest about your experience and show that you are quick to learn the menu and the floor."
+    },
+    {
+      "q": "Should I include my tips?",
+      "a": "It is better to include sales figures or a check average than tip totals. Managers use sales to judge performance, and they can compare them with their own servers. If you do mention earnings, keep it factual and consistent with what your former employer can confirm, and do not exaggerate in either direction."
+    },
+    {
+      "q": "How long should a server resume be?",
+      "a": "One page. Put the restaurant type, section size, sales and certifications at the top. Keep older jobs to one line each."
+    }
+  ]
+}

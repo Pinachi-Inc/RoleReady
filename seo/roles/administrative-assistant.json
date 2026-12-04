@@ -1,0 +1,141 @@
+{
+  "slug": "administrative-assistant",
+  "role": "Administrative Assistant",
+  "roleLower": "administrative assistant",
+  "article": "an",
+  "family": "operations",
+  "updated": "2026-12-05",
+  "metaDescription": "See how to tailor an administrative assistant resume to a job description, with a sample office posting, a before and after example and keywords to use.",
+  "intro": [
+    "Administrative assistant postings are among the most common, and the hiring manager gets many resumes that sound the same. What separates them is evidence of scale and trust: how many people you supported, which systems you handled, how you managed schedules and who you dealt with. Phrases like organized and detail-oriented do not do that.",
+    "This guide uses a sample posting for an assistant at a regional engineering firm, and a fictional candidate named Priyanka. Her generic resume lists tasks. The tailored version names the team she supported, the systems she used and the volumes she handled, drawn only from what she actually did."
+  ],
+  "posting": {
+    "title": "Administrative Assistant, Engineering Office",
+    "company": "Westcrest Engineering",
+    "location": "Raleigh, NC",
+    "summary": "Westcrest is a 60-person civil engineering firm. The administrative assistant supports a team of eight engineers and the office manager with scheduling, documents and day-to-day coordination.",
+    "responsibilities": [
+      "Manage calendars and book travel for eight engineers",
+      "Prepare reports, proposals and correspondence in Microsoft Word and Excel",
+      "Answer phones, greet visitors and route requests",
+      "Process invoices and expense reports in Concur",
+      "Order supplies and keep shared files organized in SharePoint"
+    ],
+    "requirements": [
+      "Two or more years of administrative experience",
+      "Proficiency in Microsoft Office, Outlook and SharePoint",
+      "Strong written communication and proofreading skills",
+      "Ability to prioritize competing requests",
+      "Professional, discreet manner"
+    ]
+  },
+  "signals": [
+    { "phrase": "calendars and book travel for eight engineers", "means": "They need someone used to supporting several busy people.", "prove": "State how many people you supported." },
+    { "phrase": "reports, proposals and correspondence", "means": "Document quality is a major part of the job.", "prove": "Name the documents you prepared." },
+    { "phrase": "invoices and expense reports in Concur", "means": "Light finance duties.", "prove": "Name the system and volume." },
+    { "phrase": "SharePoint", "means": "File organization on their platform.", "prove": "Name your file system." },
+    { "phrase": "prioritize competing requests", "means": "They want judgment under pressure.", "prove": "Give an example." },
+    { "phrase": "discreet", "means": "You will see confidential information.", "prove": "Mention confidential material you handled." }
+  ],
+  "candidate": {
+    "name": "Priyanka",
+    "background": "Priyanka has three years of experience as an administrative assistant at a law office.",
+    "facts": [
+      "Managed calendars and booked travel for six attorneys",
+      "Prepared letters, reports and client documents in Word and Excel and proofread them before sending",
+      "Answered a busy phone line and greeted clients",
+      "Processed about 40 invoices and expense reports a month in Expensify",
+      "Organized the shared document folders in SharePoint",
+      "Handled confidential client files",
+      "Reordered supplies each month"
+    ]
+  },
+  "before": {
+    "summary": "Organized administrative professional with three years of experience supporting busy offices. Detail-oriented with strong communication skills.",
+    "bullets": [
+      "Managed schedules and travel arrangements",
+      "Prepared documents and correspondence",
+      "Handled phones and visitors",
+      "Processed expense reports and supplies"
+    ],
+    "skills": ["Microsoft Word", "Excel", "Outlook", "SharePoint", "Expensify", "Calendar management", "Travel booking", "Proofreading", "Filing", "Confidentiality"]
+  },
+  "after": {
+    "summary": "[[Administrative assistant]] with three years of experience supporting six attorneys, managing [[calendars]], [[travel]], documents and about 40 expense reports a month. Skilled in [[Microsoft Word]], Excel and [[SharePoint]].",
+    "bullets": [
+      {
+        "text": "Managed [[calendars]] and booked [[travel]] for six attorneys",
+        "why": "Matches the scheduling responsibility with a similar group size."
+      },
+      {
+        "text": "Prepared letters, [[reports]] and client documents in [[Microsoft Word]] and Excel, and proofread them before sending",
+        "why": "Answers the document preparation requirement."
+      },
+      {
+        "text": "Processed about 40 invoices and [[expense reports]] a month in Expensify",
+        "why": "Names her real tool and the volume. The posting names Concur; Expensify is the same kind of expense system."
+      },
+      {
+        "text": "Answered a busy phone line, greeted visitors, organized shared folders in [[SharePoint]] and handled confidential client files",
+        "why": "Covers front desk duties, file organization and discretion."
+      }
+    ],
+    "skills": ["Microsoft Word", "Excel", "Outlook", "SharePoint", "Expensify", "Calendar management", "Travel booking", "Proofreading", "Confidential files"]
+  },
+  "tips": [
+    {
+      "title": "State how many people you supported",
+      "body": "Supporting one manager is different from supporting eight engineers. Give the number of people and their roles, such as attorneys or executives. If the posting asks for eight and you supported six, say six. A comparable number tells the hiring manager you are used to competing demands, which is the heart of the job."
+    },
+    {
+      "title": "Name the documents you produce",
+      "body": "Reports, proposals, letters and presentations take different skills. Name the ones you prepared and mention proofreading. If you formatted long documents or built templates, say so. The reader is judging your writing from your resume, so keep it clear and free of errors, and let a few precise words stand in for adjectives."
+    },
+    {
+      "title": "Include volumes for finance tasks",
+      "body": "Invoices and expense reports show you can be trusted with simple finance work. State a monthly count and the system, such as Concur or Expensify. If you checked receipts against policy, say so. Numbers tell an office manager that you have done this at scale and that training will be short."
+    },
+    {
+      "title": "Show your judgment with competing requests",
+      "body": "Prioritization is hard to prove. Give a short example, such as moving a client meeting for a deadline or handling three travel changes at once, with the outcome. Keep it to one line. It shows how you think, and it answers the posting's requirement better than listing multitasking as a skill."
+    },
+    {
+      "title": "Mention confidentiality plainly",
+      "body": "Offices that handle client or personnel information need discretion. State that you handled confidential files, in general terms, without naming clients. It reassures the hiring manager, and it supports your fit if the posting uses words like discreet. Keep the claim specific and true."
+    }
+  ],
+  "mistakes": [
+    {
+      "title": "Listing Microsoft Office as one skill",
+      "body": "Name the programs you use and one thing you did in each."
+    },
+    {
+      "title": "Not saying who you supported",
+      "body": "Titles and number of people give the scale of your job."
+    },
+    {
+      "title": "Typos",
+      "body": "A resume for an administrative role is a proofreading test. Read it aloud before sending."
+    }
+  ],
+  "keywords": {
+    "Scheduling": ["calendar management", "travel booking", "meeting coordination", "Outlook", "itineraries"],
+    "Documents": ["Microsoft Word", "Excel", "reports", "proposals", "proofreading", "SharePoint"],
+    "Office": ["expense reports", "invoices", "front desk", "supplies", "confidential files", "Concur"]
+  },
+  "faq": [
+    {
+      "q": "Should I include a skills section with software?",
+      "a": "Yes, keep it short and focused on the posting's tools, such as Microsoft Office, SharePoint and the expense system. Also show those tools in your bullets with an example. A list on its own does not prove skill."
+    },
+    {
+      "q": "How do I show I can handle a fast-paced office?",
+      "a": "Use numbers: people supported, calls answered, reports processed and invoices handled each month. Describe one busy period, such as a deadline week or an office move, and how you handled it. A specific example is much stronger than the phrase fast-paced, and it gives an interviewer something real to ask you about."
+    },
+    {
+      "q": "What if I have gaps in my work history?",
+      "a": "Keep the resume honest and use years instead of months if that helps readability. A short line explaining the gap, such as caregiving or study, is fine, and you do not need to share more than you want to. Focus on your skills, any recent training or volunteer work, and the systems you can use from the first day."
+    }
+  ]
+}

@@ -1,0 +1,141 @@
+{
+  "slug": "dental-assistant",
+  "role": "Dental Assistant",
+  "roleLower": "dental assistant",
+  "article": "a",
+  "family": "healthcare",
+  "updated": "2026-12-05",
+  "metaDescription": "See how to tailor a dental assistant resume to a job description, with a sample general dentistry posting, a before and after example and keywords to use.",
+  "intro": [
+    "Dental assistant postings vary with the practice: a general office wants chairside skill and a quick room turnaround, an oral surgeon wants sterile technique, and a pediatric office wants patience with children. Reviewers look for your certifications, your chairside experience, the software you used and how many patients you supported a day.",
+    "This guide uses a sample posting for a dental assistant at a general dentistry office, and a fictional candidate named Priscilla. Her generic resume lists duties. The tailored version names her credentials, her procedures and the numbers she worked with, taken only from what she actually did."
+  ],
+  "posting": {
+    "title": "Dental Assistant, General Dentistry",
+    "company": "Bluewater Dental Studio",
+    "location": "San Diego, CA",
+    "summary": "Bluewater is a two-dentist general practice. The dental assistant works chairside, takes x-rays, prepares rooms and supports about 14 patients a day.",
+    "responsibilities": [
+      "Assist the dentist chairside during fillings, crowns and extractions",
+      "Take digital x-rays and make impressions",
+      "Sterilize instruments and prepare treatment rooms following infection control protocols",
+      "Chart treatment in Dentrix and review patient histories",
+      "Educate patients on oral hygiene and post-treatment care"
+    ],
+    "requirements": [
+      "California Radiation Safety certificate and CPR certification",
+      "One or more years of chairside dental assisting experience",
+      "Experience with Dentrix or similar dental software",
+      "Knowledge of infection control and OSHA standards",
+      "Friendly, calm manner with anxious patients"
+    ]
+  },
+  "signals": [
+    { "phrase": "chairside during fillings, crowns and extractions", "means": "Procedure experience is the main hiring check.", "prove": "List the procedures you assisted in." },
+    { "phrase": "digital x-rays and make impressions", "means": "They need independent technical skill.", "prove": "Mention the types of x-rays and impressions you took." },
+    { "phrase": "infection control protocols", "means": "Compliance matters to protect patients.", "prove": "Describe your sterilization routine and OSHA training." },
+    { "phrase": "Dentrix", "means": "Charting is done in a specific system.", "prove": "Name your dental software and what you charted." },
+    { "phrase": "Radiation Safety certificate and CPR", "means": "Required credentials in California.", "prove": "List them with dates in the first lines." },
+    { "phrase": "anxious patients", "means": "Chair manner affects retention.", "prove": "Give a line about patients you helped relax." }
+  ],
+  "candidate": {
+    "name": "Priscilla",
+    "background": "Priscilla has two years of experience as a dental assistant at a family dental office.",
+    "facts": [
+      "Holds a California Radiation Safety certificate and current CPR certification",
+      "Assisted with fillings, crowns and extractions, supporting about 12 patients a day",
+      "Took digital x-rays and made alginate impressions",
+      "Sterilized instruments and turned over rooms using the office's infection control protocol",
+      "Charted treatment in Eaglesoft",
+      "Gave patients oral hygiene instructions and post-treatment care sheets",
+      "Was thanked in several patient reviews for being calm with nervous children"
+    ]
+  },
+  "before": {
+    "summary": "Friendly dental assistant with two years of experience in a busy office. Dedicated to patient comfort and quality care.",
+    "bullets": [
+      "Assisted dentists during procedures",
+      "Took x-rays and impressions",
+      "Maintained a clean and sterile environment",
+      "Educated patients on oral care"
+    ],
+    "skills": ["Chairside assisting", "X-rays", "Impressions", "Sterilization", "Eaglesoft", "OSHA", "CPR", "Patient education", "Scheduling"]
+  },
+  "after": {
+    "summary": "[[Dental assistant]] with a California [[Radiation Safety]] certificate, current [[CPR]] and two years of chairside experience, supporting about 12 patients a day in general dentistry.",
+    "bullets": [
+      {
+        "text": "Assisted chairside during [[fillings, crowns and extractions]], supporting about 12 patients a day",
+        "why": "Matches the procedures and daily volume in the posting."
+      },
+      {
+        "text": "Took [[digital x-rays]] and made alginate [[impressions]]",
+        "why": "Mirrors the technical responsibility with real tasks."
+      },
+      {
+        "text": "Sterilized instruments and turned over rooms using the office's [[infection control]] protocol, and charted treatment in Eaglesoft",
+        "why": "Covers infection control and charting. The posting names Dentrix; Eaglesoft is the same kind of dental software."
+      },
+      {
+        "text": "Gave patients oral hygiene instructions and post-treatment care sheets, and was thanked in reviews for staying calm with nervous children and [[anxious patients]]",
+        "why": "Answers patient education and the calm manner requirement."
+      }
+    ],
+    "skills": ["Chairside assisting", "Digital x-rays", "Impressions", "Sterilization", "Infection control", "Eaglesoft", "CPR", "Patient education", "Radiation Safety certificate"]
+  },
+  "tips": [
+    {
+      "title": "Put required credentials at the top",
+      "body": "State requirements such as a Radiation Safety certificate and CPR certification, with expiry dates, in the first lines. Dental offices usually cannot let you take x-rays without them. If you have extra credentials such as a coronal polishing permit, list them too, but only if the posting or your state recognizes them."
+    },
+    {
+      "title": "Name the procedures you have assisted with",
+      "body": "A list of fillings, crowns, extractions or root canals shows a clinic what you can do. Use the posting's list as a guide and add what you have done. Do not list procedures you have only observed. Interviewers often ask about setup steps, so make sure each item you list is one you could explain."
+    },
+    {
+      "title": "Give your patient volume",
+      "body": "Practices want to know you can keep pace. State the approximate patients per day you supported and whether the office had one dentist or several. A number such as 12 patients a day helps a hiring dentist estimate your fit, even if it is lower than the clinic's, and shows you track your work."
+    },
+    {
+      "title": "Show infection control as a routine",
+      "body": "Infection control is a core duty. Describe your sterilization steps, such as instrument processing and room turnover, and mention OSHA training if you have it. A precise sentence suggests you follow protocol, which is the main concern of a dentist hiring for a busy schedule."
+    },
+    {
+      "title": "Show how you help patients feel at ease",
+      "body": "Anxious patients are a retention issue. If patients or reviews thanked you, mention it briefly. If you worked with children or special needs patients, say that. Do not use adjectives alone. A concrete detail, like how you explain each step before it starts, is more convincing than calling yourself caring."
+    }
+  ],
+  "mistakes": [
+    {
+      "title": "Hiding missing credentials",
+      "body": "If a certificate is pending, say when you will have it."
+    },
+    {
+      "title": "Using vague duties",
+      "body": "Assisted the dentist says little. Name the procedures and the tasks you did."
+    },
+    {
+      "title": "Not naming your software",
+      "body": "Dentrix, Eaglesoft and Open Dental are common. Say which you used."
+    }
+  ],
+  "keywords": {
+    "Clinical": ["chairside assisting", "digital x-rays", "impressions", "four-handed dentistry", "suction", "room turnover"],
+    "Safety": ["infection control", "OSHA", "sterilization", "CPR", "Radiation Safety certificate"],
+    "Office": ["Dentrix", "Eaglesoft", "charting", "patient education", "treatment plans"]
+  },
+  "faq": [
+    {
+      "q": "Do I need certification to be a dental assistant?",
+      "a": "It depends on your state. Some require a radiography or infection control certificate for certain duties, and others do not. Check your state dental board. List what you hold with dates, and mention national certifications like CDA if you have them."
+    },
+    {
+      "q": "How do I tailor my resume as a new dental assistant?",
+      "a": "Include your training program, externship hours, certifications and the tasks you did in them. Use the same terms as the posting. State honestly that you are new, and show reliability and willingness to learn, which dentists value."
+    },
+    {
+      "q": "What if I have worked only in specialty offices?",
+      "a": "Focus on the skills that transfer, such as chairside assisting, sterilization and charting. Mention the procedures and software, and say you are looking to broaden your experience. Do not claim general practice work you have not done."
+    }
+  ]
+}

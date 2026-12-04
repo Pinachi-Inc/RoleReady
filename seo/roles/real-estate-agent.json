@@ -1,0 +1,140 @@
+{
+  "slug": "real-estate-agent",
+  "role": "Real Estate Agent",
+  "roleLower": "real estate agent",
+  "article": "a",
+  "family": "sales",
+  "updated": "2026-12-05",
+  "metaDescription": "See how to tailor a real estate agent resume to a job description, with a sample brokerage posting, a before and after example and keywords to use.",
+  "intro": [
+    "Real estate agents are independent, so a brokerage hiring one reads your resume like a business plan. They want your license, the number of transactions you closed, the price range and neighborhoods you work, and how you find clients. A resume with only a love of helping people find homes does not show whether you will produce.",
+    "This guide uses a sample posting for a brokerage seeking a residential agent, and a fictional candidate named Dominic. His generic resume lists duties. The tailored version states his license, his transaction numbers and his lead sources, drawn only from what he actually did."
+  ],
+  "posting": {
+    "title": "Residential Real Estate Agent",
+    "company": "Larkspur Realty Group",
+    "location": "Tucson, AZ",
+    "summary": "Larkspur is a local brokerage with 40 agents. We are adding a residential agent who can work with buyers and sellers in the 250,000 to 600,000 dollar range, with training and a team lead.",
+    "responsibilities": [
+      "Represent buyers and sellers in residential transactions",
+      "Generate your own leads through your sphere, open houses and online",
+      "Prepare listing presentations and comparative market analyses",
+      "Manage contracts, deadlines and communication through closing",
+      "Keep contacts and deals current in the brokerage CRM"
+    ],
+    "requirements": [
+      "Active Arizona real estate license",
+      "Experience closing at least six transactions in the last 12 months preferred",
+      "Knowledge of the local market and contract forms",
+      "Comfort with a CRM and digital signature tools",
+      "Strong communication and negotiation skills"
+    ]
+  },
+  "signals": [
+    { "phrase": "Active Arizona real estate license", "means": "A requirement for any hiring conversation.", "prove": "State your license, state and year in the first line." },
+    { "phrase": "at least six transactions in the last 12 months", "means": "They want a producing agent.", "prove": "State transactions and volume in the last 12 months." },
+    { "phrase": "250,000 to 600,000 dollar range", "means": "They need agents familiar with this price band.", "prove": "State the typical price range you sold." },
+    { "phrase": "Generate your own leads", "means": "Lead generation is yours, not the brokerage's.", "prove": "Name your sources and approximate share of business." },
+    { "phrase": "comparative market analyses", "means": "Pricing skill matters at listing appointments.", "prove": "Mention listing presentations and CMAs you prepared." },
+    { "phrase": "contracts, deadlines and communication through closing", "means": "Execution matters as much as winning clients.", "prove": "Describe your process and your deals that closed on time." }
+  ],
+  "candidate": {
+    "name": "Dominic",
+    "background": "Dominic has been a licensed agent for two years at a small brokerage.",
+    "facts": [
+      "Holds an active Arizona real estate license since 2022",
+      "Closed nine transactions in the last 12 months, about 3.1 million dollars in total volume",
+      "Worked mostly with first-time buyers and sellers of homes between 230,000 and 520,000 dollars",
+      "Got about half of his clients from his personal network, a quarter from open houses and a quarter from referrals",
+      "Prepared comparative market analyses and listing presentations for seven listings",
+      "Tracked deadlines and communication with a checklist and used a CRM and DocuSign"
+    ]
+  },
+  "before": {
+    "summary": "Dedicated real estate agent with two years of experience guiding clients through buying and selling homes. Strong negotiator with a passion for real estate.",
+    "bullets": [
+      "Helped buyers and sellers with real estate transactions",
+      "Marketed properties and hosted open houses",
+      "Managed contracts and communicated with clients",
+      "Maintained client relationships and referrals"
+    ],
+    "skills": ["Negotiation", "Buyer representation", "Listing presentations", "Market analysis", "CRM", "DocuSign", "Open houses", "Contract management", "Client communication"]
+  },
+  "after": {
+    "summary": "[[Residential real estate agent]] with an active Arizona [[real estate license]], nine closed transactions and about 3.1 million dollars in volume in the last 12 months, working with buyers and sellers of homes between 230,000 and 520,000 dollars.",
+    "bullets": [
+      {
+        "text": "Closed nine [[transactions]] in the last 12 months, about 3.1 million dollars in volume, for first-time buyers and sellers",
+        "why": "Matches the producing agent expectation with real figures."
+      },
+      {
+        "text": "Generated his own [[leads]]: about half of clients from his personal network, a quarter from open houses and a quarter from referrals",
+        "why": "Answers the lead generation responsibility with a source breakdown."
+      },
+      {
+        "text": "Prepared [[comparative market analyses]] and listing presentations for seven listings",
+        "why": "Mirrors the pricing and presentation responsibility."
+      },
+      {
+        "text": "Tracked [[deadlines]] and communication with a checklist, and kept deals in a [[CRM]] with DocuSign",
+        "why": "Covers contract management and the CRM requirement."
+      }
+    ],
+    "skills": ["Buyer representation", "Seller representation", "Listing presentations", "Comparative market analysis", "CRM", "DocuSign", "Open houses", "Contract management", "Lead generation"]
+  },
+  "tips": [
+    {
+      "title": "Put your license and production first",
+      "body": "Brokerages screen agents by license and recent production before anything else. State your license state and year, then your transactions and volume in the last 12 months. If your production is low or you are new, say that honestly, and show your plan and your training. Brokers hire new agents too, but they want clarity."
+    },
+    {
+      "title": "Name your price range and client type",
+      "body": "A broker wants to know whether your work fits their market. Give your usual price band and the type of clients, such as first-time buyers or move-up sellers. If the posting names a price range, compare yours. If it is different, say what you are ready to take on and how you plan to learn it."
+    },
+    {
+      "title": "Be specific about lead sources",
+      "body": "Agents who rely on a single source worry brokers. Give an honest split among your network, open houses, referrals and online leads. If you want to grow a source, say so. A true breakdown shows you understand your own business and that you can sustain production without relying on the brokerage."
+    },
+    {
+      "title": "Show your listing process",
+      "body": "Listings are the base of a real estate business. Mention comparative market analyses, listing presentations and how many listings you took. If you track price reductions or days on market, give a number. A short, specific line is enough, and it tells a broker that you can win and price listings."
+    },
+    {
+      "title": "Show you run a clean transaction",
+      "body": "Closing problems damage a brokerage's reputation. Describe your process for tracking deadlines, such as a checklist or a transaction coordinator, and the tools you use. Mention your CRM and e-signature software. It shows reliability, which brokers value as much as production, and it matches the contract responsibility."
+    }
+  ],
+  "mistakes": [
+    {
+      "title": "Describing passion instead of production",
+      "body": "Brokers read numbers. Give transactions, volume and sources."
+    },
+    {
+      "title": "Omitting the license details",
+      "body": "State, year and status should be in the first lines."
+    },
+    {
+      "title": "Claiming market expertise without evidence",
+      "body": "Name the neighborhoods, price range and property types you worked."
+    }
+  ],
+  "keywords": {
+    "Production": ["closed transactions", "sales volume", "listings", "buyer representation", "seller representation", "price range"],
+    "Process": ["comparative market analysis", "listing presentations", "contract management", "negotiation", "closing coordination", "open houses"],
+    "Tools": ["CRM", "DocuSign", "MLS", "lead generation", "sphere of influence"]
+  },
+  "faq": [
+    {
+      "q": "How do I write a resume as a new real estate agent?",
+      "a": "State your license and any training, then use related experience, such as sales or customer work, with numbers. Describe your plan for leads. Mention any transactions you have assisted on. Be honest that you are new, and show that you are organized and ready to work with a team."
+    },
+    {
+      "q": "Should I list every transaction?",
+      "a": "No. Give totals for the last 12 months and the last few years, with typical price range and client type. List a few notable deals only if they match the posting. A summary is easier to read and protects client privacy."
+    },
+    {
+      "q": "Do brokerages read resumes at all?",
+      "a": "Many do, as part of a recruiting conversation. The resume supports your pitch about production and plan. Keep it to one page, put numbers first, and link a professional profile or listing page if it helps."
+    }
+  ]
+}

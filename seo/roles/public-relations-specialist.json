@@ -1,0 +1,140 @@
+{
+  "slug": "public-relations-specialist",
+  "role": "Public Relations Specialist",
+  "roleLower": "public relations specialist",
+  "article": "a",
+  "family": "marketing",
+  "updated": "2026-12-05",
+  "metaDescription": "See how to tailor a public relations specialist resume to a job description, with a sample posting, a before and after example and keywords to use.",
+  "intro": [
+    "Public relations postings look for people who can get stories into the right outlets and manage a message under pressure. The reviewer reads your resume for the media you pitched, the coverage you earned, the events you ran and the tools you used. Statements such as excellent communicator tell them little, while placements and reach tell them a lot.",
+    "This guide uses a sample posting for a PR specialist at a regional health system, and a fictional candidate named Beatrice. Her generic resume lists duties. The tailored version names her pitches, her coverage and her media lists, drawn only from what she actually did."
+  ],
+  "posting": {
+    "title": "Public Relations Specialist, Health System",
+    "company": "Redcliff Community Health",
+    "location": "Pittsburgh, PA",
+    "summary": "Redcliff is a community health system with four hospitals. The PR specialist pitches local media, writes press releases and supports leaders during announcements and events.",
+    "responsibilities": [
+      "Write press releases and media advisories",
+      "Pitch stories to local TV, radio and print reporters and build media lists",
+      "Respond to reporter requests and prepare spokespeople",
+      "Plan community events and announcements",
+      "Track and report media coverage using Meltwater"
+    ],
+    "requirements": [
+      "Two or more years of public relations or communications experience",
+      "Excellent writing and AP style knowledge",
+      "Experience pitching media and securing coverage",
+      "Comfort working with spokespeople and under tight deadlines",
+      "Experience with a media monitoring tool"
+    ]
+  },
+  "signals": [
+    { "phrase": "press releases and media advisories", "means": "Writing to AP style is a core task.", "prove": "State how many you wrote and any that were used by outlets." },
+    { "phrase": "Pitch stories to local TV, radio and print reporters", "means": "They want evidence you can win coverage.", "prove": "Give placements and outlets in numbers." },
+    { "phrase": "Respond to reporter requests and prepare spokespeople", "means": "Reactive work matters as much as proactive.", "prove": "Describe how you handled requests and prepared leaders." },
+    { "phrase": "Plan community events", "means": "Events are part of the job.", "prove": "Mention events you ran and their size." },
+    { "phrase": "Meltwater", "means": "A tool they already use.", "prove": "Name your monitoring tool." },
+    { "phrase": "AP style", "means": "A basic writing standard.", "prove": "State that you write in AP style." }
+  ],
+  "candidate": {
+    "name": "Beatrice",
+    "background": "Beatrice has three years of communications experience at a regional university.",
+    "facts": [
+      "Wrote about 40 press releases and media advisories a year in AP style",
+      "Pitched local TV, radio and newspaper reporters, and earned about 60 placements in a year",
+      "Maintained a media list of about 200 reporters",
+      "Responded to reporter requests, often the same day, and prepared faculty before interviews",
+      "Planned two campus events a semester, with up to 300 attendees",
+      "Tracked coverage in Cision and sent a monthly coverage report"
+    ]
+  },
+  "before": {
+    "summary": "Strategic communications professional with three years of experience in public relations. Strong writer and relationship builder.",
+    "bullets": [
+      "Wrote press releases and pitched stories to media",
+      "Managed media relations",
+      "Planned events and communications campaigns",
+      "Monitored media coverage and prepared reports"
+    ],
+    "skills": ["Press releases", "Media relations", "AP style", "Media pitching", "Event planning", "Cision", "Spokesperson preparation", "Social media", "Crisis communications"]
+  },
+  "after": {
+    "summary": "[[Public relations]] specialist with three years of experience writing about 40 [[press releases]] a year in [[AP style]] and earning about 60 media placements. Tracks coverage in Cision and prepares spokespeople.",
+    "bullets": [
+      {
+        "text": "Wrote about 40 [[press releases]] and [[media advisories]] a year in [[AP style]]",
+        "why": "Matches the writing responsibility and style requirement with a volume."
+      },
+      {
+        "text": "Pitched [[local TV, radio and print reporters]] from a list of about 200 and earned about 60 placements in a year",
+        "why": "Mirrors the pitching responsibility with numbers."
+      },
+      {
+        "text": "Responded to [[reporter requests]], often the same day, and prepared faculty as [[spokespeople]] before interviews",
+        "why": "Answers the reactive media work responsibility."
+      },
+      {
+        "text": "Planned two community-facing [[events]] a semester with up to 300 attendees, and sent a monthly coverage report from Cision",
+        "why": "Covers event planning and media monitoring. The posting names Meltwater; Cision is the same kind of monitoring tool."
+      }
+    ],
+    "skills": ["Press releases", "Media relations", "AP style", "Media pitching", "Event planning", "Cision", "Spokesperson preparation", "Media list management"]
+  },
+  "tips": [
+    {
+      "title": "Count your placements",
+      "body": "PR work is judged by coverage. Give the number of placements you earned in a defined period and the kinds of outlets, such as local TV or trade press. If you pitched many reporters and got fewer hits, say how many pitches you sent. It shows effort and success rates, which hiring managers think about closely."
+    },
+    {
+      "title": "Show your writing volume and style",
+      "body": "Say how many press releases and advisories you wrote and which style guide you follow. If any of them were published nearly as written, mention it. If you wrote other formats, such as statements or talking points, list those too. Attach a couple of samples if possible, since PR employers always check writing."
+    },
+    {
+      "title": "Describe your media relationships carefully",
+      "body": "Media lists and reporter relationships matter. State the size of the list you maintained and the beats you covered. Do not name reporters. Say how you kept it current. If you handled reporter requests the same day, say so, since responsiveness is one of the most important qualities in the job."
+    },
+    {
+      "title": "Include spokesperson work",
+      "body": "Preparing leaders for interviews is a skill that many resumes omit. Describe who you prepared and how, such as key messages and practice questions. Keep the detail general. It shows that you can handle sensitive situations, which is especially important in health care, where messaging has to be accurate."
+    },
+    {
+      "title": "Name your monitoring tool and report",
+      "body": "Meltwater, Cision and Muck Rack track coverage. Say which one you used and what you reported, such as monthly coverage counts or reach. If you tied coverage to a result, such as event attendance or website visits, mention it. A report shows you can measure the work and learn from it."
+    }
+  ],
+  "mistakes": [
+    {
+      "title": "Listing media relations without counts",
+      "body": "Add pitches, placements and list size."
+    },
+    {
+      "title": "Naming reporters or confidential clients",
+      "body": "Use outlet types and general descriptions."
+    },
+    {
+      "title": "Skipping crisis or reactive experience",
+      "body": "Mention any rapid response you handled."
+    }
+  ],
+  "keywords": {
+    "Writing": ["press releases", "media advisories", "AP style", "talking points", "statements", "newsletters"],
+    "Media": ["media relations", "media pitching", "media lists", "reporter requests", "spokesperson preparation", "crisis communications"],
+    "Measurement": ["Meltwater", "Cision", "media coverage", "reach", "events"]
+  },
+  "faq": [
+    {
+      "q": "Do I need a journalism degree for PR?",
+      "a": "No, though strong writing is essential. Degrees in communications, English or journalism are common. Show writing through samples and placements. If your degree is different, highlight any related internships or experience."
+    },
+    {
+      "q": "How do I move from agency to in-house PR?",
+      "a": "Emphasize the skills that transfer, such as writing, pitching and media relations, and describe your work in terms of results. Explain your interest in a single organization and any industry knowledge. Be honest about differences, such as fewer clients and deeper involvement."
+    },
+    {
+      "q": "What samples should I attach?",
+      "a": "Two or three: a press release, a pitch that earned coverage and maybe a media advisory or talking points. Remove confidential information. If your work was published, include links to the coverage."
+    }
+  ]
+}

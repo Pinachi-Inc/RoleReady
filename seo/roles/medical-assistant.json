@@ -1,0 +1,140 @@
+{
+  "slug": "medical-assistant",
+  "role": "Medical Assistant",
+  "roleLower": "medical assistant",
+  "article": "a",
+  "family": "healthcare",
+  "updated": "2026-12-05",
+  "metaDescription": "See how to tailor a medical assistant resume to a job description, with a sample clinic posting, a before and after example and keywords to use.",
+  "intro": [
+    "Medical assistant postings mix front office and clinical duties, and clinics weigh them differently. A family practice may want strong scheduling and insurance skills, while a specialty clinic wants injections and procedure setup. The reviewer wants to see your certification, your clinical tasks, the system you charted in and the patient volume you handled.",
+    "This guide uses a sample posting for a medical assistant at a busy family practice, and a fictional candidate named Carmen. Her generic resume lists duties. The tailored version states her certification, her clinical tasks, her patient numbers and the records system she used, drawn only from what she did."
+  ],
+  "posting": {
+    "title": "Certified Medical Assistant, Family Practice",
+    "company": "Maplecrest Family Clinic",
+    "location": "Raleigh, NC",
+    "summary": "Maplecrest is a four-provider family practice. The medical assistant rooms patients, takes vitals, supports providers during visits and helps keep the schedule running on time.",
+    "responsibilities": [
+      "Room 20 to 25 patients a day and record vitals and medication lists",
+      "Give injections and perform point-of-care tests such as glucose and urinalysis",
+      "Document visits in the electronic health record, eClinicalWorks",
+      "Prepare for procedures and assist providers",
+      "Handle refill requests, referrals and prior authorizations"
+    ],
+    "requirements": [
+      "Current CMA or RMA certification",
+      "One or more years of clinical medical assistant experience",
+      "Experience with electronic health records",
+      "Current BLS certification",
+      "Ability to stay organized and calm in a busy clinic"
+    ]
+  },
+  "signals": [
+    { "phrase": "CMA or RMA certification", "means": "Certification is a hiring filter in this clinic.", "prove": "Put your credential and year in the first line." },
+    { "phrase": "Room 20 to 25 patients a day", "means": "Pace is part of the job.", "prove": "State how many patients you roomed per day." },
+    { "phrase": "injections and point-of-care tests", "means": "They need hands-on clinical skill, not only front desk skill.", "prove": "List injection types and tests you performed." },
+    { "phrase": "eClinicalWorks", "means": "Training on a new system costs time.", "prove": "Name the system you used, or the closest one, in a documentation bullet." },
+    { "phrase": "prior authorizations", "means": "Administrative work is included.", "prove": "Mention refills, referrals or authorizations you handled." },
+    { "phrase": "BLS certification", "means": "A basic requirement for patient care staff.", "prove": "List BLS with the expiry year." }
+  ],
+  "candidate": {
+    "name": "Carmen",
+    "background": "Carmen has two years of experience as a medical assistant at an internal medicine office.",
+    "facts": [
+      "Holds a CMA (AAMA) credential and current BLS",
+      "Roomed about 22 patients a day and recorded vitals and medication lists",
+      "Gave flu and tetanus injections and ran glucose and urinalysis tests",
+      "Documented visits in Athenahealth",
+      "Set up trays for minor procedures and assisted providers",
+      "Processed refill requests and sent referrals to specialists"
+    ]
+  },
+  "before": {
+    "summary": "Compassionate medical assistant with two years of experience helping patients and supporting providers. Reliable team player.",
+    "bullets": [
+      "Assisted providers with patient care",
+      "Took vital signs and recorded patient information",
+      "Gave injections and performed tests",
+      "Managed medical records and refill requests"
+    ],
+    "skills": ["Vital signs", "Injections", "Phlebotomy", "Electronic health records", "Patient scheduling", "Medical terminology", "HIPAA", "BLS", "Communication"]
+  },
+  "after": {
+    "summary": "[[Certified medical assistant]] with a CMA (AAMA) credential, current [[BLS]] and two years in internal medicine. Roomed about 22 patients a day and documented visits in an [[electronic health record]].",
+    "bullets": [
+      {
+        "text": "Roomed about 22 patients a day, recording [[vitals]] and [[medication lists]]",
+        "why": "Matches the rooming responsibility and the daily volume."
+      },
+      {
+        "text": "Gave flu and tetanus [[injections]] and performed glucose and urinalysis [[point-of-care tests]]",
+        "why": "Mirrors the clinical skills named in the posting."
+      },
+      {
+        "text": "Documented visits in Athenahealth, an [[electronic health record]]",
+        "why": "Names her real system. The posting names eClinicalWorks; Athenahealth is the same kind of record system."
+      },
+      {
+        "text": "Set up trays for minor [[procedures]], assisted providers, and processed [[refill requests]] and referrals to specialists",
+        "why": "Covers procedure preparation and administrative tasks."
+      }
+    ],
+    "skills": ["Vital signs", "Injections", "Point-of-care tests", "Electronic health records", "Athenahealth", "Procedure setup", "Refill requests", "Referrals", "HIPAA", "BLS"]
+  },
+  "tips": [
+    {
+      "title": "Put your credential in the first line",
+      "body": "Clinics sort medical assistant applicants by certification before anything else. Write your credential, such as CMA (AAMA) or RMA, with the year earned, in the first line or header. Add BLS and its expiry. If your certification is pending, state the exam date, and do not list it as held until you have passed."
+    },
+    {
+      "title": "Give your daily patient volume",
+      "body": "A clinic that rooms 25 patients a day wants to know you can keep pace. State your usual number and the setting, such as internal medicine or pediatrics. If your volume was lower, say so honestly and emphasize accuracy and organization. A concrete number is easier to compare than a claim of fast-paced experience."
+    },
+    {
+      "title": "List the clinical tasks you actually performed",
+      "body": "Scope varies by state and clinic. Name the injections, tests and procedures you handled, such as flu shots, glucose checks or ear lavage. Leave out tasks you only observed. Reviewers match your list to the provider's needs, and a precise list lets the clinic see quickly that you can be useful on the first day."
+    },
+    {
+      "title": "Name your records system",
+      "body": "Athenahealth, Epic, eClinicalWorks and NextGen look alike but feel different. Use the posting's system if you have used it, and otherwise name yours and note it is comparable. State what you did in it, such as charting vitals, entering orders or sending refills. It shows that you understand documentation, not only data entry."
+    },
+    {
+      "title": "Show the administrative side",
+      "body": "Many clinics expect medical assistants to handle refills, referrals and prior authorizations. If you did, give a line to it with the approximate volume. It signals that you can keep the schedule and the paperwork moving, which helps providers see more patients and is often the difference between similar candidates."
+    }
+  ],
+  "mistakes": [
+    {
+      "title": "Writing compassionate as the main selling point",
+      "body": "Every candidate says it. Show it through patient volume, continuity and any recognition."
+    },
+    {
+      "title": "Omitting the setting",
+      "body": "Pediatrics, internal medicine and urgent care differ. Name yours."
+    },
+    {
+      "title": "Listing expired certifications as current",
+      "body": "Check BLS and credential dates before applying. Clinics verify them."
+    }
+  ],
+  "keywords": {
+    "Clinical": ["vital signs", "injections", "phlebotomy", "point-of-care testing", "EKG", "procedure setup", "patient rooming"],
+    "Administrative": ["electronic health records", "refill requests", "referrals", "prior authorizations", "scheduling", "HIPAA"],
+    "Credentials": ["CMA", "RMA", "BLS", "medical terminology"]
+  },
+  "faq": [
+    {
+      "q": "Should I list CMA or RMA first?",
+      "a": "List the credential you hold, and the one the posting names if you have it. Include the awarding body and year. If you hold both, list both. If your certification is pending, state the exam date. Employers verify these credentials, so accuracy matters more than the order."
+    },
+    {
+      "q": "How do I tailor a resume as a new medical assistant?",
+      "a": "Use your externship hours as experience, with the clinic type, tasks and patient numbers. Include your credential, BLS and any systems you used in class. Be honest about what you practiced and what you did independently. Clinics often hire new graduates who show reliability and a good fit with their patients."
+    },
+    {
+      "q": "Do I need to list every skill?",
+      "a": "No. Prioritize the posting's clinical tasks and the system it names, then the administrative duties. Skip generic skills like teamwork unless the posting asks for them. A focused list lets a busy practice manager see the match in a few seconds, which improves your chances of a call."
+    }
+  ]
+}

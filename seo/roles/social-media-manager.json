@@ -1,0 +1,140 @@
+{
+  "slug": "social-media-manager",
+  "role": "Social Media Manager",
+  "roleLower": "social media manager",
+  "article": "a",
+  "family": "marketing",
+  "updated": "2026-12-05",
+  "metaDescription": "See how to tailor a social media manager resume to a job description, with a sample brand posting, a before and after example and keywords to use.",
+  "intro": [
+    "Social media manager postings are tough to stand out in because everyone uses the platforms. The reviewer wants to see what you grew, how you made content, how you handled community and what you reported on. Follower counts alone are weak evidence, while engagement, traffic and sign-ups tell them whether the work paid off.",
+    "This guide uses a sample posting for a manager at a regional outdoor gear brand, and a fictional candidate named Jamal. His generic resume lists platforms. The tailored version names his posting cadence, his growth numbers and his tools, drawn only from what he actually did."
+  ],
+  "posting": {
+    "title": "Social Media Manager, Outdoor Brand",
+    "company": "Timberline Trail Co.",
+    "location": "Boise, ID (hybrid)",
+    "summary": "Timberline sells hiking and camping gear. The social media manager owns the brand's Instagram, TikTok and Facebook accounts and works with a photographer and the e-commerce team.",
+    "responsibilities": [
+      "Plan and post 10 to 14 pieces of content a week across Instagram, TikTok and Facebook",
+      "Create short videos and graphics, with support from a photographer",
+      "Respond to comments and messages and moderate the community",
+      "Run influencer and creator partnerships",
+      "Report monthly on reach, engagement and website traffic using Sprout Social and Google Analytics"
+    ],
+    "requirements": [
+      "Two or more years of social media management for a brand",
+      "Strong video editing skills for short-form content",
+      "Experience with a scheduling and reporting tool such as Sprout Social",
+      "Strong writing and a clear brand voice",
+      "Ability to work with influencers and creators"
+    ]
+  },
+  "signals": [
+    { "phrase": "10 to 14 pieces of content a week", "means": "Output volume is a daily expectation.", "prove": "State your weekly posting cadence." },
+    { "phrase": "short videos", "means": "Video is central to growth now.", "prove": "Name the tool you edit in and a video that performed." },
+    { "phrase": "Respond to comments and messages", "means": "Community care is part of the role.", "prove": "Mention response time or community size." },
+    { "phrase": "influencer and creator partnerships", "means": "You will manage outside creators.", "prove": "State how many partnerships and what they produced." },
+    { "phrase": "reach, engagement and website traffic", "means": "They want measured business results.", "prove": "Give a growth or traffic number." },
+    { "phrase": "Sprout Social", "means": "They use a standard tool and want no learning curve.", "prove": "Name your scheduling tool." }
+  ],
+  "candidate": {
+    "name": "Jamal",
+    "background": "Jamal has three years of social media experience at a regional fitness studio chain.",
+    "facts": [
+      "Planned and posted about 12 pieces of content a week on Instagram, TikTok and Facebook",
+      "Edited short videos in CapCut and one reel reached about 400,000 views",
+      "Grew the Instagram account from 18,000 to 31,000 followers in 14 months",
+      "Answered comments and direct messages within a few hours and moderated the community",
+      "Worked with eight local creators on partnerships that produced about 300 trial sign-ups",
+      "Used Hootsuite to schedule posts and sent monthly reports of reach, engagement and link clicks"
+    ]
+  },
+  "before": {
+    "summary": "Creative social media manager with three years of experience growing brands online. Trend-savvy storyteller with a passion for community.",
+    "bullets": [
+      "Managed social media accounts and created content",
+      "Edited videos and graphics",
+      "Engaged with followers and moderated comments",
+      "Collaborated with influencers and tracked performance"
+    ],
+    "skills": ["Instagram", "TikTok", "Facebook", "Video editing", "CapCut", "Hootsuite", "Content calendar", "Community management", "Influencer marketing", "Analytics"]
+  },
+  "after": {
+    "summary": "[[Social media manager]] with three years of brand experience, posting about 12 pieces of content a week across [[Instagram]], [[TikTok]] and [[Facebook]]. Grew an Instagram account from 18,000 to 31,000 followers in 14 months.",
+    "bullets": [
+      {
+        "text": "Planned and posted about 12 pieces of content a week across [[Instagram]], [[TikTok]] and [[Facebook]], and grew Instagram from 18,000 to 31,000 followers in 14 months",
+        "why": "Matches the weekly cadence and platforms with a growth number."
+      },
+      {
+        "text": "Edited [[short videos]] in CapCut, with one reel reaching about 400,000 views",
+        "why": "Answers the video responsibility with a real result."
+      },
+      {
+        "text": "Answered comments and messages within a few hours, and worked with eight local creators on [[partnerships]] that produced about 300 trial sign-ups",
+        "why": "Covers community response and creator partnerships."
+      },
+      {
+        "text": "Scheduled posts in Hootsuite, and sent monthly reports of [[reach]], [[engagement]] and link clicks",
+        "why": "Names his real tool and the posting's metrics. The posting names Sprout Social; Hootsuite is the same kind of scheduling tool."
+      }
+    ],
+    "skills": ["Instagram", "TikTok", "Facebook", "Video editing", "CapCut", "Hootsuite", "Content calendar", "Community management", "Creator partnerships", "Monthly reporting"]
+  },
+  "tips": [
+    {
+      "title": "Give your weekly cadence and platforms",
+      "body": "A manager who posts 12 times a week works differently from one who posts twice. State your usual output and the platforms, matching the posting. This sets expectations for both sides and shows that you can maintain a rhythm. If your cadence was lower, show quality through the results of the posts you did make."
+    },
+    {
+      "title": "Use growth with a time frame",
+      "body": "Followers alone are weak, but growth over a period shows momentum. Say from what to what and in how many months. Pair it with a second measure, such as engagement rate or link clicks, and tell the reader what you did to achieve it. Avoid suggesting you controlled things you could not."
+    },
+    {
+      "title": "Feature your best video with a number",
+      "body": "Short-form video is the hardest skill to prove with words. Name your editing tool and give the view count or watch rate for one piece that performed well. If you can link it, do. It shows taste and speed, which matters as much as follower numbers in a video-heavy role."
+    },
+    {
+      "title": "Show business outcomes, not only reach",
+      "body": "Brands pay for results beyond likes. Link clicks, sign-ups and sales from partnerships show a manager that your work connects to revenue. Describe how you tracked it, such as a code or a link. If you do not have exact numbers, give your best honest estimate and say how you measured."
+    },
+    {
+      "title": "Describe community care",
+      "body": "Responding to people is part of a brand's reputation. Mention your response time and the size of the community you moderated. If you handled a difficult situation, say how in one line. It demonstrates judgment, which hiring managers worry about more than almost any technical skill in a public-facing role."
+    }
+  ],
+  "mistakes": [
+    {
+      "title": "Listing every platform you use personally",
+      "body": "Name those you managed for a brand, with results."
+    },
+    {
+      "title": "Using vanity metrics alone",
+      "body": "Add traffic, sign-ups or sales so the reader sees business value."
+    },
+    {
+      "title": "Not linking examples",
+      "body": "Link a few accounts or posts that match the posting's voice."
+    }
+  ],
+  "keywords": {
+    "Content": ["content calendar", "short-form video", "Instagram Reels", "TikTok", "copywriting", "brand voice"],
+    "Community": ["community management", "creator partnerships", "influencer marketing", "moderation", "direct messages"],
+    "Reporting": ["engagement rate", "reach", "link clicks", "Sprout Social", "Hootsuite", "Google Analytics"]
+  },
+  "faq": [
+    {
+      "q": "Should I link my personal accounts?",
+      "a": "Only if they show relevant skill and are appropriate for a professional audience. Brand accounts you managed are better evidence. If those are private or have changed, include screenshots or a short portfolio of posts and results, and describe what your role was."
+    },
+    {
+      "q": "How do I show results from a small account?",
+      "a": "Use rates and trends, such as engagement rate, growth percentage and link clicks. Describe the starting point and what you changed. Small accounts can show strong skills, and managers understand that scale differs. Be honest about size."
+    },
+    {
+      "q": "Do I need to know paid social?",
+      "a": "If the posting mentions it, yes. If not, a line about working alongside a paid team is enough. Show that you understand how organic content and ads work together, but do not claim budget experience you do not have."
+    }
+  ]
+}

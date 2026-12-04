@@ -1,0 +1,140 @@
+{
+  "slug": "front-end-developer",
+  "role": "Front-End Developer",
+  "roleLower": "front-end developer",
+  "article": "a",
+  "family": "software-it",
+  "updated": "2026-12-05",
+  "metaDescription": "See how to tailor a front-end developer resume to a job description, with a sample React posting, a before and after example and keywords to use.",
+  "intro": [
+    "Front-end postings usually name a framework, a testing habit and an attitude toward users, and reviewers look for all three in the first few lines. A resume that lists every library you have installed does not tell them whether you can build a fast, accessible interface in the stack they use.",
+    "This guide uses a sample React posting and a fictional developer named Kenji. His generic resume describes websites he worked on. The tailored version names the framework, the performance and accessibility work, and the testing he did, using only what he really built."
+  ],
+  "posting": {
+    "title": "Front-End Developer, Customer Portal",
+    "company": "Tidewater Billing",
+    "location": "Remote, US",
+    "summary": "Tidewater builds a billing portal that small utilities use to serve their customers. We need a front-end developer who writes clean React code and cares about accessibility and speed.",
+    "responsibilities": [
+      "Build and maintain features in React and TypeScript",
+      "Improve page load speed and Core Web Vitals scores",
+      "Make interfaces accessible and keyboard friendly, following WCAG guidelines",
+      "Write component tests with Jest and React Testing Library",
+      "Work with designers in Figma and review teammates' pull requests"
+    ],
+    "requirements": [
+      "Three or more years of front-end development experience",
+      "Strong skills in React, TypeScript, HTML and CSS",
+      "Experience improving performance in a production app",
+      "Working knowledge of accessibility standards",
+      "Comfort with Git and code review"
+    ]
+  },
+  "signals": [
+    { "phrase": "React and TypeScript", "means": "The stack is fixed, so framework fluency is the first filter.", "prove": "Name both in your summary and the first bullet of your latest role." },
+    { "phrase": "Core Web Vitals", "means": "Speed is measured and reported here, not only discussed.", "prove": "Give one performance change with a before and after number." },
+    { "phrase": "WCAG guidelines", "means": "Accessibility is part of done, not a later pass.", "prove": "Describe one accessibility fix, such as keyboard navigation or labels." },
+    { "phrase": "Jest and React Testing Library", "means": "They expect tested components.", "prove": "Name the tools in a bullet that says what you tested." },
+    { "phrase": "designers in Figma", "means": "You will turn designs into code and push back on details.", "prove": "Mention working from Figma files and what you did with the gaps." },
+    { "phrase": "code review", "means": "The team reviews each other's work as a habit.", "prove": "State how often you reviewed pull requests, and for how many people." }
+  ],
+  "candidate": {
+    "name": "Kenji",
+    "background": "Kenji has four years of front-end experience at an online ticketing company and wants to work on a product with more form-heavy screens.",
+    "facts": [
+      "Built checkout and account screens in React and TypeScript",
+      "Cut the largest contentful paint on the event page from 4.1 seconds to 2.4 seconds by lazy loading images and splitting the code bundle",
+      "Fixed keyboard focus problems and missing form labels on the checkout flow",
+      "Wrote component tests with Jest and React Testing Library for the screens he built",
+      "Worked from Figma files and raised spacing and state gaps with two designers",
+      "Reviewed about eight pull requests a week for a team of six"
+    ]
+  },
+  "before": {
+    "summary": "Creative front-end developer with four years of experience building responsive websites. Passionate about great user experiences.",
+    "bullets": [
+      "Developed user interfaces for a ticketing website",
+      "Improved website performance",
+      "Fixed bugs and improved usability",
+      "Worked with designers and other developers"
+    ],
+    "skills": ["React", "TypeScript", "JavaScript", "HTML", "CSS", "Jest", "Git", "Figma", "Responsive design", "REST APIs"]
+  },
+  "after": {
+    "summary": "[[Front-end developer]] with four years of [[React]] and [[TypeScript]] experience on checkout and account screens. Improved [[page load speed]], fixed [[keyboard]] and form label problems, and tested components with [[Jest]].",
+    "bullets": [
+      {
+        "text": "Built checkout and account screens in [[React]] and [[TypeScript]] from [[Figma]] files, raising spacing and state gaps with two designers",
+        "why": "Matches the feature work and the designer collaboration in the posting."
+      },
+      {
+        "text": "Cut largest contentful paint on the event page from 4.1 to 2.4 seconds by lazy loading images and splitting the code bundle, improving [[page load speed]]",
+        "why": "Gives a measured performance result, as the posting's speed responsibility asks."
+      },
+      {
+        "text": "Fixed [[keyboard]] focus problems and missing form labels on the checkout flow",
+        "why": "Shows real accessibility work in terms the posting uses."
+      },
+      {
+        "text": "Wrote component tests with [[Jest]] and [[React Testing Library]], and reviewed about eight pull requests a week",
+        "why": "Covers testing and the code review habit in one bullet."
+      }
+    ],
+    "skills": ["React", "TypeScript", "Jest", "React Testing Library", "Accessibility fixes", "Performance tuning", "Figma", "JavaScript", "HTML", "CSS", "Git", "Responsive design"]
+  },
+  "tips": [
+    {
+      "title": "Name the framework and its tooling together",
+      "body": "A posting that says React and TypeScript is filtering for people who already write both daily. Put the pair in your summary and in your newest role's first bullet, then add the tools around it, such as Jest or a bundler. If you used a different framework, say which and what you built, instead of listing the posting's framework without proof."
+    },
+    {
+      "title": "Report speed with one real number",
+      "body": "Performance work is easy to claim and easy to check. Give one metric you moved, such as largest contentful paint or bundle size, with the before and after values and the change you made. Reviewers can see the cause and the effect. If you do not have exact values, describe the technique and the observed result honestly."
+    },
+    {
+      "title": "Make accessibility concrete",
+      "body": "Many resumes say accessible and stop there. Describe one fix you made, such as keyboard focus order, form labels, color contrast or screen reader text, and the screen it was on. If you tested with a screen reader or an automated checker, name it. Specific fixes show you know what the standards ask for."
+    },
+    {
+      "title": "Show how you test components",
+      "body": "Front-end testing habits vary widely. Name the tools you used and what you covered, such as form validation, loading states or error messages. If you wrote tests only for new work, say that. A short, honest description beats a claim of full coverage that an interviewer will ask you to explain."
+    },
+    {
+      "title": "Link to something the reader can click",
+      "body": "A front-end resume is more convincing when a reviewer can see the result. Add a link to a live project or a small repository that shows your component and styling style. Choose work that matches the posting's stack, and make sure it loads on a phone. Leave off old demos that no longer run."
+    }
+  ],
+  "mistakes": [
+    {
+      "title": "Listing every library you have installed",
+      "body": "A long skills line hides the stack the job needs. Keep React, TypeScript and testing tools first, and cut the rest."
+    },
+    {
+      "title": "Saying responsive without describing the work",
+      "body": "Almost every site is responsive. Name the layouts, states and devices you handled."
+    },
+    {
+      "title": "Ignoring the design handoff",
+      "body": "Working from Figma is part of the job. Describe how you handled gaps between design and code."
+    }
+  ],
+  "keywords": {
+    "Stack": ["React", "TypeScript", "JavaScript", "HTML", "CSS", "REST APIs", "state management"],
+    "Quality": ["Jest", "React Testing Library", "WCAG", "keyboard navigation", "Core Web Vitals", "code splitting"],
+    "Workflow": ["Figma", "pull requests", "code review", "Git", "design systems"]
+  },
+  "faq": [
+    {
+      "q": "Should a front-end developer resume include a portfolio link?",
+      "a": "Yes, if it loads quickly and shows work close to the posting. Choose two projects, describe your part in one line each and say what stack they used. If your best work is private, describe it in the resume and link a small public example instead. A broken or slow portfolio hurts more than no link."
+    },
+    {
+      "q": "How do I tailor my resume when I know a different framework?",
+      "a": "Lead with the work and the concepts that carry over, such as component design, state handling, testing and performance. Say plainly which framework you used. If you have built even a small project in the posting's framework, link it. Do not add the framework to your skills until you could discuss it in an interview."
+    },
+    {
+      "q": "How important are Core Web Vitals on a resume?",
+      "a": "They matter when the posting mentions speed, as this one does. Name the metric you improved and give the before and after. If your role did not measure them, describe the speed change another way, such as load time on a slow connection, and explain how you measured it."
+    }
+  ]
+}

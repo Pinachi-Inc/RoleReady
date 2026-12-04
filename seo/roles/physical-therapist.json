@@ -1,0 +1,140 @@
+{
+  "slug": "physical-therapist",
+  "role": "Physical Therapist",
+  "roleLower": "physical therapist",
+  "article": "a",
+  "family": "healthcare",
+  "updated": "2026-12-05",
+  "metaDescription": "See how to tailor a physical therapist resume to a job description, with a sample outpatient posting, a before and after example and keywords to use.",
+  "intro": [
+    "Physical therapy postings differ by setting, and each setting screens for different experience. An outpatient orthopedic clinic wants manual therapy and a full caseload, a skilled nursing facility wants documentation and Medicare knowledge, and a school wants work with children. A reviewer checks your license, your patient population and your documentation system first.",
+    "This guide uses a sample posting for an outpatient orthopedic physical therapist, and a fictional candidate named Ingrid. Her generic resume lists treatment approaches. The tailored version names her patient population, caseload and outcomes, taken only from what she actually did."
+  ],
+  "posting": {
+    "title": "Physical Therapist, Outpatient Orthopedics",
+    "company": "Pineview Rehabilitation",
+    "location": "Minneapolis, MN",
+    "summary": "Pineview runs three outpatient clinics focused on orthopedic and sports injuries. The physical therapist evaluates and treats a full caseload, with support from aides and assistants.",
+    "responsibilities": [
+      "Evaluate and treat 10 to 12 patients a day with orthopedic and sports injuries",
+      "Use manual therapy, therapeutic exercise and patient education",
+      "Write evaluations, daily notes and progress reports in WebPT",
+      "Supervise physical therapist assistants and aides",
+      "Communicate with referring physicians and track patient outcomes"
+    ],
+    "requirements": [
+      "Doctor of Physical Therapy degree",
+      "Active Minnesota physical therapy license",
+      "One or more years of outpatient orthopedic experience preferred",
+      "Experience with WebPT or a similar documentation system",
+      "Knowledge of Medicare documentation requirements"
+    ]
+  },
+  "signals": [
+    { "phrase": "10 to 12 patients a day", "means": "Productivity expectations are defined.", "prove": "State your typical daily caseload." },
+    { "phrase": "orthopedic and sports injuries", "means": "The clinic needs a specific patient population.", "prove": "Name the conditions you treated, such as ACL repairs and rotator cuff injuries." },
+    { "phrase": "manual therapy, therapeutic exercise", "means": "They need hands-on treatment skills.", "prove": "List techniques you use and any training." },
+    { "phrase": "WebPT", "means": "Documentation is a daily system.", "prove": "Name your documentation system and what you wrote in it." },
+    { "phrase": "Supervise physical therapist assistants and aides", "means": "Supervision is part of the role.", "prove": "State how many assistants or aides you supervised." },
+    { "phrase": "Medicare documentation requirements", "means": "Compliance affects payment.", "prove": "Mention your experience with progress reports and plans of care." }
+  ],
+  "candidate": {
+    "name": "Ingrid",
+    "background": "Ingrid has three years of experience as a physical therapist in an outpatient clinic.",
+    "facts": [
+      "Holds a DPT and an active Wisconsin physical therapy license, with a Minnesota license application in progress",
+      "Treated 10 to 11 patients a day, mostly post-surgical knee and shoulder patients and sports injuries",
+      "Used manual therapy, therapeutic exercise and home program instruction",
+      "Wrote evaluations and notes in Raintree and completed Medicare progress reports on time",
+      "Supervised two physical therapist assistants",
+      "Tracked patient outcomes with the lower extremity functional scale and sent updates to referring surgeons"
+    ]
+  },
+  "before": {
+    "summary": "Compassionate physical therapist with three years of experience helping patients recover and regain function. Evidence-based approach.",
+    "bullets": [
+      "Evaluated and treated patients with musculoskeletal conditions",
+      "Provided manual therapy and exercise programs",
+      "Documented patient care and progress",
+      "Worked with physicians and assistants"
+    ],
+    "skills": ["Manual therapy", "Therapeutic exercise", "Orthopedics", "Sports rehabilitation", "Medicare documentation", "Raintree", "Patient education", "Supervision", "DPT"]
+  },
+  "after": {
+    "summary": "[[Physical therapist]] with a DPT and three years of outpatient experience. Treated 10 to 11 patients a day with [[orthopedic]] and [[sports injuries]], with a Minnesota [[license]] application in progress.",
+    "bullets": [
+      {
+        "text": "Treated 10 to 11 patients a day, mostly post-surgical knee and shoulder patients and [[sports injuries]], using [[manual therapy]] and [[therapeutic exercise]]",
+        "why": "Matches the caseload, patient population and treatment methods."
+      },
+      {
+        "text": "Wrote evaluations and notes in Raintree and completed [[Medicare]] progress reports on time",
+        "why": "Names her real system and addresses Medicare documentation. The posting names WebPT; Raintree is the same kind of documentation system."
+      },
+      {
+        "text": "Supervised two [[physical therapist assistants]]",
+        "why": "Answers the supervision responsibility."
+      },
+      {
+        "text": "Tracked patient outcomes with the lower extremity functional scale and sent updates to referring [[physicians]]",
+        "why": "Covers outcome tracking and physician communication."
+      }
+    ],
+    "skills": ["Manual therapy", "Therapeutic exercise", "Orthopedics", "Sports rehabilitation", "Medicare documentation", "Raintree", "Patient education", "Supervision", "Outcome measures", "Home exercise programs"]
+  },
+  "tips": [
+    {
+      "title": "Put your license status where it can be seen",
+      "body": "A clinic cannot schedule you without the right license. State your DPT and your license state in the first lines. If you are applying for a license in another state, say so, with the date and status. A clear note on timing helps the clinic plan and prevents screeners from passing you over."
+    },
+    {
+      "title": "Name your patient population",
+      "body": "Orthopedic, neurological, pediatric and geriatric care need different experience. Use the posting's population and name the conditions you treated, such as post-surgical knee or rotator cuff patients. If your experience is in a different setting, describe the overlap honestly and avoid implying that you have specialty experience you do not."
+    },
+    {
+      "title": "State your caseload",
+      "body": "Productivity is an operational concern for clinics. Give your typical patients per day and the visit structure, such as one-on-one 45 minute visits. This lets a clinic director picture your schedule. If you were new and building a caseload, say how it grew, which shows the same drive to succeed."
+    },
+    {
+      "title": "Show measurement and communication",
+      "body": "Outcome tools like the lower extremity functional scale show that you measure progress. Name one you used and what you did with the results. Communicating with referring physicians matters for referrals and payment, so mention how you did it, such as progress updates, and keep the claim specific."
+    },
+    {
+      "title": "Be honest about supervision",
+      "body": "Supervising assistants is a skill clinics look for. State how many you supervised and what you delegated, within your state's rules. If you have not supervised, say you have worked alongside assistants and aides and are ready to take on the role. Do not claim leadership experience you have not had."
+    }
+  ],
+  "mistakes": [
+    {
+      "title": "Listing every technique you have heard of",
+      "body": "Name those you use regularly and are trained in."
+    },
+    {
+      "title": "No caseload or setting",
+      "body": "A reviewer cannot tell whether you can handle their volume."
+    },
+    {
+      "title": "Ignoring documentation",
+      "body": "Documentation affects payment. Mention your system and compliance experience."
+    }
+  ],
+  "keywords": {
+    "Treatment": ["manual therapy", "therapeutic exercise", "gait training", "post-surgical rehabilitation", "sports injuries", "home exercise programs"],
+    "Documentation": ["WebPT", "Medicare", "plan of care", "progress reports", "outcome measures"],
+    "Credentials": ["DPT", "state license", "supervision of PTAs", "referring physicians"]
+  },
+  "faq": [
+    {
+      "q": "Should I list continuing education on my resume?",
+      "a": "List courses that match the posting, such as manual therapy or a relevant certification, with the year. Skip unrelated or very old courses. A short, relevant list shows you invest in skills, while a long one hides your strongest experience."
+    },
+    {
+      "q": "How do I describe a license in progress?",
+      "a": "State the license you hold, the state you are applying to and the date you applied. If the process is quick, say when you expect it. Clinics plan around this timeline, and it is better to be clear than to leave it for the interview."
+    },
+    {
+      "q": "How do I move between PT settings?",
+      "a": "Focus on skills that transfer, such as evaluation, documentation, patient education and outcome tracking. State your experience honestly and explain your interest in the new setting. If you have coursework or clinical rotations in the new area, include them."
+    }
+  ]
+}

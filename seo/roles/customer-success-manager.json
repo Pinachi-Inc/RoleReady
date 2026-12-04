@@ -1,0 +1,142 @@
+{
+  "slug": "customer-success-manager",
+  "role": "Customer Success Manager",
+  "roleLower": "customer success manager",
+  "article": "a",
+  "family": "sales",
+  "updated": "2026-12-05",
+  "metaDescription": "See how to tailor a customer success manager resume to a job description, with a sample SaaS posting, a before and after example and keywords to use.",
+  "intro": [
+    "Customer success postings ask you to be part teacher, part account manager and part analyst. The reviewer wants numbers that show the health of the accounts you ran: the size of your book, the retention and expansion you achieved, and the tools you used to see problems early. A resume built around caring about customers does not show those.",
+    "This guide uses a sample posting for a customer success manager at a B2B project software company, and a fictional candidate named Leila. Her generic resume lists activities. The tailored version names her book of business, her retention figures and her onboarding work, drawn only from what she did."
+  ],
+  "posting": {
+    "title": "Customer Success Manager, Mid-Market",
+    "company": "Cobblestone Projects",
+    "location": "Remote, US",
+    "summary": "Cobblestone sells project management software to construction and design firms. The customer success manager owns onboarding, adoption and renewals for a book of mid-market accounts.",
+    "responsibilities": [
+      "Own a book of 40 to 50 accounts with 3 million dollars in annual recurring revenue",
+      "Lead onboarding and training so customers reach value in the first 60 days",
+      "Monitor account health in Gainsight and act on risk signals",
+      "Run quarterly business reviews with customer leaders",
+      "Drive renewals and identify expansion opportunities"
+    ]
+    ,
+    "requirements": [
+      "Two or more years in customer success or account management at a B2B software company",
+      "Track record of strong gross retention and renewal rates",
+      "Experience with Gainsight or a similar customer success platform",
+      "Ability to teach software to non-technical users",
+      "Comfortable presenting to executives"
+    ]
+  },
+  "signals": [
+    { "phrase": "book of 40 to 50 accounts with 3 million dollars", "means": "They need someone used to this size of portfolio.", "prove": "State your number of accounts and recurring revenue." },
+    { "phrase": "reach value in the first 60 days", "means": "Onboarding speed is a measured goal.", "prove": "Describe your onboarding timeline and result." },
+    { "phrase": "account health in Gainsight", "means": "They want proactive risk monitoring.", "prove": "Name the platform and a risk you spotted." },
+    { "phrase": "quarterly business reviews", "means": "Executive-level meetings are part of the job.", "prove": "State how many reviews you ran and the audience." },
+    { "phrase": "gross retention and renewal rates", "means": "Retention is the headline metric.", "prove": "Give your retention or renewal rate for a year." },
+    { "phrase": "expansion opportunities", "means": "Growth is expected, not only retention.", "prove": "Describe an expansion you drove." }
+  ],
+  "candidate": {
+    "name": "Leila",
+    "background": "Leila has three years of customer success experience at a B2B scheduling software company.",
+    "facts": [
+      "Managed a book of 45 accounts worth about 2.4 million dollars in annual recurring revenue",
+      "Led onboarding for 20 new customers and 80 percent were using the core features within 45 days",
+      "Monitored account health in Totango and contacted customers when usage dropped",
+      "Ran quarterly business reviews with operations leaders at her larger accounts",
+      "Renewed 94 percent of her accounts by revenue in her last year",
+      "Closed two expansions worth about 60,000 dollars after training extra teams",
+      "Taught software to non-technical managers in live sessions"
+    ]
+  },
+  "before": {
+    "summary": "Customer-obsessed success manager with three years of experience helping clients achieve their goals. Strong relationship builder.",
+    "bullets": [
+      "Managed relationships with a portfolio of customers",
+      "Onboarded new customers and provided training",
+      "Monitored customer health and usage",
+      "Led business reviews and supported renewals"
+    ],
+    "skills": ["Customer onboarding", "Account management", "Renewals", "Totango", "Business reviews", "Training", "Upselling", "Churn prevention", "Communication"]
+  },
+  "after": {
+    "summary": "[[Customer success manager]] with three years in B2B software, managing 45 accounts and about 2.4 million dollars in [[annual recurring revenue]]. Renewed 94 percent of revenue and monitored [[account health]] in Totango.",
+    "bullets": [
+      {
+        "text": "Managed a book of 45 accounts worth about 2.4 million dollars in [[annual recurring revenue]] and renewed 94 percent of it in the last year",
+        "why": "Matches the portfolio size and the retention measure."
+      },
+      {
+        "text": "Led [[onboarding]] for 20 new customers, with 80 percent using core features within 45 days, and taught non-technical managers in live sessions",
+        "why": "Answers the onboarding and training responsibilities with a timeline."
+      },
+      {
+        "text": "Monitored [[account health]] in Totango and contacted customers when usage dropped",
+        "why": "Mirrors the health monitoring responsibility with a comparable tool."
+      },
+      {
+        "text": "Ran [[quarterly business reviews]] with operations leaders and closed two [[expansion]] deals worth about 60,000 dollars after training extra teams",
+        "why": "Covers reviews and expansion with real numbers."
+      }
+    ],
+    "skills": ["Customer onboarding", "Account management", "Renewals", "Totango", "Quarterly business reviews", "Training", "Expansion", "Churn prevention", "Retention"]
+  },
+  "tips": [
+    {
+      "title": "State the size of your book",
+      "body": "Customer success jobs are sized by accounts and recurring revenue. Give both for your latest role. If the posting names a book of 40 to 50 accounts, compare yours honestly. If you managed fewer, larger accounts, or many smaller ones, say so and explain how it affected your work, which helps the reader understand the match."
+    },
+    {
+      "title": "Show retention with a real percentage",
+      "body": "The first thing a head of customer success reads is your renewal rate. State whether it is gross or net, by revenue or by count, and the period. If your number was strong, make it easy to find. If it was weaker, explain the context, such as taking over at-risk accounts, in an interview."
+    },
+    {
+      "title": "Quantify onboarding",
+      "body": "Time to value is a core measure. State the number of customers you onboarded and a measure such as the share using key features within a number of days. If the timeline was longer than the posting's, say what you changed to shorten it. A real improvement is a stronger story than a perfect record."
+    },
+    {
+      "title": "Name your platform and what it told you",
+      "body": "Gainsight, Totango and ChurnZero collect similar signals. Name the one you used and give an example of a risk it showed and how you responded. If your company did not have a platform, say how you tracked health, such as usage reports and a spreadsheet. The method shows more than the brand."
+    },
+    {
+      "title": "Include expansion even if it was not your title",
+      "body": "Expansion is often part of the job, especially in mid-market. State any upsells, added seats or new teams you brought on, with dollar values if you can share them. Describe how you spotted the opportunity. It shows commercial thinking, which differentiates success managers from support staff."
+    }
+  ],
+  "mistakes": [
+    {
+      "title": "Describing yourself as customer obsessed",
+      "body": "Show it through retention, onboarding and customer feedback instead."
+    },
+    {
+      "title": "Omitting revenue",
+      "body": "A book without dollar amounts is hard to compare. Give the recurring revenue you managed."
+    },
+    {
+      "title": "Only listing renewals as a duty",
+      "body": "State your renewal rate and the number of accounts it covers."
+    }
+  ],
+  "keywords": {
+    "Portfolio": ["book of business", "annual recurring revenue", "gross retention", "renewals", "expansion", "churn prevention"],
+    "Process": ["onboarding", "time to value", "quarterly business reviews", "adoption", "training", "executive presentations"],
+    "Tools": ["Gainsight", "Totango", "Salesforce", "health scores", "usage data"]
+  },
+  "faq": [
+    {
+      "q": "How do I move from support to customer success?",
+      "a": "Highlight the parts of support that match: customer relationships, product knowledge, teaching and spotting patterns. Add any renewals, onboarding or training work you did. Show interest in revenue outcomes. Be honest that your formal title was support, and show that you already behave like a success manager."
+    },
+    {
+      "q": "What metrics should I put on a customer success resume?",
+      "a": "The most common are accounts or ARR managed, gross and net retention, onboarding time, expansion revenue and customer satisfaction. Choose the ones that matter in the posting. State the period and the base, since a percentage without context is hard to judge."
+    },
+    {
+      "q": "Do I need experience with Gainsight?",
+      "a": "It helps when the posting names it, but similar platforms test the same thinking. Name the tool you used and how you acted on health signals. If you have used none, describe how you tracked accounts and say that you are ready to learn the platform."
+    }
+  ]
+}

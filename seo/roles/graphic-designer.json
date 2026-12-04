@@ -1,0 +1,140 @@
+{
+  "slug": "graphic-designer",
+  "role": "Graphic Designer",
+  "roleLower": "graphic designer",
+  "article": "a",
+  "family": "product-design",
+  "updated": "2026-12-05",
+  "metaDescription": "See how to tailor a graphic designer resume to a job description, with a sample in-house posting, a before and after example and keywords to use.",
+  "intro": [
+    "Graphic design postings are judged first by the portfolio and second by the resume, but the resume decides whether the portfolio is opened. A hiring manager wants to know the kinds of work you produced, how much of it, for whom, and in what tools. Words like creative and passionate do not help them decide.",
+    "This guide uses a sample posting for an in-house designer at a regional grocery cooperative, and a fictional candidate named Dmitri. His generic resume lists software. The tailored version names the print and digital pieces he produced, the volume and the turnaround, using only what he did."
+  ],
+  "posting": {
+    "title": "Graphic Designer, Marketing",
+    "company": "Meadowgate Food Cooperative",
+    "location": "Madison, WI",
+    "summary": "Meadowgate is a member-owned grocery cooperative with six stores. The in-house designer produces print and digital materials for marketing, from weekly flyers to social posts and in-store signs.",
+    "responsibilities": [
+      "Design weekly print flyers and in-store signage in Adobe InDesign and Illustrator",
+      "Create social media graphics and email banners on a weekly schedule",
+      "Follow and extend the brand guidelines",
+      "Prepare files for print and work with print vendors",
+      "Manage several projects at once and meet fixed deadlines"
+    ],
+    "requirements": [
+      "Two or more years of graphic design experience, in-house or agency",
+      "Expert skills in Adobe InDesign, Illustrator and Photoshop",
+      "A portfolio showing print and digital work",
+      "Strong typography and layout skills",
+      "Ability to manage deadlines with minimal supervision"
+    ]
+  },
+  "signals": [
+    { "phrase": "weekly print flyers", "means": "Volume and a repeating deadline are central.", "prove": "State how many pieces you produced per week and their formats." },
+    { "phrase": "Adobe InDesign and Illustrator", "means": "They expect production-ready skill in these tools.", "prove": "Name them in bullets about the pieces you made." },
+    { "phrase": "brand guidelines", "means": "You will work within a system, not invent a new look every time.", "prove": "Mention guidelines you followed or extended." },
+    { "phrase": "work with print vendors", "means": "Print knowledge matters: bleeds, color and proofs.", "prove": "Describe preparing files and communicating with a printer." },
+    { "phrase": "fixed deadlines", "means": "Reliability matters more than a one-off showpiece.", "prove": "State how many projects you handled at once." },
+    { "phrase": "portfolio showing print and digital work", "means": "They need both, and will check.", "prove": "Link a portfolio with both categories labeled." }
+  ],
+  "candidate": {
+    "name": "Dmitri",
+    "background": "Dmitri has three years of experience as a designer at a local home improvement retailer.",
+    "facts": [
+      "Designed a weekly four-page print flyer in InDesign and Illustrator for three years",
+      "Made about ten social media graphics and two email banners every week",
+      "Followed the company's brand guidelines and added a seasonal color palette that was approved by the marketing director",
+      "Prepared print-ready files with bleeds and color profiles and sent proofs to the printer",
+      "Handled five to eight projects at a time, including in-store signs",
+      "Used Photoshop to retouch product photos"
+    ]
+  },
+  "before": {
+    "summary": "Creative graphic designer with three years of experience producing eye-catching designs. Strong eye for detail and passion for visual storytelling.",
+    "bullets": [
+      "Designed marketing materials for print and digital",
+      "Worked with the marketing team on campaigns",
+      "Maintained brand consistency",
+      "Prepared files for printing"
+    ],
+    "skills": ["Adobe InDesign", "Illustrator", "Photoshop", "Typography", "Layout", "Branding", "Social media graphics", "Print production", "Time management"]
+  },
+  "after": {
+    "summary": "[[Graphic designer]] with three years of in-house experience producing a weekly four-page [[print flyer]] in [[InDesign]] and [[Illustrator]], plus weekly social and email graphics, within [[brand guidelines]].",
+    "bullets": [
+      {
+        "text": "Designed [[weekly print flyers]], four pages each, in [[InDesign]] and [[Illustrator]] for three years, plus in-store signs",
+        "why": "Mirrors the flyer and signage responsibility and the tools named."
+      },
+      {
+        "text": "Made about ten [[social media graphics]] and two [[email banners]] every week",
+        "why": "Answers the weekly digital volume the posting describes."
+      },
+      {
+        "text": "Followed the [[brand guidelines]] and added a seasonal color palette approved by the marketing director",
+        "why": "Shows both following and extending the brand, as the posting asks."
+      },
+      {
+        "text": "Prepared print-ready files with bleeds and color profiles, sent proofs to the printer, and handled five to eight projects at a time to meet [[deadlines]]",
+        "why": "Covers print preparation and deadline management."
+      }
+    ],
+    "skills": ["Adobe InDesign", "Illustrator", "Photoshop", "Typography", "Layout", "Branding", "Social media graphics", "Print production", "Email banners", "Photo retouching"]
+  },
+  "tips": [
+    {
+      "title": "Show volume and rhythm",
+      "body": "In-house design is a production job as much as a creative one. State how many pieces you made per week and in which formats. A weekly flyer plus ten social graphics shows a manager that you can keep a schedule. If you did occasional campaigns, say how many and how long each took."
+    },
+    {
+      "title": "Name your tools next to your outputs",
+      "body": "InDesign, Illustrator and Photoshop each have different uses. Say which you used for what, such as InDesign for flyers and Illustrator for signage. That shows real command of each and helps screening software and readers see the match. Leave out software you opened once, since the interview may include a task."
+    },
+    {
+      "title": "Include print knowledge",
+      "body": "Many designers are strong on screen and weak in print production. If you prepared files with bleeds, color profiles or proofs, say it. If you spoke directly with printers, say that too. It tells a hiring manager you will not cause expensive reprints, which matters for a team with weekly print runs."
+    },
+    {
+      "title": "Show you can work inside a brand",
+      "body": "Brand guidelines are a constraint and a skill. Describe how you used them, and if you extended them, with approval, say what you added. Avoid presenting yourself as a designer who wants to redesign everything. Managers of established brands want consistency, delivered on time, with careful additions."
+    },
+    {
+      "title": "Make the portfolio match the posting",
+      "body": "If the job needs print and digital, label your portfolio that way and put the closest examples first. Include a flyer, a social set and a sign if you have them. Link directly to that selection instead of a general page. Keep descriptions short: the goal, your role and the result if you know it."
+    }
+  ],
+  "mistakes": [
+    {
+      "title": "Using a designed resume that is hard to read",
+      "body": "A clear layout shows skill better than decoration. Make sure text is readable and parses well."
+    },
+    {
+      "title": "Listing every program",
+      "body": "Name the three the job uses, and add others only if relevant."
+    },
+    {
+      "title": "No numbers at all",
+      "body": "Pieces per week, projects at once and turnaround help a reader picture your pace."
+    }
+  ],
+  "keywords": {
+    "Tools": ["Adobe InDesign", "Illustrator", "Photoshop", "Canva", "Figma"],
+    "Work": ["print flyers", "signage", "social media graphics", "email banners", "packaging", "layout", "typography"],
+    "Process": ["brand guidelines", "print-ready files", "proofs", "color profiles", "deadlines", "project management"]
+  },
+  "faq": [
+    {
+      "q": "Should a graphic designer resume include images?",
+      "a": "Usually keep the resume text-focused and clean, and put the visuals in the portfolio. A small touch of design is fine if it stays readable and works in applicant systems. Include a clear link to your portfolio near the top, since that is where the visual evidence lives."
+    },
+    {
+      "q": "How do I show in-house experience versus agency work?",
+      "a": "State the setting plainly. In-house roles show consistency and speed within one brand, and agency roles show range. Describe the volume, the deadlines and the stakeholders in either case. Match the emphasis to the posting: this one values weekly production and brand consistency."
+    },
+    {
+      "q": "What if my portfolio is mostly personal projects?",
+      "a": "Label them as personal and choose pieces that resemble the job, such as a mock flyer series or social set. Add any volunteer or freelance jobs with the real brief and outcome. Honest labeling matters because experienced reviewers can tell the difference, and they care more about quality and relevance."
+    }
+  ]
+}

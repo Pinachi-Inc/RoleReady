@@ -1,0 +1,140 @@
+{
+  "slug": "payroll-specialist",
+  "role": "Payroll Specialist",
+  "roleLower": "payroll specialist",
+  "article": "a",
+  "family": "finance",
+  "updated": "2026-12-05",
+  "metaDescription": "See how to tailor a payroll specialist resume to a job description, with a sample posting, a before and after example and payroll keywords to use.",
+  "intro": [
+    "Payroll postings are about accuracy and deadlines. A payroll manager reading your resume looks for the number of employees you paid, how often, in how many states, with which system and how few errors you made. Phrases like detail-oriented have no weight beside a payroll of 800 people run on time every two weeks.",
+    "This guide uses a sample posting for a payroll specialist at a restaurant group, and a fictional candidate named Ravi. His generic resume lists duties. The tailored version names his headcount, his system and his accuracy record, drawn only from what he actually did."
+  ],
+  "posting": {
+    "title": "Payroll Specialist, Restaurant Group",
+    "company": "Saltmarsh Hospitality",
+    "location": "Charleston, SC",
+    "summary": "Saltmarsh operates 14 restaurants with about 900 employees, many of them hourly and tipped. The payroll specialist runs biweekly payroll in ADP Workforce Now and keeps wage and tax compliance on track.",
+    "responsibilities": [
+      "Process biweekly payroll for about 900 employees in ADP Workforce Now",
+      "Audit time and attendance data and calculate tip reporting and overtime",
+      "Maintain payroll tax filings and resolve notices",
+      "Respond to employee payroll questions and correct errors",
+      "Reconcile payroll to the general ledger each period"
+    ],
+    "requirements": [
+      "Two or more years of payroll processing experience",
+      "Experience with ADP or a similar payroll system",
+      "Knowledge of wage and hour laws, including overtime and tipped wages",
+      "Strong Excel skills",
+      "Accuracy and discretion with confidential information"
+    ]
+  },
+  "signals": [
+    { "phrase": "biweekly payroll for about 900 employees", "means": "Scale and cadence are the core of the job.", "prove": "State the headcount and pay frequency you processed." },
+    { "phrase": "ADP Workforce Now", "means": "They use a specific system.", "prove": "Name your payroll system." },
+    { "phrase": "tip reporting and overtime", "means": "Restaurant payroll has special rules.", "prove": "Describe any tipped or hourly payroll experience." },
+    { "phrase": "payroll tax filings and resolve notices", "means": "Compliance is expected.", "prove": "Mention filings and notices you handled." },
+    { "phrase": "Reconcile payroll to the general ledger", "means": "Accounting accuracy matters.", "prove": "State that you reconciled each period." },
+    { "phrase": "discretion", "means": "Payroll data is confidential.", "prove": "Say that you handled confidential data." }
+  ],
+  "candidate": {
+    "name": "Ravi",
+    "background": "Ravi has three years of payroll experience at a regional hotel company.",
+    "facts": [
+      "Processed biweekly payroll for about 600 hourly and salaried employees in ADP Workforce Now",
+      "Audited time clock data, calculated overtime and tip reporting each period",
+      "Filed quarterly payroll taxes in three states and resolved two tax notices",
+      "Answered employee questions and corrected errors within a day, with fewer than five corrections a period",
+      "Reconciled payroll to the general ledger every period",
+      "Used Excel pivot tables and lookups for audits"
+    ]
+  },
+  "before": {
+    "summary": "Accurate and confidential payroll professional with three years of experience in processing payroll. Strong knowledge of payroll regulations.",
+    "bullets": [
+      "Processed payroll for employees",
+      "Audited timekeeping records",
+      "Prepared payroll tax filings",
+      "Responded to payroll inquiries"
+    ],
+    "skills": ["ADP Workforce Now", "Payroll processing", "Payroll taxes", "Overtime", "Tip reporting", "Excel", "Reconciliation", "Multi-state payroll", "Confidentiality"]
+  },
+  "after": {
+    "summary": "[[Payroll specialist]] with three years of hospitality experience, running [[biweekly payroll]] for about 600 employees in [[ADP Workforce Now]]. Handles [[tip reporting]], overtime and payroll taxes in three states.",
+    "bullets": [
+      {
+        "text": "Processed [[biweekly payroll]] for about 600 hourly and salaried employees in [[ADP Workforce Now]]",
+        "why": "Matches the payroll responsibility with a similar headcount and the same system."
+      },
+      {
+        "text": "Audited time clock data and calculated overtime and [[tip reporting]] each period, using Excel pivot tables and lookups",
+        "why": "Answers the audit and tip responsibilities."
+      },
+      {
+        "text": "Filed quarterly [[payroll tax]] filings in three states and resolved two tax [[notices]]",
+        "why": "Mirrors the tax filing and notice responsibility."
+      },
+      {
+        "text": "Answered employee questions and corrected errors within a day, with fewer than five corrections a period, and reconciled payroll to the [[general ledger]] every period",
+        "why": "Covers employee support and reconciliation."
+      }
+    ],
+    "skills": ["ADP Workforce Now", "Payroll processing", "Payroll taxes", "Overtime", "Tip reporting", "Excel", "Reconciliation", "Multi-state payroll", "Confidentiality"]
+  },
+  "tips": [
+    {
+      "title": "State headcount and frequency together",
+      "body": "Payroll scale is people multiplied by cadence. Give both, such as 600 employees paid biweekly, and say whether they were hourly, salaried or tipped. If the posting says 900, compare honestly. If you have run larger or more complex payrolls, say so. It lets a manager know quickly whether you can step into their cycle."
+    },
+    {
+      "title": "Name your system",
+      "body": "ADP, Paycom, Paylocity, UKG and Gusto behave differently. Use the system named in the posting if you know it, or the closest one, with what you did, such as running registers or entering garnishments. If you only used part of a system, say which part. It saves a hiring manager from guessing."
+    },
+    {
+      "title": "Show your accuracy record",
+      "body": "Payroll errors are noticed instantly by employees. If you track corrections per period, give your number. If you do not, describe a control you used, such as a pre-run audit. Honest figures, such as fewer than five corrections on 600 checks, are believable and show that you care about the same standard they do."
+    },
+    {
+      "title": "Highlight special pay rules",
+      "body": "Tipped wages, overtime, multiple states and union rules require extra care. If you handled them, name them. If the posting is for a restaurant group, any experience with tipped employees or hourly workers is relevant, and it deserves a place in your first lines. Do not claim legal expertise you lack."
+    },
+    {
+      "title": "Include compliance and reconciliation",
+      "body": "Tax filings, notices and general ledger reconciliations show that you understand payroll beyond the checks. State the filings you handled and the number of states. Mention that you reconciled each period. It matches the posting's accounting responsibility and signals that you work well with the finance team."
+    }
+  ],
+  "mistakes": [
+    {
+      "title": "Listing payroll duties with no scale",
+      "body": "Headcount and cadence belong in the first bullet."
+    },
+    {
+      "title": "Forgetting the system name",
+      "body": "A manager screens by system as well as skill."
+    },
+    {
+      "title": "Claiming compliance duties you did not own",
+      "body": "State whether you filed taxes or supported someone who did."
+    }
+  ],
+  "keywords": {
+    "Processing": ["biweekly payroll", "ADP Workforce Now", "time and attendance", "overtime", "tip reporting", "garnishments"],
+    "Compliance": ["payroll taxes", "multi-state payroll", "wage and hour", "tax notices", "year-end W-2s"],
+    "Accounting": ["general ledger reconciliation", "Excel", "audits", "confidentiality", "benefit deductions"]
+  },
+  "faq": [
+    {
+      "q": "Do I need the CPP certification?",
+      "a": "It helps in many payroll careers, especially for senior roles. List it if you hold it, or say you are working toward it. For a specialist role, experience with the system, accuracy and compliance usually matters more."
+    },
+    {
+      "q": "How do I move into payroll from accounting?",
+      "a": "Emphasize reconciliations, deadlines and accuracy, and any payroll entries or tax filings you did. Name the system you know. Be honest about the scale and the details you have not yet handled, and show your interest and any training you completed."
+    },
+    {
+      "q": "Should I list every state I have processed?",
+      "a": "Give the number and name the ones that matter to the posting. Multi-state payroll adds complexity, so even the count is useful. Do not claim states where someone else handled the filings."
+    }
+  ]
+}

@@ -1,0 +1,205 @@
+{
+  "slug": "restaurant-manager",
+  "role": "Restaurant Manager",
+  "roleLower": "restaurant manager",
+  "article": "a",
+  "family": "service",
+  "updated": "2026-12-05",
+  "metaDescription": "See how to tailor a restaurant manager resume to a job description, with a sample casual dining posting, a before and after example and keywords to use.",
+  "intro": [
+    "Restaurant manager postings revolve around numbers owners watch daily: sales, labor cost, food cost and guest scores. A hiring owner reading your resume wants to know the size of the operation you ran, the team you led and how you improved the margins. Statements about passion for hospitality do not help them decide.",
+    "This guide uses a sample posting for a manager at a casual dining restaurant, and a fictional candidate named Francesca. Her generic resume lists duties. The tailored version names her sales, her labor and food cost results and her team size, drawn only from what she actually did."
+  ],
+  "posting": {
+    "title": "Restaurant Manager, Casual Dining",
+    "company": "Cobalt Creek Grill",
+    "location": "Nashville, TN",
+    "summary": "Cobalt Creek Grill is a 160-seat casual restaurant doing about 3.2 million dollars a year. The manager runs the floor and the back of house and is responsible for the restaurant's financial results.",
+    "responsibilities": [
+      "Lead a team of 45 hourly employees and four shift leads",
+      "Manage labor cost at 28 percent and food cost at 30 percent of sales",
+      "Schedule staff, order food and supplies and control inventory",
+      "Hire, train and coach servers, cooks and bartenders",
+      "Maintain health and safety standards and guest satisfaction scores"
+    ],
+    "requirements": [
+      "Three or more years of restaurant management experience",
+      "Experience managing labor and food cost with a point-of-sale system",
+      "ServSafe Manager certification",
+      "Ability to work evenings, weekends and holidays",
+      "Strong leadership and guest service skills"
+    ]
+  },
+  "signals": [
+    {
+      "phrase": "team of 45 hourly employees",
+      "means": "Scale of leadership.",
+      "prove": "State your team size."
+    },
+    {
+      "phrase": "labor cost at 28 percent and food cost at 30 percent",
+      "means": "They hold managers to targets.",
+      "prove": "State your labor and food cost results."
+    },
+    {
+      "phrase": "3.2 million dollars a year",
+      "means": "Volume you can handle.",
+      "prove": "State annual sales."
+    },
+    {
+      "phrase": "Hire, train and coach",
+      "means": "People development.",
+      "prove": "Mention turnover or promotions."
+    },
+    {
+      "phrase": "ServSafe Manager certification",
+      "means": "Required credential.",
+      "prove": "List with the date."
+    },
+    {
+      "phrase": "guest satisfaction scores",
+      "means": "Reviews are tracked.",
+      "prove": "State a rating."
+    }
+  ],
+  "candidate": {
+    "name": "Francesca",
+    "background": "Francesca has four years of restaurant management experience, the last two as general manager at a 120-seat bistro.",
+    "facts": [
+      "Led about 35 employees and three shift leads at a bistro doing roughly 2.4 million dollars a year",
+      "Held labor cost near 29 percent and food cost near 31 percent of sales",
+      "Wrote the weekly schedule and placed food orders twice a week, with a monthly inventory count",
+      "Hired and trained eight servers and cooks in a year, and promoted two servers to shift leads",
+      "Held a ServSafe Manager certification, renewed this year",
+      "Raised the restaurant's rating on review sites from 4.1 to 4.4 stars"
+    ]
+  },
+  "before": {
+    "summary": "Dynamic restaurant manager with four years of experience leading teams and delivering exceptional guest experiences. Passionate about hospitality.",
+    "bullets": [
+      "Managed restaurant operations and staff",
+      "Controlled costs and inventory",
+      "Hired and trained team members",
+      "Ensured food safety and guest satisfaction"
+    ],
+    "skills": [
+      "Leadership",
+      "Labor cost control",
+      "Food cost control",
+      "Scheduling",
+      "Inventory",
+      "ServSafe",
+      "POS systems",
+      "Hiring",
+      "Guest service"
+    ]
+  },
+  "after": {
+    "summary": "[[Restaurant manager]] with four years of experience, leading about 35 employees at a 2.4 million dollar bistro and holding [[labor cost]] near 29 percent and [[food cost]] near 31 percent. [[ServSafe Manager certification]] renewed this year.",
+    "bullets": [
+      {
+        "text": "Led about 35 employees and three shift leads at a restaurant doing roughly 2.4 million dollars a year, holding [[labor cost]] near 29 percent and [[food cost]] near 31 percent of sales",
+        "why": "Matches the team, sales and cost responsibilities with real figures."
+      },
+      {
+        "text": "Wrote the weekly schedule, placed food orders twice a week and ran a monthly [[inventory]] count",
+        "why": "Mirrors scheduling and ordering responsibilities."
+      },
+      {
+        "text": "Hired and trained eight [[servers]] and [[cooks]] in a year and promoted two servers to shift leads",
+        "why": "Answers the hiring and coaching responsibility with results."
+      },
+      {
+        "text": "Held a [[ServSafe Manager certification]] and raised the restaurant's rating on review sites from 4.1 to 4.4 stars, reflecting [[guest satisfaction]]",
+        "why": "Covers the certification and the guest score expectation."
+      }
+    ],
+    "skills": [
+      "Leadership",
+      "Labor cost control",
+      "Food cost control",
+      "Scheduling",
+      "Inventory",
+      "ServSafe Manager",
+      "POS systems",
+      "Hiring and training",
+      "Guest reviews"
+    ]
+  },
+  "tips": [
+    {
+      "title": "Lead with sales volume, team size and costs",
+      "body": "Owners read restaurant manager resumes for scale and margin. Give annual sales, seat count, team size and your labor and food cost percentages. If the numbers are different from the posting's, state them plainly. A clear set of facts tells an owner that you understand their business and that you can speak to your results."
+    },
+    {
+      "title": "Be honest about cost results",
+      "body": "Labor cost and food cost targets vary. If you held costs near the target, say so with the figures. If you improved them, give a before and after and what you changed, such as scheduling by sales forecast. Do not round in your favor, since owners can check numbers with references and past financial statements."
+    },
+    {
+      "title": "Show how you develop people",
+      "body": "Turnover is a major expense. Describe hires, training and promotions with numbers, such as eight hires and two promotions in a year. If turnover fell under you, say by how much. It signals leadership and a stable team, which owners value as much as sales."
+    },
+    {
+      "title": "Put certifications and availability first",
+      "body": "ServSafe Manager and any alcohol service certification are often required. List them with dates. State that you are available evenings, weekends and holidays, which the posting expects. Clear statements save time in screening, and they show that you understand the schedule of the job."
+    },
+    {
+      "title": "Include a guest metric",
+      "body": "Review site ratings, mystery shopper scores or comment card results show guest focus. Give a number and the change over time. Even a small improvement counts. It supports your claims about service, and it gives an interviewer something concrete to ask about, such as what you changed."
+    }
+  ],
+  "mistakes": [
+    {
+      "title": "Omitting cost percentages",
+      "body": "Labor and food cost are the first things an owner asks about."
+    },
+    {
+      "title": "Leaving out the concept",
+      "body": "Fine dining, casual and fast casual are different. Name yours."
+    },
+    {
+      "title": "Describing passion instead of results",
+      "body": "Show it in numbers and guest feedback."
+    }
+  ],
+  "keywords": {
+    "Financial": [
+      "labor cost",
+      "food cost",
+      "sales growth",
+      "inventory control",
+      "budgeting",
+      "P&L"
+    ],
+    "People": [
+      "hiring",
+      "training",
+      "scheduling",
+      "shift leads",
+      "coaching",
+      "turnover"
+    ],
+    "Standards": [
+      "ServSafe Manager",
+      "health and safety",
+      "guest satisfaction",
+      "POS",
+      "Toast",
+      "reviews"
+    ]
+  },
+  "faq": [
+    {
+      "q": "Do I need a degree to be a restaurant manager?",
+      "a": "Usually not. Experience and results matter most, along with certifications like ServSafe. List your education briefly. If you have a hospitality degree, mention it, but keep the focus on your operational record."
+    },
+    {
+      "q": "How do I move from assistant to general manager?",
+      "a": "Show the decisions you owned, such as scheduling, ordering and cost control, and any results. Describe times you ran the restaurant in the manager's absence. Be honest about your title, and show readiness with numbers."
+    },
+    {
+      "q": "Should I name the restaurants I worked at?",
+      "a": "Yes, with the concept, seats and sales volume so the reader understands the scale. If a restaurant is closed, add the years and the concept. Include contacts who can confirm your results if asked."
+    }
+  ]
+}

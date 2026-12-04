@@ -1,0 +1,141 @@
+{
+  "slug": "business-analyst",
+  "role": "Business Analyst",
+  "roleLower": "business analyst",
+  "article": "a",
+  "family": "product-design",
+  "updated": "2026-12-05",
+  "metaDescription": "See how to tailor a business analyst resume to a job description, with a sample posting, a before and after example and requirements keywords to use.",
+  "intro": [
+    "Business analyst postings sit between the business and the technical team, and the details change by company: some want requirements writing, some process mapping, others data work. A reviewer wants to see which of those you have done, in what kind of system, and what happened to the project because of your work.",
+    "This guide uses a sample posting for a business analyst on a claims system upgrade at a regional insurer, and a fictional candidate named Hannah. Her generic resume lists activities. The tailored version names the documents she wrote, the workshops she ran and the outcomes, taken only from what she did."
+  ],
+  "posting": {
+    "title": "Business Analyst, Claims Systems",
+    "company": "Oakmoor Mutual",
+    "location": "Hartford, CT (hybrid)",
+    "summary": "Oakmoor is upgrading its claims processing system. The business analyst gathers requirements from claims staff and works with developers and testers to deliver the changes.",
+    "responsibilities": [
+      "Run workshops with claims staff to gather and document requirements",
+      "Write user stories and acceptance criteria in Jira",
+      "Map current and future business processes",
+      "Support user acceptance testing and track defects",
+      "Provide status updates to project managers and stakeholders"
+    ],
+    "requirements": [
+      "Three or more years of business analysis experience",
+      "Strong skills in requirements gathering and process mapping",
+      "Experience with Jira and Confluence",
+      "Working knowledge of SQL is a plus",
+      "Excellent written and verbal communication"
+    ]
+  },
+  "signals": [
+    { "phrase": "workshops with claims staff", "means": "You must draw requirements out of non-technical people.", "prove": "State how many workshops you ran and with which users." },
+    { "phrase": "user stories and acceptance criteria in Jira", "means": "They work in an agile style and need clean stories.", "prove": "Name Jira and the number of stories you wrote on a project." },
+    { "phrase": "Map current and future business processes", "means": "Process diagrams are a core deliverable.", "prove": "Mention the tool and one process you mapped." },
+    { "phrase": "user acceptance testing", "means": "You will help prove that the change works for the business.", "prove": "Describe your UAT role and the defects you tracked." },
+    { "phrase": "Confluence", "means": "Documentation lives there and must be kept current.", "prove": "Say what you documented and who used it." },
+    { "phrase": "SQL is a plus", "means": "Self-service data checks help the team.", "prove": "Name one thing you checked with SQL." }
+  ],
+  "candidate": {
+    "name": "Hannah",
+    "background": "Hannah has four years of business analysis experience at a regional bank.",
+    "facts": [
+      "Ran 12 workshops with loan processing staff to gather requirements for a system change",
+      "Wrote about 60 user stories with acceptance criteria in Jira",
+      "Mapped the current and future loan approval process in Visio, which removed two duplicate review steps",
+      "Supported user acceptance testing and logged and tracked defects",
+      "Documented decisions and requirements in Confluence",
+      "Sent weekly status updates to the project manager",
+      "Used SQL to check test data against the source system"
+    ]
+  },
+  "before": {
+    "summary": "Detail-oriented business analyst with four years of experience bridging business needs and technology solutions. Strong communicator and team player.",
+    "bullets": [
+      "Gathered and documented business requirements",
+      "Created process flows and diagrams",
+      "Assisted with testing",
+      "Communicated project status to stakeholders"
+    ],
+    "skills": ["Requirements gathering", "Process mapping", "Jira", "Confluence", "SQL", "Visio", "User acceptance testing", "Stakeholder management", "Documentation"]
+  },
+  "after": {
+    "summary": "[[Business analyst]] with four years of experience in banking, running [[workshops]] to gather [[requirements]], writing [[user stories]] in [[Jira]] and mapping [[business processes]]. Uses [[SQL]] to check test data.",
+    "bullets": [
+      {
+        "text": "Ran 12 [[workshops]] with loan processing staff to gather [[requirements]] for a system change",
+        "why": "Matches the workshop responsibility with a count and a real user group."
+      },
+      {
+        "text": "Wrote about 60 [[user stories]] with acceptance criteria in [[Jira]] and documented decisions in [[Confluence]]",
+        "why": "Mirrors the story-writing responsibility and the two tools named."
+      },
+      {
+        "text": "Mapped the current and future loan approval [[business processes]] in Visio, which removed two duplicate review steps",
+        "why": "Answers the process mapping requirement with a result."
+      },
+      {
+        "text": "Supported [[user acceptance testing]], tracked defects, checked test data with [[SQL]] and sent weekly status updates to the project manager",
+        "why": "Covers testing, SQL and status reporting."
+      }
+    ],
+    "skills": ["Requirements gathering", "Process mapping", "Jira", "Confluence", "SQL", "Visio", "User acceptance testing", "Workshop facilitation", "Defect tracking"]
+  },
+  "tips": [
+    {
+      "title": "Describe the workshops you ran",
+      "body": "Requirements work lives or dies in the room. State how many workshops or interviews you ran and with which group. If you used a technique such as process walkthroughs or story mapping, name it. A count and a user group show you can draw clear needs from busy people, which is the hardest part of the role."
+    },
+    {
+      "title": "Show the documents you wrote",
+      "body": "Business analysts are judged by artifacts: user stories, requirements documents, process maps. Name the ones you produced and give a number if you can, such as 60 stories on one project. Mention where the documents lived. If your work was reused by testers or developers, say so, because it shows the documents were actually useful."
+    },
+    {
+      "title": "Attach a result to process maps",
+      "body": "A diagram is a means, not an outcome. Say what changed after your map, such as duplicate steps removed or handoffs reduced. Even a small result shows that analysis led to improvement. Name the tool, like Visio or Lucidchart, and whether you mapped the current state, the future state or both."
+    },
+    {
+      "title": "Be clear about your testing role",
+      "body": "Business analysts take different parts in testing. State whether you wrote test scenarios, coordinated user acceptance testing, or logged and tracked defects. Say which, in plain terms. That helps the reader see where you fit in the team and prevents mismatched expectations at the interview stage."
+    },
+    {
+      "title": "Use SQL honestly",
+      "body": "When a posting lists SQL as a plus, say what you did with it, such as checking test data against the source system. That is believable and specific. Do not present yourself as a database developer if you run simple queries. Honest depth still counts as a tiebreaker and is easy to defend."
+    }
+  ],
+  "mistakes": [
+    {
+      "title": "Using vague verbs like facilitated",
+      "body": "Say what you ran, with how many people and what it produced."
+    },
+    {
+      "title": "Listing methods without examples",
+      "body": "Agile and Waterfall are labels. Show the artifact you produced in each."
+    },
+    {
+      "title": "Skipping the industry context",
+      "body": "Insurance, banking and healthcare have different rules. Name yours so the reader sees the match."
+    }
+  ],
+  "keywords": {
+    "Requirements": ["requirements gathering", "workshops", "user stories", "acceptance criteria", "use cases", "stakeholder interviews"],
+    "Process and testing": ["process mapping", "user acceptance testing", "defect tracking", "gap analysis", "Visio"],
+    "Tools": ["Jira", "Confluence", "SQL", "Excel", "Lucidchart"]
+  },
+  "faq": [
+    {
+      "q": "What is the difference between a business analyst and a project manager?",
+      "a": "A business analyst focuses on what needs to be built and why, through requirements and process analysis. A project manager focuses on schedule, cost and delivery. Resumes should reflect that: analysts show documents and workshops, and project managers show timelines and budgets. Some roles blend the two, so check the posting."
+    },
+    {
+      "q": "Do I need a certification such as CBAP?",
+      "a": "It is a plus in some organizations and unneeded in others. If you hold one, list it with the year. If not, show your work through documented projects and results. Training in agile or Jira can help if the posting names those. Real examples of requirements work carry more weight."
+    },
+    {
+      "q": "How do I switch into business analysis from another job?",
+      "a": "Look for work where you gathered needs, wrote procedures or improved a process in your current role, and describe it with the same terms the posting uses. Add training in the tools it names. Be honest about the title you held, and show the artifacts you produced."
+    }
+  ]
+}

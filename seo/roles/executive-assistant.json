@@ -1,0 +1,141 @@
+{
+  "slug": "executive-assistant",
+  "role": "Executive Assistant",
+  "roleLower": "executive assistant",
+  "article": "an",
+  "family": "hr-admin",
+  "updated": "2026-12-05",
+  "metaDescription": "See how to tailor an executive assistant resume to a job description, with a sample C-suite posting, a before and after example and keywords to use.",
+  "intro": [
+    "Executive assistant postings are about trust and judgment. A hiring executive reading your resume wants to know who you supported, how complex their schedule and travel were, what you handled without being asked and how you protected confidential information. Descriptions like highly organized say nothing about the level at which you have worked.",
+    "This guide uses a sample posting for an assistant to a chief operating officer at a logistics company, and a fictional candidate named Genevieve. Her generic resume lists duties. The tailored version names her executives, her calendar volume and her projects, drawn only from what she actually did."
+  ],
+  "posting": {
+    "title": "Executive Assistant to the Chief Operating Officer",
+    "company": "Northgate Freight Holdings",
+    "location": "Dallas, TX",
+    "summary": "Northgate is a freight company with 600 employees. The executive assistant supports the chief operating officer and the operations leadership team, managing a busy calendar and coordinating meetings and board materials.",
+    "responsibilities": [
+      "Manage a complex calendar with 20 or more meetings a week across time zones",
+      "Arrange domestic and international travel, including itineraries and expenses",
+      "Prepare board and leadership meeting materials and presentations in PowerPoint",
+      "Act as a liaison with executives, employees and external partners",
+      "Handle confidential information and manage special projects"
+    ],
+    "requirements": [
+      "Four or more years supporting senior executives",
+      "Advanced skills in Microsoft 365, PowerPoint and Excel",
+      "Excellent written communication and judgment",
+      "Ability to anticipate needs and work independently",
+      "Strict confidentiality"
+    ]
+  },
+  "signals": [
+    { "phrase": "20 or more meetings a week across time zones", "means": "Calendar complexity.", "prove": "State your volume." },
+    { "phrase": "domestic and international travel", "means": "Travel logistics.", "prove": "Give examples." },
+    { "phrase": "board and leadership meeting materials", "means": "High-stakes documents.", "prove": "Describe." },
+    { "phrase": "special projects", "means": "Beyond routine.", "prove": "Name one." },
+    { "phrase": "Four or more years supporting senior executives", "means": "Seniority.", "prove": "State who." },
+    { "phrase": "anticipate needs", "means": "Initiative.", "prove": "Give an example." }
+  ],
+  "candidate": {
+    "name": "Genevieve",
+    "background": "Genevieve has five years of experience supporting executives at a regional healthcare company.",
+    "facts": [
+      "Supported the chief financial officer and a vice president for four years",
+      "Managed a calendar of about 25 meetings a week, including calls across three time zones",
+      "Booked domestic travel and four international trips a year, and handled expense reports",
+      "Prepared board packets and PowerPoint decks for quarterly meetings",
+      "Organized an annual leadership offsite for 30 people",
+      "Handled confidential financial and personnel information",
+      "Set up a weekly summary of open items for her executive"
+    ]
+  },
+  "before": {
+    "summary": "Proactive executive assistant with five years of experience supporting senior leaders. Highly organized with excellent communication skills.",
+    "bullets": [
+      "Managed executive calendars and travel",
+      "Prepared presentations and board materials",
+      "Coordinated meetings and events",
+      "Handled confidential information"
+    ],
+    "skills": ["Calendar management", "Travel coordination", "PowerPoint", "Board materials", "Microsoft 365", "Expense reports", "Event planning", "Confidentiality", "Project support"]
+  },
+  "after": {
+    "summary": "[[Executive assistant]] with five years supporting a chief financial officer and a vice president, managing about 25 meetings a week across three [[time zones]]. Prepares [[board]] materials in [[PowerPoint]] and handles confidential information.",
+    "bullets": [
+      {
+        "text": "Managed a calendar of about 25 meetings a week across three [[time zones]] for a chief financial officer and a vice president",
+        "why": "Matches the calendar volume and time zone complexity."
+      },
+      {
+        "text": "Booked domestic travel and four [[international travel]] trips a year, and handled expense reports",
+        "why": "Mirrors the travel responsibility with a count."
+      },
+      {
+        "text": "Prepared [[board]] packets and [[PowerPoint]] decks for quarterly meetings",
+        "why": "Answers the meeting materials responsibility."
+      },
+      {
+        "text": "Organized an annual leadership offsite for 30 people, set up a weekly summary of open items and handled [[confidential]] financial and personnel information",
+        "why": "Shows special project work, initiative and discretion."
+      }
+    ],
+    "skills": ["Calendar management", "Travel coordination", "PowerPoint", "Board packets", "Microsoft 365", "Expense reports", "Event planning", "Confidential information", "Weekly summaries"]
+  },
+  "tips": [
+    {
+      "title": "Name who you supported",
+      "body": "Seniority matters. State the titles of the executives you supported, such as chief financial officer, and how many. If the posting asks for experience supporting senior executives, make the match clear in the first line. Do not name individuals. Titles and company size are enough for a reader to judge your level."
+    },
+    {
+      "title": "Quantify the calendar and travel",
+      "body": "Complexity shows in numbers. Give the meetings per week, the time zones and the number of trips per year. If you handled last-minute changes, add one example. Specifics tell an executive that you will be able to manage their schedule, which is the first thing they will try to judge from your resume."
+    },
+    {
+      "title": "Show high-stakes documents",
+      "body": "Board materials and executive presentations require accuracy and speed. Say what you prepared, how often, and the tool, such as PowerPoint. If you reviewed numbers or proofed documents before distribution, say so. It shows trust and care. Mention any quarterly cycle, since that proves reliability over time."
+    },
+    {
+      "title": "Include a project that shows initiative",
+      "body": "Strong assistants anticipate needs. Describe one thing you started, such as a weekly summary of open items, and how it helped, such as fewer missed follow-ups. Add special projects such as offsites. Initiative is hard to claim but easy to show with one clear example."
+    },
+    {
+      "title": "State confidentiality plainly",
+      "body": "Executive assistants handle sensitive information. State in one line that you handle confidential financial or personnel information. Never include details. If you signed agreements or worked in a regulated company, mention the setting. A short, plain statement is more reassuring than adjectives."
+    }
+  ],
+  "mistakes": [
+    {
+      "title": "Using titles that overstate your role",
+      "body": "State your real title and the executives you supported."
+    },
+    {
+      "title": "Naming executives or confidential projects",
+      "body": "Use general descriptions."
+    },
+    {
+      "title": "Skipping numbers",
+      "body": "Meetings, trips and attendee counts show scale."
+    }
+  ],
+  "keywords": {
+    "Executive support": ["calendar management", "travel coordination", "board materials", "special projects", "meeting coordination", "liaison"],
+    "Tools": ["Microsoft 365", "PowerPoint", "Excel", "Concur", "Zoom"],
+    "Qualities in practice": ["confidentiality", "anticipating needs", "time zones", "prioritization", "weekly summaries"]
+  },
+  "faq": [
+    {
+      "q": "How is an executive assistant different from an administrative assistant?",
+      "a": "Executive assistants support senior leaders directly and handle more complex scheduling, confidential material and projects. An administrative assistant often supports a team or office. Your resume should show the level of executives you supported and the judgment you used."
+    },
+    {
+      "q": "How do I move up to executive assistant?",
+      "a": "Show work that goes beyond routine support, such as managing complex calendars, preparing board or leadership materials and leading projects. Name the level of managers you supported, in titles and not names. Add advanced tool skills, especially PowerPoint and Excel. Be honest about your current title, and show readiness for more trust by describing one thing you handled without being asked, and how it turned out for your manager."
+    },
+    {
+      "q": "Should I list the executives I supported by name?",
+      "a": "Generally no. Use titles and company size, such as a chief financial officer at a regional healthcare company. Names can be shared in an interview or with references if the executive agrees. A resume that protects the privacy of past employers also shows the discretion that executives look for, and it avoids awkward calls to people who did not expect them."
+    }
+  ]
+}
