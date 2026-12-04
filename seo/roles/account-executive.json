@@ -1,0 +1,141 @@
+{
+  "slug": "account-executive",
+  "role": "Account Executive",
+  "roleLower": "account executive",
+  "article": "an",
+  "family": "sales",
+  "updated": "2026-12-05",
+  "metaDescription": "See how to tailor an account executive resume to a job description, with a sample SaaS posting, a before and after example and keywords to use.",
+  "intro": [
+    "Account executive postings describe a full sales cycle: finding opportunities, running discovery, building a business case and closing with several buyers. The reviewer wants to see the deal size you closed, the cycle length, the buyers you sold to and the share of quota you hit, in the same terms as their own pipeline.",
+    "This guide uses a sample posting for a mid-market SaaS account executive, and a fictional candidate named Raymond. His generic resume says he closed large deals. The tailored version names the size, cycle and tools, taken only from what he really sold."
+  ],
+  "posting": {
+    "title": "Account Executive, Mid-Market",
+    "company": "Lanternfield Software",
+    "location": "Chicago, IL (hybrid)",
+    "summary": "Lanternfield sells workforce scheduling software to retail and hospitality companies. The account executive owns the full sales cycle for mid-market accounts with 200 to 2,000 employees.",
+    "responsibilities": [
+      "Manage the full sales cycle from discovery to close for deals of 40,000 to 120,000 dollars a year",
+      "Run discovery calls and build business cases with finance and operations leaders",
+      "Forecast accurately in Salesforce and keep the pipeline current",
+      "Negotiate contracts with procurement and legal teams",
+      "Work with sales engineers and customer success on handoff"
+    ],
+    "requirements": [
+      "Three or more years of B2B software sales with a quota",
+      "Consistent attainment of 100 percent or more of quota",
+      "Experience selling to multiple stakeholders in a 60 to 120 day cycle",
+      "Salesforce and MEDDICC or a similar methodology",
+      "Strong presentation and negotiation skills"
+    ]
+  },
+  "signals": [
+    { "phrase": "deals of 40,000 to 120,000 dollars a year", "means": "They need mid-market experience, not small or enterprise.", "prove": "State your average deal and the largest deal." },
+    { "phrase": "business cases with finance and operations leaders", "means": "You must sell on return, not features.", "prove": "Describe a business case you built and the buyer role." },
+    { "phrase": "Forecast accurately in Salesforce", "means": "Forecast accuracy is judged by the manager.", "prove": "Say how close your forecast was or that you committed and met numbers." },
+    { "phrase": "60 to 120 day cycle", "means": "Pace and patience are both checked.", "prove": "State your typical cycle length." },
+    { "phrase": "MEDDICC", "means": "They run a structured qualification method.", "prove": "Name the method you used and how it changed a deal." },
+    { "phrase": "procurement and legal teams", "means": "Late-stage negotiation is part of the job.", "prove": "Describe a contract negotiation you handled." }
+  ],
+  "candidate": {
+    "name": "Raymond",
+    "background": "Raymond has four years of software sales experience, the last two as an account executive.",
+    "facts": [
+      "Reached 104 percent and 118 percent of quota in his two years as an account executive",
+      "Closed deals averaging about 55,000 dollars a year, with the largest at 95,000 dollars",
+      "Sold to operations directors and finance leads at companies with 300 to 1,500 employees",
+      "Built business cases showing labor cost savings and presented them to finance leaders",
+      "Kept his forecast in Salesforce and called his quarter within about 10 percent",
+      "Negotiated terms with procurement teams",
+      "Used MEDDIC to qualify deals and typical cycles ran about 75 days"
+    ]
+  },
+  "before": {
+    "summary": "Results-oriented sales professional with four years of experience in software sales. Proven track record of exceeding targets.",
+    "bullets": [
+      "Managed the full sales cycle for software accounts",
+      "Presented solutions to senior leaders",
+      "Maintained accurate pipeline in CRM",
+      "Negotiated contracts and closed new business"
+    ],
+    "skills": ["SaaS sales", "Salesforce", "MEDDIC", "Negotiation", "Presentations", "Forecasting", "Discovery", "Prospecting", "Account management"]
+  },
+  "after": {
+    "summary": "[[Account executive]] with four years in [[B2B software]] sales, reaching 104 and 118 percent of [[quota]] in two years. Sells to operations and finance leaders at 300 to 1,500 employee companies in a 75 day cycle.",
+    "bullets": [
+      {
+        "text": "Reached 104 and 118 percent of [[quota]] in two years, closing deals averaging about 55,000 dollars a year with the largest at 95,000",
+        "why": "Matches the quota attainment and deal size ranges in the posting."
+      },
+      {
+        "text": "Built [[business cases]] showing labor cost savings and presented them to finance leaders at companies with 300 to 1,500 employees",
+        "why": "Answers the business case responsibility with a real buyer group."
+      },
+      {
+        "text": "Kept the forecast in [[Salesforce]] and called the quarter within about 10 percent, qualifying with MEDDIC in cycles of about 75 days",
+        "why": "Covers forecasting, methodology and the 60 to 120 day cycle."
+      },
+      {
+        "text": "Negotiated terms with [[procurement]] teams on new contracts",
+        "why": "Mirrors the contract negotiation responsibility."
+      }
+    ],
+    "skills": ["SaaS sales", "Salesforce", "MEDDIC", "Negotiation", "Business cases", "Forecasting", "Discovery", "Procurement negotiation", "Account management"]
+  },
+  "tips": [
+    {
+      "title": "Lead with attainment and average deal",
+      "body": "Managers screen first by whether you hit your number and in what size of deal. Put quota attainment for each year and your average and largest deal near the top. If a year was weaker, leave it out of the headline and be ready to explain. Use real figures that a reference could confirm."
+    },
+    {
+      "title": "Describe who you sold to",
+      "body": "Selling to finance and operations leaders is different from selling to IT. Name the roles you met, the company size and the industry. If the posting names a buyer you have not sold to, show a close one and describe how you learned what that buyer cares about."
+    },
+    {
+      "title": "Show the business case, not the demo",
+      "body": "Mid-market deals close on return. Give one bullet to a case you built, such as labor savings or reduced turnover, and who you presented it to. If you can state the size of the savings, do so honestly. This shows that you sell outcomes, which is what senior reviewers look for."
+    },
+    {
+      "title": "Be exact about method and forecast",
+      "body": "If the posting names MEDDICC or another framework, say which one you used and how. Mention forecast accuracy if you track it. A line such as called the quarter within 10 percent speaks to reliability, which sales leaders value highly. Avoid claiming training you have not had."
+    },
+    {
+      "title": "Include late-stage experience",
+      "body": "Closing involves procurement, legal and security reviews. Describe at least one negotiation, such as a pricing or term discussion, and how you protected margin or timing. This shows you can finish deals, not only start them, and answers the contract responsibility directly."
+    }
+  ],
+  "mistakes": [
+    {
+      "title": "Reporting only the best quarter",
+      "body": "Give annual figures. Managers know quarters can be lumpy."
+    },
+    {
+      "title": "Describing the product instead of the sale",
+      "body": "The reader wants your role in the deal, the buyer and the result."
+    },
+    {
+      "title": "Ignoring cycle length",
+      "body": "A 75 day cycle and a 9 month cycle are different jobs. Say which you sold."
+    }
+  ],
+  "keywords": {
+    "Sales process": ["full-cycle sales", "discovery calls", "business cases", "forecasting", "quota attainment", "negotiation"],
+    "Methods and tools": ["MEDDICC", "Salesforce", "Outreach", "Gong", "sales engineers"],
+    "Segments": ["mid-market", "B2B SaaS", "operations leaders", "procurement", "enterprise accounts"]
+  },
+  "faq": [
+    {
+      "q": "How is an account executive resume different from a sales representative resume?",
+      "a": "Account executives own the full cycle and larger deals, so the resume should show deal size, cycle length, buyers and negotiation. Representatives often focus on activity and pipeline creation. Match the emphasis to the posting and show the metric the role is judged on."
+    },
+    {
+      "q": "What if I missed quota in some years?",
+      "a": "You do not have to list every year, but do not misstate any. Present the best accurate record and be ready to explain context, such as a territory change. Managers often check references, so claims should match what your former manager would say."
+    },
+    {
+      "q": "Should I include accounts or customer names?",
+      "a": "Only if you can share them and they add credibility. Many employers prefer a description, such as a regional retail chain, to avoid confidentiality problems. Use the company size and industry to show relevance, and offer details in conversation."
+    }
+  ]
+}
