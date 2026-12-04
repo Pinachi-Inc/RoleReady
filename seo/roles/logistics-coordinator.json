@@ -1,0 +1,140 @@
+{
+  "slug": "logistics-coordinator",
+  "role": "Logistics Coordinator",
+  "roleLower": "logistics coordinator",
+  "article": "a",
+  "family": "operations",
+  "updated": "2026-12-05",
+  "metaDescription": "See how to tailor a logistics coordinator resume to a job description, with a sample freight posting, a before and after example and keywords to use.",
+  "intro": [
+    "Logistics coordinator postings are about moving freight on time and keeping everyone informed. The reviewer looks for the mode you worked in, such as truckload, parcel or ocean, the number of shipments you handled, the carriers you dealt with and the system you used. Statements about multitasking do not help them decide.",
+    "This guide uses a sample posting for a coordinator at a regional freight brokerage, and a fictional candidate named Odessa. Her generic resume lists duties. The tailored version names her shipments, her carrier work and her tools, drawn only from what she actually did."
+  ],
+  "posting": {
+    "title": "Logistics Coordinator, Truckload Brokerage",
+    "company": "Mapleton Freight Solutions",
+    "location": "Kansas City, MO",
+    "summary": "Mapleton arranges truckload freight for manufacturers across the Midwest. The coordinator books carriers, tracks loads and keeps customers updated until delivery.",
+    "responsibilities": [
+      "Book and dispatch 25 to 35 truckload shipments a day with approved carriers",
+      "Track loads in the TMS and give customers proactive updates",
+      "Resolve delays, damage claims and detention issues",
+      "Prepare bills of lading, rate confirmations and delivery paperwork",
+      "Build carrier relationships and negotiate rates"
+    ],
+    "requirements": [
+      "One or more years of freight, logistics or dispatch experience",
+      "Knowledge of truckload shipping and transportation terms",
+      "Experience with a transportation management system",
+      "Strong phone and email communication under time pressure",
+      "Ability to work some early or late shifts"
+    ]
+  },
+  "signals": [
+    { "phrase": "25 to 35 truckload shipments a day", "means": "Volume and pace matter.", "prove": "State your daily shipments." },
+    { "phrase": "transportation management system", "means": "They want TMS experience.", "prove": "Name the system." },
+    { "phrase": "delays, damage claims and detention", "means": "Problem solving under pressure.", "prove": "Describe a problem you resolved." },
+    { "phrase": "bills of lading, rate confirmations", "means": "Documentation is part of the job.", "prove": "Mention the documents you prepared." },
+    { "phrase": "negotiate rates", "means": "Commercial skill is used.", "prove": "Describe a rate you negotiated." },
+    { "phrase": "early or late shifts", "means": "Coverage is needed.", "prove": "State your availability." }
+  ],
+  "candidate": {
+    "name": "Odessa",
+    "background": "Odessa has two years of experience as a dispatcher at a regional trucking company.",
+    "facts": [
+      "Dispatched about 20 truckload shipments a day to drivers and tracked them to delivery",
+      "Used McLeod to track loads and sent customers status updates by email and phone",
+      "Handled late loads, detention requests and two cargo damage claims",
+      "Prepared bills of lading, rate confirmations and delivery paperwork",
+      "Negotiated rates with carriers on spot loads",
+      "Worked early shifts starting at 5 a.m. and covered weekends"
+    ]
+  },
+  "before": {
+    "summary": "Organized logistics professional with two years of experience in dispatch and freight coordination. Strong communicator who thrives under pressure.",
+    "bullets": [
+      "Dispatched loads and tracked shipments",
+      "Communicated with customers and drivers",
+      "Handled delays and claims",
+      "Prepared shipping documents"
+    ],
+    "skills": ["Dispatch", "Truckload freight", "McLeod TMS", "Load tracking", "Bills of lading", "Rate negotiation", "Customer communication", "Claims", "Excel"]
+  },
+  "after": {
+    "summary": "[[Logistics coordinator]] with two years of [[truckload]] dispatch experience, handling about 20 loads a day in McLeod. Experienced with [[delays]], [[detention]] and damage claims, and available for early shifts.",
+    "bullets": [
+      {
+        "text": "Dispatched about 20 [[truckload shipments]] a day and tracked them to delivery in McLeod, a [[transportation management system]]",
+        "why": "Matches the daily volume and the system requirement."
+      },
+      {
+        "text": "Sent customers status updates by email and phone, and handled late loads, [[detention]] requests and two cargo damage [[claims]]",
+        "why": "Answers the tracking and problem resolution responsibilities."
+      },
+      {
+        "text": "Prepared [[bills of lading]], [[rate confirmations]] and delivery paperwork",
+        "why": "Mirrors the documentation responsibility."
+      },
+      {
+        "text": "Negotiated [[rates]] with carriers on spot loads, and worked early shifts starting at 5 a.m. and weekends",
+        "why": "Covers rate negotiation and availability."
+      }
+    ],
+    "skills": ["Dispatch", "Truckload freight", "McLeod TMS", "Load tracking", "Bills of lading", "Rate negotiation", "Customer updates", "Claims handling", "Early shifts"]
+  },
+  "tips": [
+    {
+      "title": "State your daily shipment count",
+      "body": "A dispatcher who handled 20 loads a day tells a hiring manager more than any adjective. Give your count, the freight mode and the typical customer, such as manufacturers. If the posting's volume is higher, say what you did to keep up. A clear number lets them estimate how fast you could ramp up."
+    },
+    {
+      "title": "Name your TMS",
+      "body": "McLeod, MercuryGate, Aljex and others work differently. Name yours and what you did in it, such as booking, tracking and invoicing. If the posting names a different one, say yours is comparable and show that you learn systems quickly. TMS experience is often the first line checked."
+    },
+    {
+      "title": "Give one problem you solved",
+      "body": "Logistics is about exceptions. Pick one, such as a late load, detention charges or a damage claim, and say what you did and how it ended. Keep it to one line. It shows that you stay calm and communicate, which matters more than a description of normal days."
+    },
+    {
+      "title": "List the paperwork you own",
+      "body": "Bills of lading, rate confirmations, proof of delivery and invoices are the records of a shipment. State which you prepared and whether you checked them for errors. Documentation accuracy prevents payment disputes, so a short mention indicates you understand the commercial side of logistics."
+    },
+    {
+      "title": "Be clear about your shift availability",
+      "body": "Freight does not follow office hours. If you can work early or late shifts and weekends, say so, with examples from your past work. It answers a practical requirement and lets the hiring manager schedule you with confidence, which helps in a role where coverage is a daily concern."
+    }
+  ],
+  "mistakes": [
+    {
+      "title": "Not naming the freight mode",
+      "body": "Truckload, LTL, parcel and ocean are different. State yours."
+    },
+    {
+      "title": "Describing communication without examples",
+      "body": "Give the updates you sent and the issues you handled."
+    },
+    {
+      "title": "Omitting rate work",
+      "body": "If you negotiated, say how often and on which loads."
+    }
+  ],
+  "keywords": {
+    "Freight": ["truckload", "dispatch", "load tracking", "carrier relationships", "spot rates", "LTL"],
+    "Documents": ["bills of lading", "rate confirmations", "proof of delivery", "invoicing", "claims"],
+    "Systems": ["McLeod", "TMS", "load boards", "Excel", "customer updates"]
+  },
+  "faq": [
+    {
+      "q": "Do I need a degree to be a logistics coordinator?",
+      "a": "Often no. Many postings accept experience or a related certificate in place of a degree. Show your shipment volume, your systems and the problems you solved, since a hiring manager at a brokerage cares most about whether you can keep loads moving. If you have a degree, list it briefly, and keep the focus on your freight work."
+    },
+    {
+      "q": "How do I move from dispatch to brokerage?",
+      "a": "Emphasize carrier relationships, rate negotiation and customer updates, since those carry over directly. Be honest about the differences, such as working with outside carriers instead of your own drivers, and show that you understand the commercial side of moving freight. Name any training you completed and the systems you already know, so the hiring manager sees how short the learning curve will be."
+    },
+    {
+      "q": "What if I have no freight experience?",
+      "a": "Use related experience, such as scheduling, delivery or customer service, and attach numbers to it, such as stops per day or customers served. Describe the tools you used and how quickly you learned them. Add a logistics course or certificate if you have one, and say honestly that you are eager to learn the transportation management system the team uses."
+    }
+  ]
+}
