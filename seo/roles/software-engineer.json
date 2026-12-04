@@ -76,7 +76,7 @@
         "why": "Speaks directly to the reliability patterns line in the requirements."
       },
       {
-        "text": "Deployed services with [[Docker]] on [[AWS]] through a GitHub Actions pipeline, and wrote the runbook for the webhook service while on [[on-call]] one week in six",
+        "text": "Deployed services with [[Docker]] on [[AWS]] through a GitHub Actions pipeline, and wrote the runbook for the webhook service while taking an [[on-call]] shift one week in six",
         "why": "Covers deployment, CI/CD and the on-call responsibility in one bullet."
       }
     ],

@@ -99,12 +99,14 @@ export const rolePage = (r, ctx) => {
   const title = roleTitle(r);
   const p = r.posting;
   const fam = ctx.families.find((f) => f.key === r.family);
-  const famRoles = fam.roles.filter((s) => s !== r.slug).map((s) => ctx.roles.find((x) => x.slug === s)).filter(Boolean).slice(0, 4);
-  const present = ctx.families.filter((f) => f.roles.some((s) => ctx.roles.some((x) => x.slug === s)));
-  const idx = present.findIndex((f) => f.key === r.family);
-  const nextFam = present.length > 1 ? present[(idx + 1) % present.length] : null;
-  const nextRole = nextFam ? ctx.roles.find((x) => x.slug === nextFam.roles.find((s) => ctx.roles.some((y) => y.slug === s))) : null;
-  const related = [...famRoles, ...(nextRole ? [nextRole] : [])];
+  const pos = ctx.roles.findIndex((x) => x.slug === r.slug);
+  const sameFam = ctx.roles.filter((x) => x.family === r.family && x.slug !== r.slug);
+  const after = [];
+  for (let i = 1; i < ctx.roles.length; i++) {
+    const x = ctx.roles[(pos + i) % ctx.roles.length];
+    if (x.family !== r.family) after.push(x);
+  }
+  const related = [...sameFam, ...after].slice(0, 5);
 
   const jsonld = {
     '@context': 'https://schema.org',

@@ -23,7 +23,7 @@
       "Take part in weekly team planning and after-school tutoring"
     ],
     "requirements": [
-      "North Carolina teaching licence in middle grades math or eligibility to obtain one",
+      "North Carolina teaching license in middle grades math or eligibility to obtain one",
       "Two or more years of classroom teaching experience",
       "Experience using data to improve student results",
       "Classroom management skills with middle school students",
@@ -35,7 +35,7 @@
     { "phrase": "Illustrative Mathematics curriculum", "means": "Using the adopted curriculum well reduces training time.", "prove": "Name the curriculum you used, and any training you completed in it." },
     { "phrase": "assessment data to plan small-group instruction", "means": "They want data-informed teaching, not just grades.", "prove": "Describe a time you used assessment results to group students and what improved." },
     { "phrase": "students with IEPs and English learners", "means": "The class is inclusive, so they screen for experience with a range of learners.", "prove": "State the supports you used, such as accommodations or co-teaching." },
-    { "phrase": "North Carolina teaching licence", "means": "Licensure is a hiring requirement that determines eligibility.", "prove": "List your licence state, area and status in the top lines." },
+    { "phrase": "North Carolina teaching license", "means": "Licensure is a hiring requirement that determines eligibility.", "prove": "List your license state, area and status in the top lines." },
     { "phrase": "after-school tutoring", "means": "They expect staff to contribute beyond class hours.", "prove": "Mention tutoring, clubs or teams you ran and how often." }
   ],
   "candidate": {
@@ -48,7 +48,7 @@
       "Co-taught with a special education teacher and followed accommodations for students with IEPs",
       "Sent a weekly family update and held conferences twice a year",
       "Ran after-school math tutoring two days a week",
-      "Holds a Georgia middle grades math licence and has applied for North Carolina reciprocity"
+      "Holds a Georgia middle grades math license and has applied for North Carolina reciprocity"
     ]
   },
   "before": {
@@ -62,7 +62,7 @@
     "skills": ["Lesson planning", "Classroom management", "Differentiated instruction", "Google Classroom", "Assessment", "Parent communication", "Curriculum development", "Collaboration"]
   },
   "after": {
-    "summary": "Middle school [[math]] teacher with four years of experience teaching [[five sections]] of [[grades 6 to 8]] with [[Illustrative Mathematics]]. Uses [[assessment data]] to plan small groups and holds a Georgia licence with North Carolina reciprocity in progress.",
+    "summary": "Middle school [[math]] teacher with four years of experience teaching [[five sections]] of seventh and eighth grade with [[Illustrative Mathematics]]. Uses [[assessment data]] to plan small groups and holds a Georgia license with North Carolina reciprocity in progress.",
     "bullets": [
       {
         "text": "Taught [[five sections]] of seventh and eighth grade [[math]] daily with the [[Illustrative Mathematics]] curriculum",
@@ -85,8 +85,8 @@
   },
   "tips": [
     {
-      "title": "Put your licence status in the first lines",
-      "body": "Principals screen by licence before anything else. Give your state, subject area and grade band, and say clearly if you are eligible for reciprocity or a transfer. If a licence is pending, include the date you applied. A short, honest line is far better than leaving the reader to guess whether you can be hired in time."
+      "title": "Put your license status in the first lines",
+      "body": "Principals screen by license before anything else. Give your state, subject area and grade band, and say clearly if you are eligible for reciprocity or a transfer. If a license is pending, include the date you applied. A short, honest line is far better than leaving the reader to guess whether you can be hired in time."
     },
     {
       "title": "Name the grade levels, sections and curriculum",
@@ -115,8 +115,8 @@
       "body": "Planned lessons is expected. Add what students achieved, even if modest, and how you measured it."
     },
     {
-      "title": "Omitting licence details",
-      "body": "A missing licence line forces the reviewer to search or skip. State the licence, state and status in the top third of the page."
+      "title": "Omitting license details",
+      "body": "A missing license line forces the reviewer to search or skip. State the license, state and status in the top third of the page."
     }
   ],
   "keywords": {
@@ -131,11 +131,11 @@
     },
     {
       "q": "How do I tailor a teacher resume when changing states?",
-      "a": "Put your current licence and your reciprocity or transfer status near the top, with dates. Use the new state's terms for standards and grade bands when you know them. Describe your curriculum and results the same way, because those carry over. Applicants who make the licence path clear are easier for schools to consider."
+      "a": "Put your current license and your reciprocity or transfer status near the top, with dates. Use the new state's terms for standards and grade bands when you know them. Describe your curriculum and results the same way, because those carry over. Applicants who make the license path clear are easier for schools to consider."
     },
     {
       "q": "How long should a teaching resume be?",
-      "a": "One page for fewer than ten years of experience, with the licence, the grades and the curriculum on the first screen. Two pages is acceptable for a long career with leadership roles. Remove older jobs outside education, and keep professional development to training that relates to the posting."
+      "a": "One page for fewer than ten years of experience, with the license, the grades and the curriculum on the first screen. Two pages is acceptable for a long career with leadership roles. Remove older jobs outside education, and keep professional development to training that relates to the posting."
     }
   ]
 }

@@ -91,7 +91,7 @@ export const orderedRoles = ({ families, roles }) => {
 export const titleCase = (s) => s.charAt(0).toUpperCase() + s.slice(1);
 
 export const roleTitle = (r) => {
-  const A = titleCase(r.article);
+  const A = r.article;
   let t = `How to Tailor ${A} ${r.role} Resume to a Job Description`;
   if (t.length > 60) t = `Tailor ${A} ${r.role} Resume to a Job Description`;
   if (t.length + 11 <= 70) t += ' | Roleberry';

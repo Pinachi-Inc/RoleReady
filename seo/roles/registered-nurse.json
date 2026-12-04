@@ -8,7 +8,7 @@
   "metaDescription": "See how to tailor a registered nurse resume to a job description, with a sample med-surg posting, a before and after example and nursing keywords.",
   "intro": [
     "Nursing postings look similar from a distance, but each unit and hospital is hiring for a specific kind of nurse. A medical-surgical unit wants someone steady with high patient ratios, a step-down unit wants telemetry comfort, and a clinic wants someone who handles scheduling and education. A resume that lists every skill you have ever used makes the reviewer guess which of those you are.",
-    "This guide takes one sample posting for a medical-surgical nurse and shows how a fictional nurse rewrites a generic resume around it. Everything in the tailored version comes from what she really did. The changes are mostly about order, wording and which licences and systems appear near the top."
+    "This guide takes one sample posting for a medical-surgical nurse and shows how a fictional nurse rewrites a generic resume around it. Everything in the tailored version comes from what she really did. The changes are mostly about order, wording and which licenses and systems appear near the top."
   ],
   "posting": {
     "title": "Registered Nurse, Medical-Surgical Unit",
@@ -23,7 +23,7 @@
       "Maintain safe handoff communication at every shift change"
     ],
     "requirements": [
-      "Active Ohio RN licence",
+      "Active Ohio RN license",
       "BLS certification required, ACLS preferred",
       "One year of acute care experience in a medical-surgical setting",
       "Experience with electronic health records, Epic preferred",
@@ -31,7 +31,7 @@
     ]
   },
   "signals": [
-    { "phrase": "Active Ohio RN licence", "means": "The hospital cannot interview anyone who cannot work legally in this state on day one.", "prove": "Put your licence state, number format and expiry in the first lines, next to your name." },
+    { "phrase": "Active Ohio RN license", "means": "The hospital cannot interview anyone who cannot work legally in this state on day one.", "prove": "Put your license state and expiry in the first lines, next to your name." },
     { "phrase": "BLS certification required, ACLS preferred", "means": "BLS is a filter; ACLS decides between two similar candidates.", "prove": "List both in a Certifications line directly under the summary, with expiry years." },
     { "phrase": "medical-surgical setting", "means": "They want proof you have run a full floor, not observed one.", "prove": "Name the unit type and bed count in your most recent job's first bullet." },
     { "phrase": "Epic preferred", "means": "Training on a new records system costs them time, so Epic familiarity shortens your ramp-up.", "prove": "Name Epic in a bullet about documentation or medication administration, not only in skills." },
@@ -42,7 +42,7 @@
     "name": "Maria",
     "background": "Maria has worked as a nurse on a medical-surgical floor for three years and is applying to a similar unit at a different hospital.",
     "facts": [
-      "Holds an active Ohio RN licence and current BLS and ACLS cards",
+      "Holds an active Ohio RN license and current BLS and ACLS cards",
       "Worked night shift on a 28-bed medical-surgical unit, usually with five or six patients",
       "Documented assessments and gave medications in Epic every shift",
       "Precepted four new graduate nurses during their unit orientation",
@@ -61,7 +61,7 @@
     "skills": ["Patient care", "Teamwork", "Communication", "Time management", "Medication administration", "Documentation", "Electronic records", "Compassion", "BLS"]
   },
   "after": {
-    "summary": "[[Registered nurse]] with three years of night-shift [[medical-surgical]] experience, holding an active [[Ohio RN licence]] with BLS and ACLS. Comfortable managing [[five to six]] patients and documenting in [[Epic]].",
+    "summary": "[[Registered nurse]] with three years of night-shift [[medical-surgical]] experience, holding an active [[Ohio RN license]] with BLS and ACLS. Comfortable managing [[five to six]] patients and documenting in [[Epic]].",
     "bullets": [
       {
         "text": "Managed care for [[five to six]] patients per night on a 28-bed [[medical-surgical]] unit, from assessment through [[medication]] administration",
@@ -84,8 +84,8 @@
   },
   "tips": [
     {
-      "title": "Put your licence and certifications in the first three lines",
-      "body": "A nursing reviewer checks licence state, BLS and ACLS before anything else, and a missing one ends the read. Put a single line under your name with your licence state, your certifications and their expiry years. If you hold a compact state licence, say so, because it widens where you can be hired. Do not bury this in an education section."
+      "title": "Put your license and certifications in the first three lines",
+      "body": "A nursing reviewer checks license state, BLS and ACLS before anything else, and a missing one ends the read. Put a single line under your name with your license state, your certifications and their expiry years. If you hold a compact state license, say so, because it widens where you can be hired. Do not bury this in an education section."
     },
     {
       "title": "Name the unit type, bed count and your usual patient load",
@@ -111,7 +111,7 @@
     },
     {
       "title": "Hiding a lapsed or pending credential",
-      "body": "If your ACLS expires next month or your licence transfer is in progress, say so plainly with the date. Reviewers check cards and verification, and a mismatch costs more trust than an honest pending note."
+      "body": "If your ACLS expires next month or your license transfer is in progress, say so plainly with the date. Reviewers check cards and verification, and a mismatch costs more trust than an honest pending note."
     },
     {
       "title": "Using one resume for every unit",
@@ -119,14 +119,14 @@
     }
   ],
   "keywords": {
-    "Licences and certifications": ["RN licence", "BLS", "ACLS", "PALS", "NCLEX-RN"],
+    "Licenses and certifications": ["RN license", "BLS", "ACLS", "PALS", "NCLEX-RN"],
     "Clinical skills": ["medication administration", "patient assessment", "IV therapy", "wound care", "telemetry", "discharge planning", "patient education"],
     "Systems and settings": ["Epic", "electronic health records", "medical-surgical", "rapid response team", "charge nurse", "night shift"]
   },
   "faq": [
     {
       "q": "Should my registered nurse resume be one page?",
-      "a": "Early-career nurses can usually fit a strong resume on one page. With several roles, a certification list and precepting work, two pages is normal in nursing. What matters is that the licence, certifications and your most relevant unit appear on the first page, so a reviewer does not have to scroll to confirm you are eligible for the job."
+      "a": "Early-career nurses can usually fit a strong resume on one page. With several roles, a certification list and precepting work, two pages is normal in nursing. What matters is that the license, certifications and your most relevant unit appear on the first page, so a reviewer does not have to scroll to confirm you are eligible for the job."
     },
     {
       "q": "How do I tailor a nursing resume if I am moving to a new specialty?",

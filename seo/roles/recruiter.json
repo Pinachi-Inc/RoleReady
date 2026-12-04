@@ -18,7 +18,7 @@
     "responsibilities": [
       "Manage 15 to 20 open requisitions at a time and fill them within 30 days",
       "Source candidates through LinkedIn Recruiter, job boards and referrals",
-      "Screen candidates by phone and verify licences and credentials",
+      "Screen candidates by phone and verify licenses and credentials",
       "Keep candidate records current in Bullhorn and report weekly on pipeline",
       "Partner with account managers to understand client needs and present shortlists"
     ],
@@ -34,7 +34,7 @@
     { "phrase": "15 to 20 open requisitions", "means": "They need someone used to juggling many searches, not a few.", "prove": "State the number of requisitions you managed at once, and the types of roles." },
     { "phrase": "fill them within 30 days", "means": "Time to fill is the key metric for this team.", "prove": "Give your average time to fill, and any improvement you made." },
     { "phrase": "LinkedIn Recruiter, job boards and referrals", "means": "Sourcing variety matters; they want proof you can find passive candidates.", "prove": "List the channels you used and the share of hires each produced." },
-    { "phrase": "verify licences and credentials", "means": "Compliance is part of the job in healthcare staffing.", "prove": "Mention how you checked licences, and any systems or processes you used." },
+    { "phrase": "verify licenses and credentials", "means": "Compliance is part of the job in healthcare staffing.", "prove": "Mention how you checked licenses, and any systems or processes you used." },
     { "phrase": "Bullhorn", "means": "They want someone who can work in their system immediately.", "prove": "Name Bullhorn or the ATS you used, and what you did in it." },
     { "phrase": "placement targets", "means": "Recruiting here is measured in numbers, like a sales role.", "prove": "State your monthly or quarterly placements and your attainment." }
   ],
@@ -62,7 +62,7 @@
     "skills": ["Full-cycle recruiting", "Sourcing", "Interviewing", "Bullhorn", "LinkedIn Recruiter", "Relationship building", "Onboarding", "Negotiation", "Communication"]
   },
   "after": {
-    "summary": "Full-cycle [[recruiter]] with three years in staffing, managing 18 open [[requisitions]] and averaging 26 days to fill. Sources with [[LinkedIn Recruiter]] and keeps records in [[Bullhorn]], meeting [[placement targets]] every month.",
+    "summary": "Full-cycle [[recruiter]] with three years in staffing, managing 18 open [[requisitions]] and averaging 26 days to fill. Sources with [[LinkedIn Recruiter]] and keeps records in [[Bullhorn]], averaging 9 placements a month against a target of 8.",
     "bullets": [
       {
         "text": "Managed 18 open [[requisitions]] at a time and cut average time to fill from 34 days to 26 days",
@@ -94,7 +94,7 @@
     },
     {
       "title": "Name the system and the compliance steps",
-      "body": "Applicant tracking systems differ, so name the one in the posting if you used it. In regulated fields like healthcare, also mention checks you handled, such as licence verification, references or eligibility documents. You do not need to share confidential detail, but the steps show that you can be trusted with compliance."
+      "body": "Applicant tracking systems differ, so name the one in the posting if you used it. In regulated fields like healthcare, also mention checks you handled, such as license verification, references or eligibility documents. You do not need to share confidential detail, but the steps show that you can be trusted with compliance."
     },
     {
       "title": "Present your numbers like a sales rep",
