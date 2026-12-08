@@ -23,7 +23,7 @@ const isStr = (v) => typeof v === 'string' && v.trim().length > 0;
 const isArr = (v, min, max) => Array.isArray(v) && v.length >= min && v.length <= max;
 const allStr = (a) => Array.isArray(a) && a.every(isStr);
 const validDate = (s) => /^\d{4}-\d{2}-\d{2}$/.test(s || '') && !Number.isNaN(Date.parse(s));
-const bannedHits = (text) => {
+export const bannedHits = (text) => {
   const t = text.toLowerCase();
   const hits = BANNED.filter((b) => t.includes(b));
   if (text.includes('—')) hits.push('em dash');

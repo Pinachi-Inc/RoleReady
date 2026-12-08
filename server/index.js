@@ -5,6 +5,7 @@ import { handleOptimizeRequest } from './core/optimizeHandler.js';
 import { handlePdfProcessing, uploadMiddleware } from './core/pdfHandler.js';
 import { handleHistory } from './core/historyHandler.js';
 import { handleFeedback } from './core/feedbackHandler.js';
+import { handleTools } from './core/toolsHandler.js';
 import { handleGithubVerify } from './core/githubVerifyHandler.js';
 import { handleEmailEndpoint } from './core/lifecycleEmails.js';
 import { handleCreateCheckout, handleCustomerPortal, handleBillingStatus, handleBillingWebhook } from './core/billing.js';
@@ -64,6 +65,10 @@ app.post('/api/history', handleHistory);
 
 // Feedback and problem reports, signed in or not
 app.post('/api/feedback', handleFeedback);
+
+// Free tools (ATS checker keywords, usage counts). sendBeacon posts text/plain, which the global
+// JSON parser skips, so parse it here.
+app.all('/api/tools', express.text({ type: 'text/plain' }), handleTools);
 
 // Confirms a GitHub user's email with GitHub after sign-in
 app.post('/api/auth/github-verify', handleGithubVerify);

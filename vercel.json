@@ -22,6 +22,10 @@
       "maxDuration": 15,
       "memory": 512
     },
+    "api/tools.js": {
+      "maxDuration": 30,
+      "memory": 512
+    },
     "api/email.js": {
       "maxDuration": 60,
       "memory": 512

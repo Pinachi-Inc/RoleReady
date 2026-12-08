@@ -4,6 +4,7 @@ import {
   isFirestoreReady, getUserDoc, getEntitlement, saveFeedback, markFeedbackEmailed, takeFeedbackQuota,
 } from './firestore.js';
 import { sendSupportEmail } from './mailer.js';
+import { clientIp, hashIp } from './clientIp.js';
 
 // Feedback and problem reports from the in-app Feedback button. Open to signed-out visitors as
 // well, because someone who cannot sign in is exactly who most needs to reach us.
@@ -24,23 +25,6 @@ const CLIENT_KEYS = ['userAgent', 'language', 'languages', 'timezone', 'viewport
 const TEN_MINUTES = 10 * 60 * 1000;
 
 const short = (v) => (v == null ? null : String(v).slice(0, 500));
-
-function projectId() {
-  const raw = process.env.FIREBASE_PROJECT_ID || process.env.VITE_FIREBASE_PROJECT_ID || '';
-  return String(raw).trim().replace(/^['"]|['"]$/g, '');
-}
-
-function clientIp(req) {
-  const forwarded = req.headers?.['x-forwarded-for'];
-  const first = String(Array.isArray(forwarded) ? forwarded[0] : forwarded || '').split(',')[0].trim();
-  return first || req.headers?.['x-real-ip'] || req.socket?.remoteAddress || 'unknown';
-}
-
-// Salted so the stored value cannot be turned back into an address by hashing every IPv4.
-function hashIp(ip) {
-  const salt = process.env.FEEDBACK_IP_SALT || projectId() || 'roleberry';
-  return crypto.createHash('sha256').update(`${salt}:${ip}`).digest('hex').slice(0, 32);
-}
 
 function escapeHtml(value) {
   return String(value ?? '')
