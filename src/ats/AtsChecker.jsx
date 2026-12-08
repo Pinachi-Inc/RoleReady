@@ -289,7 +289,11 @@ function Result({ result, notes, onAnother, onAddJd, onPaste }) {
       {kw && (
         <section className={card}>
           <h3 className="text-lg font-bold">Keywords from the posting</h3>
-          <p className="mt-1 text-sm text-ink-muted">Your resume has {kw.matched.length} of {kw.total}.</p>
+          <p className="mt-1 text-sm text-ink-muted">
+            {kw.total === 0
+              ? 'We couldn\'t find hard-skill keywords in this posting, so the score covers format and content only.'
+              : `Your resume has ${kw.matched.length} of ${kw.total}.`}
+          </p>
           {kw.matched.length > 0 && (
             <ul className="mt-3 flex flex-wrap gap-2">
               {kw.matched.map((k) => (
@@ -304,7 +308,7 @@ function Result({ result, notes, onAnother, onAddJd, onPaste }) {
               ))}
             </ul>
           )}
-          <p className="mt-3 text-sm text-ink-muted">Add a missing keyword only where it's true for you, ideally in a bullet that shows you using it.</p>
+          {kw.total > 0 && <p className="mt-3 text-sm text-ink-muted">Add a missing keyword only where it's true for you, ideally in a bullet that shows you using it.</p>}
           {kw.source === 'basic' && (
             <p className="mt-2 text-xs text-ink-faint">
               {notes.reason === 'rate_limited'

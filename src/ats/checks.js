@@ -196,7 +196,7 @@ export function runChecks({ text, kind, pages = null, meta = {}, jd = '', jdResu
   push('pronouns', pron.length === 0 ? 'pass' : pron.length <= 2 ? 'warn' : 'fail', { n: pron.length }, pron.slice(0, 3).map((b) => clip(b)));
 
   const lower = body.toLowerCase();
-  const found = CLICHES.filter((c) => lower.includes(c));
+  const found = CLICHES.filter((c) => new RegExp(`\\b${c.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}\\b`).test(lower));
   push('cliches', found.length <= 1 ? 'pass' : found.length <= 3 ? 'warn' : 'fail', { list: found }, found.length > 1 ? found : []);
 
   const firstWords = new Map();
@@ -246,19 +246,26 @@ export function runChecks({ text, kind, pages = null, meta = {}, jd = '', jdResu
   const checks = out.map(finish);
 
   // score
-  const weights = jdResult ? WEIGHTS.with : WEIGHTS.without;
   const credit = (c) => {
     if (c.id === 'keywords' && keywordCredit !== null) return keywordCredit;
     return c.status === 'pass' ? 1 : c.status === 'warn' ? 0.5 : 0;
   };
-  const categories = Object.keys(weights).map((id) => {
+  const tally = (id) => {
     const counted = checks.filter((c) => c.category === id && c.status !== 'skip' && c.status !== 'tip' && DEF[c.id].pts > 0);
     const total = counted.reduce((n, c) => n + DEF[c.id].pts, 0);
     const got = counted.reduce((n, c) => n + credit(c) * DEF[c.id].pts, 0);
-    const score = total ? (weights[id] * got) / total : weights[id];
-    return { id, weight: weights[id], score: Math.round(score * 10) / 10 };
-  });
-  const score = Math.round(categories.reduce((n, c) => n + c.score, 0));
+    return { total, ratio: total ? got / total : 0 };
+  };
+  // A category with nothing to count is dropped, not given free points. If the posting yielded
+  // no keywords, the score falls back to the weights used without a posting.
+  const matchCounted = jdResult ? tally('match').total > 0 : false;
+  const weights = matchCounted ? WEIGHTS.with : WEIGHTS.without;
+  const kept = Object.keys(weights).filter((id) => tally(id).total > 0);
+  const keptWeight = kept.reduce((n, id) => n + weights[id], 0);
+  const categories = kept.map((id) => ({
+    id, weight: weights[id], score: Math.round(tally(id).ratio * weights[id] * 10) / 10,
+  }));
+  const score = keptWeight ? Math.round((100 * kept.reduce((n, id) => n + tally(id).ratio * weights[id], 0)) / keptWeight) : 0;
   return { readable: true, score, band: bandOf(score), categories, checks, keywords };
 }
 

@@ -195,6 +195,21 @@ ${p('Jordan Rivera &amp; Co')}
   assert.equal(r.checks.find((c) => c.id === 'years').status, 'tip');
 }
 
+// 8b. empty posting result drops the match category; clichés are whole words
+{
+  const none = runChecks({ text: goodResume, kind: 'text', jd: '', jdResult: { jobTitle: '', keywords: [], source: 'model' } });
+  const plain = runChecks({ text: goodResume, kind: 'text' });
+  assert.equal(none.score, plain.score);
+  assert.ok(!none.categories.some((c) => c.id === 'match'));
+  assert.deepEqual(none.categories.map((c) => c.weight), plain.categories.map((c) => c.weight));
+  assert.equal(none.keywords.total, 0);
+
+  const dyn = goodResume.replace('Registered nurse with eight', 'Registered nurse using Microsoft Dynamics 365, dynamically, with eight');
+  assert.equal(status(runChecks({ text: dyn, kind: 'text' }), 'cliches'), 'pass');
+  const real = goodResume.replace('Registered nurse with eight', 'A dynamic and passionate nurse with eight');
+  assert.equal(status(runChecks({ text: real, kind: 'text' }), 'cliches'), 'warn');
+}
+
 // 9. basic keywords
 {
   const jd = `Registered Nurse - Telemetry Unit
