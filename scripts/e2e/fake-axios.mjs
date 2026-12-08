@@ -93,6 +93,12 @@ const axios = {
       if (fail) {
         throw Object.assign(new Error('fake model failure'), fail.status ? { response: { status: fail.status, data: { error: { message: 'provider says no' } } } } : { code: fail.code });
       }
+      if (String(body?.messages?.[0]?.content || '').startsWith('You extract hiring keywords')) {
+        globalThis.__E2E_ATS_CALLS = (globalThis.__E2E_ATS_CALLS || 0) + 1;
+        const reply = globalThis.__E2E_ATS_REPLY
+          ?? '{"jobTitle":"Registered Nurse","keywords":[{"term":"BLS","required":true},{"term":"Epic","required":false},{"term":"Kubernetes","required":true}]}';
+        return { data: { choices: [{ message: { content: reply }, finish_reason: 'stop' }], usage: {} } };
+      }
       return { data: { choices: [{ message: { content: cvJson() }, finish_reason: 'stop' }], usage: {} } };
     }
     if (url === 'https://api.brevo.com/v3/smtp/email') {

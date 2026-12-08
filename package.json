@@ -18,11 +18,12 @@
     "vercel:deploy": "vercel --prod",
     "vercel:setup": "node scripts/setup-vercel-env.js",
     "showcase": "vite --config vite.showcase.config.js",
-    "test:e2e": "node --import ./scripts/e2e/register.mjs scripts/e2e/history.test.mjs && node --import ./scripts/e2e/register.mjs scripts/e2e/feedback.test.mjs && node scripts/e2e/attribution.test.mjs && node scripts/e2e/documents.test.mjs && node scripts/e2e/skills-match.test.mjs && node --import ./scripts/e2e/register.mjs scripts/e2e/accounts.test.mjs && node --import ./scripts/e2e/register.mjs scripts/e2e/hardening.test.mjs && node --import ./scripts/e2e/register.mjs scripts/e2e/lifecycle-emails.test.mjs && node --import ./scripts/e2e/register.mjs scripts/e2e/auth-emails.test.mjs && node scripts/e2e/seo.test.mjs",
+    "test:e2e": "node --import ./scripts/e2e/register.mjs scripts/e2e/history.test.mjs && node --import ./scripts/e2e/register.mjs scripts/e2e/feedback.test.mjs && node scripts/e2e/attribution.test.mjs && node scripts/e2e/documents.test.mjs && node scripts/e2e/skills-match.test.mjs && node --import ./scripts/e2e/register.mjs scripts/e2e/accounts.test.mjs && node --import ./scripts/e2e/register.mjs scripts/e2e/hardening.test.mjs && node --import ./scripts/e2e/register.mjs scripts/e2e/lifecycle-emails.test.mjs && node --import ./scripts/e2e/register.mjs scripts/e2e/auth-emails.test.mjs && node scripts/e2e/seo.test.mjs && node scripts/e2e/ats-checks.test.mjs && node --import ./scripts/e2e/register.mjs scripts/e2e/tools-api.test.mjs",
     "seo:validate": "node scripts/seo/validate.mjs",
     "comp": "node scripts/comp.mjs",
     "signups": "node scripts/signups.mjs",
-    "users": "node scripts/users.mjs"
+    "users": "node scripts/users.mjs",
+    "tool-stats": "node scripts/tool-stats.mjs"
   },
   "dependencies": {
     "@react-pdf/renderer": "4.9.0",

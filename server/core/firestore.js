@@ -657,6 +657,105 @@ export async function takeFeedbackQuota(keys) {
   }
 }
 
+/**
+ * Rate limits for the free tools (/api/tools), in toolLimits/{key}. Same algorithm as
+ * takeFeedbackQuota, but it fails CLOSED: a broken counter refuses the request, because these
+ * endpoints are anonymous and spend money. Returns null when the server has no Firestore access.
+ */
+export async function takeToolQuota(keys) {
+  const database = db();
+  if (!database) return null;
+
+  const now = Date.now();
+  const day = utcDay(now);
+  const refs = keys.map((k) => database.collection('toolLimits').doc(k.key));
+
+  try {
+    return await database.runTransaction(async (tx) => {
+      const snaps = await Promise.all(refs.map((ref) => tx.get(ref)));
+      const next = [];
+
+      for (let i = 0; i < keys.length; i += 1) {
+        const { key, windowMs, windowLimit, dayLimit } = keys[i];
+        const data = snaps[i].exists ? snaps[i].data() : {};
+        const inWindow = windowMs != null && Number(data.windowStart) > now - windowMs;
+        const windowStart = inWindow ? Number(data.windowStart) : now;
+        const windowCount = inWindow ? Number(data.windowCount || 0) : 0;
+        const dayCount = data.day === day ? Number(data.dayCount || 0) : 0;
+
+        if (windowLimit != null && windowCount >= windowLimit) return { allowed: false, key };
+        if (dayLimit != null && dayCount >= dayLimit) return { allowed: false, key };
+        next.push({ windowStart, windowCount: windowCount + 1, day, dayCount: dayCount + 1 });
+      }
+
+      refs.forEach((ref, i) => tx.set(ref, next[i]));
+      return { allowed: true };
+    });
+  } catch (err) {
+    console.error('[firestore] tool rate limit check failed: %s', err?.message || err);
+    return { allowed: false, key: 'error' };
+  }
+}
+
+const KEYWORD_CACHE_MS = 30 * 24 * 60 * 60 * 1000;
+
+// Cached keyword lists for the ATS checker, keyed by a hash of the normalized posting. Only the
+// extracted list is stored, never the posting text.
+export async function getKeywordCache(hash) {
+  const database = db();
+  if (!database) return null;
+  try {
+    const snap = await database.collection('atsKeywordCache').doc(hash).get();
+    if (!snap.exists) return null;
+    const data = snap.data();
+    if (!data || !(Number(data.createdAt) > Date.now() - KEYWORD_CACHE_MS)) return null;
+    return { jobTitle: data.jobTitle || '', keywords: Array.isArray(data.keywords) ? data.keywords : [] };
+  } catch (err) {
+    console.error('[firestore] keyword cache read failed: %s', err?.message || err);
+    return null;
+  }
+}
+
+export async function putKeywordCache(hash, { jobTitle, keywords }) {
+  const database = db();
+  if (!database) return;
+  try {
+    await database.collection('atsKeywordCache').doc(hash).set({ jobTitle, keywords, createdAt: Date.now() });
+  } catch (err) {
+    console.error('[firestore] keyword cache write failed: %s', err?.message || err);
+  }
+}
+
+// Adds each numeric field to toolStats/{UTC day}. Read then set, in a transaction.
+export async function bumpToolStats(fields) {
+  const database = db();
+  if (!database) return;
+  try {
+    const ref = database.collection('toolStats').doc(utcDay(Date.now()));
+    await database.runTransaction(async (tx) => {
+      const snap = await tx.get(ref);
+      const data = snap.exists ? snap.data() : {};
+      const next = { ...data };
+      for (const [k, v] of Object.entries(fields)) next[k] = Number(data[k] || 0) + Number(v || 0);
+      tx.set(ref, next);
+    });
+  } catch (err) {
+    console.error('[firestore] tool stats update failed: %s', err?.message || err);
+  }
+}
+
+// [{ day, ...counts }] for the last `days` days, oldest first. For `npm run tool-stats`.
+export async function listToolStats(days = 30) {
+  const database = db();
+  if (!database) throw new Error('Firestore is not configured on the server');
+  const since = utcDay(Date.now() - (days - 1) * 86400000);
+  const snap = await database.collection('toolStats').get();
+  return snap.docs
+    .map((d) => ({ day: d.id, ...d.data() }))
+    .filter((r) => r.day >= since)
+    .sort((a, b) => (a.day < b.day ? -1 : 1));
+}
+
 // Every account's first-touch source (users/{uid}.signupSource, written by the browser at
 // sign-up, see src/attribution.js). Used by `npm run signups`.
 export async function listSignupSources() {
