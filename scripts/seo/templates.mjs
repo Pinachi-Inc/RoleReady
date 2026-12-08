@@ -1,10 +1,12 @@
 // HTML templates for the SEO guide pages. Plain template strings, no dependencies.
 import { SITE, esc, mark, ctaUrl, roleTitle, HUB_TITLE, prettyDate, titleCase } from './lib.mjs';
+import { CHECK_DEFS, WEIGHTS } from '../../src/ats/checks.js';
+import { CHECK_COPY, CATEGORY_COPY, PAGE_COPY } from '../../src/ats/copy.js';
 
 const ANALYTICS =
   '<script>window.va=window.va||function(){(window.vaq=window.vaq||[]).push(arguments)};</script><script defer src="/_vercel/insights/script.js"></script>';
 
-const head = ({ title, description, canonical, stylesheet, jsonld }) => `<head>
+const head = ({ title, description, canonical, stylesheet, jsonld, type = 'article', headExtra = '' }) => `<head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>${esc(title)}</title>
@@ -18,13 +20,14 @@ const head = ({ title, description, canonical, stylesheet, jsonld }) => `<head>
 <meta property="og:title" content="${esc(title)}" />
 <meta property="og:description" content="${esc(description)}" />
 <meta property="og:url" content="${esc(canonical)}" />
-<meta property="og:type" content="article" />
+<meta property="og:type" content="${type}" />
 <meta property="og:image" content="${SITE}/og-image.png" />
 <meta name="twitter:card" content="summary_large_image" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" />
 ${stylesheet}
+${headExtra}
 <script type="application/ld+json">${JSON.stringify(jsonld).replace(/</g, '\\u003c')}</script>
 </head>`;
 
@@ -32,6 +35,7 @@ const header = (cta) => `<header class="bg-ink">
 <div class="mx-auto flex max-w-5xl items-center justify-between gap-3 px-4 py-3">
 <a href="/"><img src="/roleberry-logo-dark.svg" alt="Roleberry" class="h-7 w-auto" /></a>
 <nav class="flex items-center gap-3 text-sm sm:gap-5">
+<a href="/ats-resume-checker" class="hidden text-night-text hover:underline sm:inline">ATS checker</a>
 <a href="/tailor-resume" class="hidden text-night-text hover:underline sm:inline">Resume guides</a>
 <a href="/login" class="text-night-text hover:underline">Sign in</a>
 <a href="${esc(cta)}" class="rounded-lg bg-berry px-3.5 py-2 font-semibold text-white hover:bg-berry-dark">Start free</a>
@@ -40,6 +44,8 @@ const header = (cta) => `<header class="bg-ink">
 </header>`;
 
 const footer = () => `<footer class="border-t border-line px-4 py-6 text-center text-sm text-ink-muted">
+<a href="/ats-resume-checker" class="underline hover:text-ink">Free ATS checker</a>
+<span class="mx-2">·</span>
 <a href="/tailor-resume" class="underline hover:text-ink">Resume guides</a>
 <span class="mx-2">·</span>
 <a href="/privacy" class="underline hover:text-ink">Privacy Policy</a>
@@ -51,13 +57,14 @@ const footer = () => `<footer class="border-t border-line px-4 py-6 text-center 
 <a href="mailto:support@roleberry.app" class="underline hover:text-ink">Contact: support@roleberry.app</a>
 </footer>`;
 
-const layout = ({ title, description, canonical, stylesheet, jsonld, cta, body }) => `<!doctype html>
+export const layout = ({ title, description, canonical, stylesheet, jsonld, cta, body, type, headExtra, scripts = '' }) => `<!doctype html>
 <html lang="en">
-${head({ title, description, canonical, stylesheet, jsonld })}
+${head({ title, description, canonical, stylesheet, jsonld, type, headExtra })}
 <body class="font-brand bg-blush text-ink">
 ${header(cta)}
 ${body}
 ${footer()}
+${scripts}
 ${ANALYTICS}
 </body>
 </html>
@@ -186,6 +193,8 @@ ${midCta(cta)}
 <p class="mt-1 text-sm text-ink-muted">Use only the ones you can back up with real experience.</p>
 ${Object.entries(r.keywords).map(([g, terms]) => `<h3 class="mt-4 font-semibold">${esc(g)}</h3><ul class="mt-2 flex flex-wrap gap-2">${terms.map((t) => `<li class="rounded-full border border-line bg-white px-3 py-1 text-sm">${esc(t)}</li>`).join('')}</ul>`).join('')}
 
+<p class="mt-3 text-sm">Want to know which of these your resume already has? <a href="/ats-resume-checker" class="font-semibold text-berry underline">Check it free against a posting</a>.</p>
+
 <h2 class="mt-12 text-2xl font-bold">FAQ</h2>
 ${r.faq.map((f) => `<h3 class="mt-5 font-semibold">${esc(f.q)}</h3><p class="mt-1">${esc(f.a)}</p>`).join('')}
 
@@ -233,6 +242,89 @@ ${endCta(cta, 'Got a job posting open in another tab?', 'Tailor my resume to it'
 </div>
 </main>`;
   return layout({ title: HUB_TITLE, description: hub.metaDescription, canonical: url, stylesheet: ctx.stylesheet, jsonld, cta, body });
+};
+
+const atsCtaUrl = (content) =>
+  `/signup?utm_source=seo&utm_medium=organic&utm_campaign=ats-checker&utm_content=${content}`;
+
+const ATS_GUIDE_SLUGS = ['software-engineer', 'registered-nurse', 'product-manager', 'accountant', 'customer-service-representative', 'marketing-manager'];
+
+const ATS_NICE = new Set(['linkedin', 'summary']);
+
+// ctx: { families, roles, stylesheet, ats: { file, css: [files], preload: [files] } }
+export const atsPage = (ctx) => {
+  const url = `${SITE}/ats-resume-checker`;
+  const cta = atsCtaUrl('header');
+  const title = 'Free ATS Resume Checker (No Sign-Up) | Roleberry';
+  const description = 'Check your resume against any job description for free, no sign-up. See ATS parsing problems and missing keywords. Your resume stays in your browser.';
+  const jsonld = {
+    '@context': 'https://schema.org',
+    '@graph': [
+      {
+        '@type': 'WebApplication', name: 'Roleberry ATS Resume Checker', url,
+        applicationCategory: 'BusinessApplication', operatingSystem: 'Any', isAccessibleForFree: true,
+        offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' }, publisher: org,
+      },
+      crumbsLd([['Home', `${SITE}/`], ['ATS resume checker', url]]),
+    ],
+  };
+  const ats = ctx.ats;
+  const headExtra = [
+    ...(ats.css || []).map((f) => `<link rel="stylesheet" href="/${f}" />`),
+    ...(ats.preload || []).map((f) => `<link rel="modulepreload" href="/${f}" />`),
+  ].join('\n');
+
+  const catHtml = ['parse', 'sections', 'content', 'match'].map((cat) => {
+    const defs = CHECK_DEFS.filter((d) => d.category === cat && (d.pts > 0 || ATS_NICE.has(d.id)));
+    const items = defs.map((d) => {
+      const c = CHECK_COPY[d.id];
+      return `<li class="mt-3"><strong>${esc(c.title)}${d.pts === 0 ? ' (nice to have)' : ''}.</strong> ${esc(c.why)}</li>`;
+    }).join('');
+    return `<h3 class="mt-6 text-xl font-bold">${esc(CATEGORY_COPY[cat].label)}</h3><p class="mt-1 text-ink-muted">${esc(CATEGORY_COPY[cat].intro)}</p><ul class="list-none">${items}</ul>`;
+  }).join('');
+
+  const rows = ['parse', 'sections', 'content', 'match'].map((cat) => `<tr class="border-t border-line"><td class="p-3 font-semibold">${esc(CATEGORY_COPY[cat].label)}</td><td class="p-3">${WEIGHTS.without[cat] ?? '-'}</td><td class="p-3">${WEIGHTS.with[cat]}</td></tr>`).join('');
+
+  const guides = ATS_GUIDE_SLUGS.map((slug) => ctx.roles.find((r) => r.slug === slug)).filter(Boolean)
+    .map((r) => `<a href="/tailor-resume/${r.slug}" class="rounded-xl border border-line bg-white p-4 font-semibold hover:border-berry">${esc(r.role)}</a>`).join('');
+
+  const body = `<main class="mx-auto max-w-5xl px-4 py-8 sm:py-12">
+<div class="mx-auto max-w-3xl">
+${breadcrumb([['Home', '/'], ['ATS resume checker']])}
+<h1 class="text-3xl font-extrabold leading-tight sm:text-4xl">Free ATS resume checker</h1>
+<p class="mt-4 text-lg leading-relaxed">See how an applicant tracking system reads your resume and which keywords from the job posting you're missing. No sign-up, and your resume never leaves your browser.</p>
+</div>
+<div id="ats-tool" class="mt-8"><div class="flex min-h-[420px] items-center justify-center rounded-2xl border border-line bg-white p-6 text-ink-muted">Loading the checker...<noscript> The checker needs JavaScript. Our guides below work without it.</noscript></div></div>
+<div class="mx-auto max-w-3xl">
+<h2 class="mt-12 text-2xl font-bold">What this checker looks at</h2>
+${catHtml}
+
+<h2 class="mt-12 text-2xl font-bold">How the score works</h2>
+<p class="mt-2">${esc(PAGE_COPY.scoreIntro)}</p>
+<div class="mt-4 overflow-x-auto rounded-2xl border border-line bg-white"><table class="w-full text-left text-sm"><thead class="bg-paper"><tr><th class="p-3 font-semibold">Category</th><th class="p-3 font-semibold">Without a posting</th><th class="p-3 font-semibold">With a posting</th></tr></thead><tbody>${rows}</tbody></table></div>
+<p class="mt-4">${esc(PAGE_COPY.scoreHonest)}</p>
+
+<section class="my-10 rounded-2xl bg-berry-soft p-6 sm:p-8">
+<h2 class="text-xl font-bold">A checker finds the gaps. Tailoring closes them.</h2>
+<p class="mt-2 text-ink-muted">${esc(PAGE_COPY.tailorPitch)}</p>
+<a href="${esc(atsCtaUrl('mid'))}" class="mt-4 inline-block rounded-lg bg-berry px-5 py-3 font-semibold text-white hover:bg-berry-dark">Tailor my resume</a>
+</section>
+
+<h2 class="text-2xl font-bold">FAQ</h2>
+${PAGE_COPY.faq.map((f) => `<h3 class="mt-5 font-semibold">${esc(f.q)}</h3><p class="mt-1">${esc(f.a)}</p>`).join('')}
+
+<h2 class="mt-12 text-2xl font-bold">Resume guides by job</h2>
+<div class="mt-4 grid gap-3 sm:grid-cols-2">${guides}</div>
+<p class="mt-4"><a href="/tailor-resume" class="font-semibold text-berry underline">All resume guides</a></p>
+
+${endCta(atsCtaUrl('end'), 'Ready to send a resume that fits the job?', 'Tailor my resume free')}
+</div>
+</main>`;
+
+  return layout({
+    title, description, canonical: url, stylesheet: ctx.stylesheet, jsonld, cta, body, type: 'website', headExtra,
+    scripts: `<script type="module" src="/${ats.file}"></script>`,
+  });
 };
 
 export { titleCase };

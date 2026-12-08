@@ -1,10 +1,11 @@
 // Writes the static SEO pages and the sitemap into the Vite output folder (after `vite build`).
-import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
+import { readFileSync, writeFileSync, mkdirSync, rmSync, existsSync } from 'node:fs';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { ROOT, SITE, loadData, orderedRoles } from './lib.mjs';
-import { validateAll } from './validate.mjs';
-import { rolePage, hubPage } from './templates.mjs';
+import { validateAll, bannedHits } from './validate.mjs';
+import { rolePage, hubPage, atsPage } from './templates.mjs';
+import { allCopyText, PAGE_COPY } from '../../src/ats/copy.js';
 
 export const build = ({ out = join(ROOT, 'dist'), root = ROOT } = {}) => {
   const data = loadData(root);
@@ -27,14 +28,35 @@ export const build = ({ out = join(ROOT, 'dist'), root = ROOT } = {}) => {
   write('tailor-resume', hubPage(data.hub, ctx));
   for (const r of roles) write(join('tailor-resume', r.slug), rolePage(r, ctx));
 
+  // The ATS checker page: static HTML plus the React island built by Vite (found via its manifest).
+  const manifestPath = join(out, '.vite', 'manifest.json');
+  const manifest = existsSync(manifestPath) ? JSON.parse(readFileSync(manifestPath, 'utf8')) : {};
+  const entry = manifest['src/ats/main.jsx'];
+  if (!entry) throw new Error('SEO build: ATS entry missing from Vite manifest');
+  const preload = [];
+  const walk = (keys) => {
+    for (const key of keys || []) {
+      const chunk = manifest[key];
+      if (!chunk || preload.includes(chunk.file)) continue;
+      preload.push(chunk.file);
+      walk(chunk.imports);
+    }
+  };
+  walk(entry.imports);
+  const copyHits = bannedHits(allCopyText());
+  if (copyHits.length) throw new Error(`SEO build: ATS copy has banned phrases: ${copyHits.join(', ')}`);
+  write('ats-resume-checker', atsPage({ ...ctx, ats: { file: entry.file, css: entry.css || [], preload } }));
+  rmSync(join(out, '.vite'), { recursive: true, force: true });
+
   const urls = ['/', '/signup', '/privacy', '/terms', '/refunds'].map((p) => `  <url><loc>${SITE}${p}</loc></url>`);
+  urls.splice(1, 0, `  <url><loc>${SITE}/ats-resume-checker</loc><lastmod>${PAGE_COPY.updated}</lastmod></url>`);
   urls.push(`  <url><loc>${SITE}/tailor-resume</loc><lastmod>${data.hub.updated}</lastmod></url>`);
   for (const r of roles) urls.push(`  <url><loc>${SITE}/tailor-resume/${r.slug}</loc><lastmod>${r.updated}</lastmod></url>`);
   writeFileSync(
     join(out, 'sitemap.xml'),
     `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.join('\n')}\n</urlset>\n`,
   );
-  console.log(`SEO: wrote ${roles.length} role pages + hub, sitemap with ${urls.length} URLs`);
+  console.log(`SEO: wrote ${roles.length} role pages + hub + ATS checker, sitemap with ${urls.length} URLs`);
   return { roles, urls };
 };
 
