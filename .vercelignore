@@ -5,3 +5,6 @@
 
 # Local git worktrees: other branches' code and their own .env files.
 .worktrees
+
+# Local credentials
+.secrets
