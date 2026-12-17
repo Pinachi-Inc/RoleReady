@@ -293,6 +293,20 @@ const Landing = () => (
       <a href="/refunds" className="underline hover:text-ink">Refund Policy</a>
       <span className="mx-2">·</span>
       <a href="mailto:support@roleberry.app" className="underline hover:text-ink">Contact: support@roleberry.app</a>
+      {/* Directory badges: Findly and ToolPilot list Roleberry for free in exchange for these. Landing page only. */}
+      <div className="mt-4 flex flex-wrap items-center justify-center gap-3">
+        <a href="https://findly.tools/roleberry" target="_blank" rel="noopener noreferrer">
+          <img src="https://findly.tools/badges/findly-tools-badge-light.svg" alt="Featured on Findly.tools" width="127" height="40" loading="lazy" />
+        </a>
+        <a
+          href="https://www.toolpilot.ai/"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="inline-flex h-10 items-center rounded-lg border border-line bg-white px-2"
+        >
+          <img src="https://www.toolpilot.ai/cdn/shop/files/tp-b-h.svg" alt="Featured on ToolPilot" width="116" height="32" loading="lazy" />
+        </a>
+      </div>
     </footer>
   </div>
 );
