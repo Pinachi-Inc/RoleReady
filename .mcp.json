@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "search-console": {
+      "command": "sh",
+      "args": [
+        "-c",
+        "umask 077; f=\"$GSC_CREDENTIALS_FILE\"; if [ -z \"$f\" ] && [ -n \"$GSC_CREDENTIALS_JSON\" ]; then f=\"$(mktemp)\"; printf '%s' \"$GSC_CREDENTIALS_JSON\" > \"$f\"; fi; if [ -z \"$f\" ] && [ -f .secrets/gsc-credentials.json ]; then f=\"$PWD/.secrets/gsc-credentials.json\"; fi; export GSC_CREDENTIALS_PATH=\"$f\" GSC_SKIP_OAUTH=true GSC_DATA_STATE=all; exec uvx mcp-search-console==0.6.0"
+      ]
+    }
+  }
+}

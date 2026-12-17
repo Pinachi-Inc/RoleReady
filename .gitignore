@@ -40,3 +40,6 @@ temp/
 
 # Claude Code local machine settings
 .claude/settings.local.json
+
+# Local credentials (Search Console token for the SEO MCP server)
+.secrets/
