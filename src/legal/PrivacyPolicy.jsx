@@ -214,7 +214,9 @@ const PrivacyPolicy = () => (
       preferences (whether you want cover letters and whether folder downloads are on) and, if
       you choose a download folder, a reference to that folder in IndexedDB. It also keeps a note
       of how you first found us (see "How you found us" above) until you sign up, for up to 90
-      days.
+      days. If you use the free ATS checker, your browser also keeps the resume text and job
+      posting from your last check for 24 hours, so the app can fill them in when you sign up.
+      They are deleted once the app reads them, or on your next visit after the 24 hours.
     </p>
     <p>
       To measure our ads, the site loads the <strong>Meta Pixel</strong> and the{' '}

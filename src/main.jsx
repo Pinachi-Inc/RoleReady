@@ -12,6 +12,7 @@ import { initMetaPixel } from './metaPixel.js'
 import { initRedditPixel } from './redditPixel.js'
 import { captureFirstTouch } from './attribution.js'
 import { applySeoTags } from './seo.js'
+import { purgeExpiredCarryover } from './carryover.js'
 
 // The app has no router. The legal pages and the email-link page are the only other URLs, and
 // Vercel already rewrites every path to index.html, so a pathname check is all they need.
@@ -26,6 +27,9 @@ if (path !== AUTH_ACTION_PATH) {
   initMetaPixel()
   initRedditPixel()
 }
+
+// Drop an ATS checker hand-off that is past its 24 hours (src/carryover.js).
+purgeExpiredCarryover()
 
 applySeoTags(path, ['/', '/login', '/signup', ...Object.keys(LEGAL_PAGES)])
 applySeoTags(path, ['/', '/login', '/signup', ...Object.keys(LEGAL_PAGES)])
