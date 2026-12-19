@@ -293,7 +293,7 @@ const Landing = () => (
       <a href="/refunds" className="underline hover:text-ink">Refund Policy</a>
       <span className="mx-2">·</span>
       <a href="mailto:support@roleberry.app" className="underline hover:text-ink">Contact: support@roleberry.app</a>
-      {/* Directory badges: Findly and ToolPilot list Roleberry for free in exchange for these. Landing page only. */}
+      {/* Directory badges: Findly, ToolPilot and Launchdog list Roleberry for free in exchange for these. Landing page only. */}
       <div className="mt-4 flex flex-wrap items-center justify-center gap-3">
         <a href="https://findly.tools/roleberry" target="_blank" rel="noopener noreferrer">
           <img src="https://findly.tools/badges/findly-tools-badge-light.svg" alt="Featured on Findly.tools" width="127" height="40" loading="lazy" />
@@ -306,6 +306,8 @@ const Landing = () => (
         >
           <img src="https://www.toolpilot.ai/cdn/shop/files/tp-b-h.svg" alt="Featured on ToolPilot" width="116" height="32" loading="lazy" />
         </a>
+        {/* Launchdog: free launch (week of Dec 28, 2026) in exchange for this badge; their snippet, kept unchanged so they can verify it. */}
+        <a href="https://launchdog.dev/p/roleberry?ref=badge"><img src="https://launchdog.dev/badges/roleberry.svg?theme=light" alt="Launching on Launchdog" width="200" height="54" /></a>
       </div>
     </footer>
   </div>
