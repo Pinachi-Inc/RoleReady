@@ -20,7 +20,12 @@
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" />
   </head>
   <body>
-    <div id="root"></div>
+    <div id="root">
+      <!-- Shown only until the app loads, then React replaces it. Launchdog checks this static HTML for its badge (the landing page footer shows the same badge once rendered). Keep the snippet unchanged. -->
+      <footer style="position:fixed;bottom:16px;left:0;right:0;text-align:center">
+        <a href="https://launchdog.dev/p/roleberry?ref=badge"><img src="https://launchdog.dev/badges/roleberry.svg?theme=light" alt="Launching on Launchdog" width="200" height="54" /></a>
+      </footer>
+    </div>
     <script type="module" src="/src/main.jsx"></script>
   </body>
   </html>
