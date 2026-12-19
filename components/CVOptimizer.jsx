@@ -31,6 +31,7 @@ import TemplatePicker from './TemplatePicker.jsx';
 import { knownStyle, effectiveStyle } from '../src/documents/catalog.js';
 import { recordAppError, openFeedback } from '../services/feedback.js';
 import VerifyEmail from './VerifyEmail.jsx';
+import { takeCarryover } from '../src/carryover.js';
 
 // Repairs role ids on a raw aiUserInfo JSON string. The dedupe inside formDataToJson
 // only runs on Save, but aiUserInfo also arrives straight from PDF extraction and from
@@ -176,6 +177,10 @@ const CVOptimizer = () => {
   const dialog = useDialog();
   const notify = (title, message) => dialog.alert({ title, message });
   const [jobDescription, setJobDescription] = useState('');
+  // Handed over by the free ATS checker (src/carryover.js) and read once after sign-in.
+  const [carriedPosting, setCarriedPosting] = useState(''); // labels the posting while it is unchanged
+  const [carriedResume, setCarriedResume] = useState(null); // { text, name }, offered as the profile
+  const carryoverUidRef = useRef(null);
   const [aiUserInfo, setAiUserInfo] = useState('');
   const [fixedUserInfo, setFixedUserInfo] = useState('');
   const [optimizedCv, setOptimizedCv] = useState('');
@@ -407,6 +412,33 @@ const CVOptimizer = () => {
     prefetchOcrAssets();
   }, [user, profileLoading, needsSetup]);
 
+  // The ATS checker's hand-off. Once signed in, verified and loaded, fill in the posting and offer
+  // the resume as the profile. It is read once, which deletes it from the browser. A tab in the
+  // background waits until it is shown: the email verification link opens a new tab, and that is
+  // the tab the person is looking at, not the one still showing "Check your inbox".
+  useEffect(() => {
+    if (!user || awaitingVerification || profileLoading) return undefined;
+    if (carryoverUidRef.current === user.uid) return undefined;
+    const take = () => {
+      if (document.visibilityState === 'hidden') return false;
+      carryoverUidRef.current = user.uid;
+      const data = takeCarryover();
+      if (!data) return true;
+      if (data.posting) {
+        setJobDescription((current) => (current.trim() ? current : data.posting));
+        setCarriedPosting(data.posting);
+      }
+      if (data.resume && needsSetup) setCarriedResume(data.resume);
+      return true;
+    };
+    if (take()) return undefined;
+    const onVisible = () => {
+      if (take()) document.removeEventListener('visibilitychange', onVisible);
+    };
+    document.addEventListener('visibilitychange', onVisible);
+    return () => document.removeEventListener('visibilitychange', onVisible);
+  }, [user?.uid, awaitingVerification, profileLoading, needsSetup]);
+
   // Scroll-spy for the rail. Re-armed whenever the setup page mounts its sections.
   useEffect(() => {
     if (currentPage !== 'setup') return undefined;
@@ -465,6 +497,8 @@ const CVOptimizer = () => {
     setAiUserInfo('');
     setFixedUserInfo('');
     setJobDescription('');
+    setCarriedPosting('');
+    setCarriedResume(null);
     setOptimizedCv('');
     setStructuredCv(null);
     setAnalysis(null);
@@ -819,6 +853,32 @@ const CVOptimizer = () => {
       setOcrStatus('');
       // Clear the file input
       event.target.value = '';
+    }
+  };
+
+  // Builds the profile from the resume the person checked in the ATS checker, through the same
+  // server import as a scanned PDF's text (it counts as one CV import), then opens Your info so
+  // they can review it before saving, as after an upload. The text is never logged.
+  const handleUseCarriedResume = async () => {
+    if (!carriedResume || isProcessingPdf) return;
+    setPdfError('');
+    setIsProcessingPdf(true);
+    try {
+      const result = await processPdfText(carriedResume.text);
+      // Same steps as handlePdfUpload after a successful import.
+      const importedAi = withUniqueRoleIds(result.aiUserInfo);
+      jsonToFormData(result.fixedUserInfo, importedAi);
+      setAiUserInfo(importedAi);
+      setFixedUserInfo(result.fixedUserInfo);
+      setSetupTab('personal');
+      setCarriedResume(null);
+      setCurrentPage('setup');
+    } catch (error) {
+      console.error('Checker resume import error:', error?.message || error);
+      recordAppError(`Checker resume import: ${error?.message || error}`);
+      setPdfError(error?.message || 'Could not read that resume. Upload a PDF or fill in your info by hand.');
+    } finally {
+      setIsProcessingPdf(false);
     }
   };
 
@@ -1361,6 +1421,22 @@ const CVOptimizer = () => {
                       Or fill everything in by hand below. PDFs up to 10MB, including scans.
                     </p>
                   </div>
+                  {carriedResume && (
+                    <div className="mt-4 pt-4 border-t border-berry-line flex flex-col sm:flex-row sm:items-center gap-3">
+                      <button
+                        type="button"
+                        onClick={handleUseCarriedResume}
+                        disabled={isProcessingPdf}
+                        className="shrink-0 inline-flex items-center gap-2 h-11 px-[18px] rounded-[11px] border-[1.5px] border-berry bg-white text-sm font-bold text-berry hover:bg-berry-soft disabled:opacity-60 disabled:cursor-not-allowed dark:bg-transparent"
+                      >
+                        <FileText className="h-4 w-4" />
+                        Use the resume I checked
+                      </button>
+                      <p className="text-[13.5px] text-ink-muted dark:text-night-muted break-all">
+                        {carriedResume.name || 'Your resume'}, from the ATS checker.
+                      </p>
+                    </div>
+                  )}
                   {pdfError && (
                     <div className="mt-3 flex items-start gap-2 text-xs bg-danger-bg border border-danger-line text-danger-text rounded-lg p-2.5">
                       <AlertCircle className="h-4 w-4 mt-px shrink-0" />
@@ -1743,14 +1819,47 @@ const CVOptimizer = () => {
           <div className="absolute inset-0 z-10 flex items-center justify-center bg-white/80 backdrop-blur-[1px] dark:bg-night/80">
             <div className="max-w-sm rounded-2xl border border-line bg-white p-6 text-center shadow-xl dark:bg-night-raised dark:border-night-line">
               <h2 className="text-lg font-extrabold">Set up your info first</h2>
-              <p className="mt-1.5 text-sm text-ink-muted dark:text-night-muted">Add your experience once. Every tailored CV is built from it.</p>
-              <button
-                type="button"
-                onClick={() => setCurrentPage('setup')}
-                className="mt-4 h-11 px-5 rounded-xl bg-berry text-white font-bold hover:bg-berry-dark"
-              >
-                Set up your info
-              </button>
+              {carriedResume ? (
+                <>
+                  <p className="mt-1.5 text-sm text-ink-muted dark:text-night-muted">Build it from the resume you just checked. You can review everything before you save.</p>
+                  <button
+                    type="button"
+                    onClick={handleUseCarriedResume}
+                    disabled={isProcessingPdf}
+                    className="mt-4 w-full h-11 px-5 rounded-xl bg-berry text-white font-bold hover:bg-berry-dark disabled:opacity-60 inline-flex items-center justify-center gap-2"
+                  >
+                    {isProcessingPdf ? (
+                      <>
+                        <div className="animate-spin rounded-full h-4 w-4 border-2 border-white border-t-transparent" />
+                        Reading your resume...
+                      </>
+                    ) : 'Use the resume I checked'}
+                  </button>
+                  <p className="mt-1.5 text-xs text-ink-faint break-all">{carriedResume.name || 'From the ATS checker'}</p>
+                  {pdfError && (
+                    <p role="alert" className="mt-3 text-left text-xs bg-danger-bg border border-danger-line text-danger-text rounded-lg p-2.5">{pdfError}</p>
+                  )}
+                  <button
+                    type="button"
+                    onClick={() => setCurrentPage('setup')}
+                    disabled={isProcessingPdf}
+                    className="mt-3 w-full h-10 px-5 rounded-xl border border-line text-sm font-semibold text-ink hover:bg-blush disabled:opacity-60 dark:border-night-line dark:text-night-text dark:hover:bg-night-surface"
+                  >
+                    Set up your info by hand
+                  </button>
+                </>
+              ) : (
+                <>
+                  <p className="mt-1.5 text-sm text-ink-muted dark:text-night-muted">Add your experience once. Every tailored CV is built from it.</p>
+                  <button
+                    type="button"
+                    onClick={() => setCurrentPage('setup')}
+                    className="mt-4 h-11 px-5 rounded-xl bg-berry text-white font-bold hover:bg-berry-dark"
+                  >
+                    Set up your info
+                  </button>
+                </>
+              )}
             </div>
           </div>
         )}
@@ -1759,7 +1868,11 @@ const CVOptimizer = () => {
         <section aria-label="Job posting" className={`flex flex-col gap-3.5 p-4 sm:p-6 pb-20 lg:border-r border-line dark:border-night-line dark:bg-night-surface ${jdCollapsed ? 'lg:hidden' : ''}`}>
           <div className="flex items-baseline gap-2.5 flex-wrap">
             <label htmlFor="jd-input" className="text-[17px] font-extrabold tracking-tight">Job posting</label>
-            <span className="text-[13px] text-ink-muted dark:text-night-muted">Paste the whole thing, requirements included</span>
+            {carriedPosting && jobDescription === carriedPosting ? (
+              <span className="text-[13px] font-semibold text-leaf-text dark:text-leaf-light">Filled in from the ATS checker</span>
+            ) : (
+              <span className="text-[13px] text-ink-muted dark:text-night-muted">Paste the whole thing, requirements included</span>
+            )}
             <div className="flex-1" />
             {jobDescription && (
               <button

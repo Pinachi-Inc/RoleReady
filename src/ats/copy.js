@@ -17,7 +17,7 @@ export const PAGE_COPY = {
     },
     {
       q: 'Do you store or see my resume?',
-      a: 'No. Your resume is read and checked inside your browser, and the file is never uploaded. If you paste a job description, only the posting\'s text is sent to our server so a language model can pick out its keywords. We keep that keyword list for 30 days so the same posting loads faster next time. We don\'t keep the posting text, and we never receive your resume.',
+      a: 'No. Your resume is read and checked inside your browser, and the file is never uploaded. If you paste a job description, only the posting\'s text is sent to our server so a language model can pick out its keywords. We keep that keyword list for 30 days so the same posting loads faster next time. We don\'t keep the posting text, and we never receive your resume. Your browser also keeps the resume text and posting from your last check for 24 hours, so Roleberry can fill them in if you sign up. They\'re deleted once the app reads them, or on your next visit after the 24 hours are up.',
     },
     {
       q: 'What is an ATS?',

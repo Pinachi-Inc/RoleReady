@@ -4,6 +4,7 @@ import { runChecks } from './checks.js';
 import { readResumeFile, textResume } from './extract.js';
 import { basicKeywords } from './basicKeywords.js';
 import { CHECK_COPY, CATEGORY_COPY } from './copy.js';
+import { saveCarryover } from '../carryover.js';
 
 const MAX_JD = 12000;
 const MIN_JD_FOR_SERVER = 200;
@@ -15,6 +16,13 @@ const BAND_COLOR = { Strong: 'text-leaf-text', 'Needs work': 'text-warn-text', '
 const BAR_COLOR = { Strong: 'bg-leaf', 'Needs work': 'bg-warn-line', 'At risk': 'bg-danger-text' };
 
 const wordsIn = (s) => (String(s).match(/\S+/g) || []).length;
+
+// Says what src/carryover.js kept in this browser for the app.
+const carriedLine = ({ posting, resume }) => {
+  if (posting && resume) return 'This browser keeps your resume and this posting for 24 hours, so they\'re ready when you sign up.';
+  if (resume) return 'This browser keeps your resume for 24 hours, so it\'s ready when you sign up.';
+  return 'This browser keeps this posting for 24 hours, so it\'s ready when you sign up.';
+};
 
 // Asks the server for the posting's keywords; falls back to the in-browser extractor.
 async function getKeywords(jd) {
@@ -81,7 +89,7 @@ export default function AtsChecker() {
   const [dragging, setDragging] = useState(false);
   const [phase, setPhase] = useState('');
   const [result, setResult] = useState(null);
-  const [notes, setNotes] = useState({ truncated: false, reason: '', withJd: false });
+  const [notes, setNotes] = useState({ truncated: false, reason: '', withJd: false, carried: null });
   const fileRef = useRef(null);
   const jdRef = useRef(null);
   const [focusJd, setFocusJd] = useState(false);
@@ -128,8 +136,16 @@ export default function AtsChecker() {
     const r = runChecks({
       text: activeResume.text, kind: activeResume.kind, pages: activeResume.pages, meta: activeResume.meta, jd: jdText, jdResult,
     });
+    // Kept in this browser only, so the app can fill it in after sign-up (src/carryover.js).
+    const kept = saveCarryover({
+      posting: jdText,
+      resume: r.readable ? { text: activeResume.text, name: activeResume.name } : null,
+    });
     setResult(r);
-    setNotes({ truncated, reason, withJd: Boolean(jdResult) });
+    setNotes({
+      truncated, reason, withJd: Boolean(jdResult),
+      carried: kept ? { posting: Boolean(kept.posting), resume: Boolean(kept.resume) } : null,
+    });
     setStep('result');
     if (r.readable) {
       try {
@@ -330,6 +346,7 @@ function Result({ result, notes, onAnother, onAddJd, onPaste }) {
         <a href={ctaUrl(withJd ? 'result-jd' : 'result')} className="mt-4 inline-block rounded-lg bg-berry px-5 py-3 font-semibold text-white hover:bg-berry-light">
           {withJd ? 'Tailor my resume to this job' : 'Tailor my resume free'}
         </a>
+        {notes.carried && <p className="mt-3 text-sm text-night-muted">{carriedLine(notes.carried)}</p>}
       </section>
 
       {(fails.length + warns.length + tips.length) > 0 && (
