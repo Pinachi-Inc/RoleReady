@@ -43,7 +43,7 @@ const header = (cta) => `<header class="bg-ink">
 </div>
 </header>`;
 
-const footer = () => `<footer class="border-t border-line px-4 py-6 text-center text-sm text-ink-muted">
+const footer = (badges = '') => `<footer class="border-t border-line px-4 py-6 text-center text-sm text-ink-muted">
 <a href="/ats-resume-checker" class="underline hover:text-ink">Free ATS checker</a>
 <span class="mx-2">·</span>
 <a href="/tailor-resume" class="underline hover:text-ink">Resume guides</a>
@@ -55,15 +55,32 @@ const footer = () => `<footer class="border-t border-line px-4 py-6 text-center 
 <a href="/refunds" class="underline hover:text-ink">Refund Policy</a>
 <span class="mx-2">·</span>
 <a href="mailto:support@roleberry.app" class="underline hover:text-ink">Contact: support@roleberry.app</a>
+${badges}
 </footer>`;
 
-export const layout = ({ title, description, canonical, stylesheet, jsonld, cta, body, type, headExtra, scripts = '' }) => `<!doctype html>
+// ScrollLaunch and Brick Launch list the ATS checker for free in exchange for their badge on this page:
+// both fetch the listed URL (roleberry.app/ats-resume-checker) and look for it in the raw HTML.
+// Their snippets, kept unchanged so their checks find them. The landing page footer carries the
+// Findly, ToolPilot and Launchdog badges, which must stay on the home page.
+const ATS_BADGES = `<div class="mt-4 flex flex-wrap items-center justify-center gap-3">
+<a href="https://www.scrolllaunch.com/products/roleberry?ref=badge" target="_blank" rel="noopener">
+  <img src="https://www.scrolllaunch.com/api/badge/roleberry?variant=launched&theme=light"
+       alt="Roleberry - Featured on ScrollLaunch"
+       width="188" height="48" />
+</a>
+<a href="https://bricklaun.ch/ai/roleberry" target="_blank" rel="noopener">
+<img src="https://bricklaun.ch/badge/brick-launch-badge-a-light.svg"
+alt="Featured on Brick Launch" width="140" height="54" />
+</a>
+</div>`;
+
+export const layout = ({ title, description, canonical, stylesheet, jsonld, cta, body, type, headExtra, scripts = '', badges = '' }) => `<!doctype html>
 <html lang="en">
 ${head({ title, description, canonical, stylesheet, jsonld, type, headExtra })}
 <body class="font-brand bg-blush text-ink">
 ${header(cta)}
 ${body}
-${footer()}
+${footer(badges)}
 ${scripts}
 ${ANALYTICS}
 </body>
@@ -324,6 +341,7 @@ ${endCta(atsCtaUrl('end'), 'Ready to send a resume that fits the job?', 'Tailor 
   return layout({
     title, description, canonical: url, stylesheet: ctx.stylesheet, jsonld, cta, body, type: 'website', headExtra,
     scripts: `<script type="module" src="/${ats.file}"></script>`,
+    badges: ATS_BADGES,
   });
 };
 
