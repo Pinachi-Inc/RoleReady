@@ -291,6 +291,8 @@ export const atsPage = (ctx) => {
   const headExtra = [
     ...(ats.css || []).map((f) => `<link rel="stylesheet" href="/${f}" />`),
     ...(ats.preload || []).map((f) => `<link rel="modulepreload" href="/${f}" />`),
+    // What's New Today checks this page for its tag to confirm we control roleberry.app. Keep it.
+    '<meta name="whatisnew-verify" content="535a8dee9cdb0a2bfd6af19d45d55b41">',
   ].join('\n');
 
   const catHtml = ['parse', 'sections', 'content', 'match'].map((cat) => {
