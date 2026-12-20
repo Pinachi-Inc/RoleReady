@@ -58,7 +58,7 @@ const footer = (badges = '') => `<footer class="border-t border-line px-4 py-6 t
 ${badges}
 </footer>`;
 
-// ScrollLaunch and Brick Launch list the ATS checker for free in exchange for their badge on this page:
+// ScrollLaunch, Brick Launch and Twelve Tools list the ATS checker for free in exchange for their badge on this page:
 // both fetch the listed URL (roleberry.app/ats-resume-checker) and look for it in the raw HTML.
 // Their snippets, kept unchanged so their checks find them. The landing page footer carries the
 // Findly, ToolPilot and Launchdog badges, which must stay on the home page.
@@ -72,6 +72,7 @@ const ATS_BADGES = `<div class="mt-4 flex flex-wrap items-center justify-center 
 <img src="https://bricklaun.ch/badge/brick-launch-badge-a-light.svg"
 alt="Featured on Brick Launch" width="140" height="54" />
 </a>
+<a href="https://twelve.tools" target="_blank"><img src="https://twelve.tools/badge1-light.svg" alt="Featured on Twelve Tools" width="148" height="40"></a>
 </div>`;
 
 export const layout = ({ title, description, canonical, stylesheet, jsonld, cta, body, type, headExtra, scripts = '', badges = '' }) => `<!doctype html>
