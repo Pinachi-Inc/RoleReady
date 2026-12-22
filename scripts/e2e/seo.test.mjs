@@ -4,7 +4,7 @@ import { mkdtempSync, mkdirSync, writeFileSync, readFileSync, existsSync } from 
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { build } from '../seo/build.mjs';
-import { loadData } from '../seo/lib.mjs';
+import { loadData, roleH1, esc } from '../seo/lib.mjs';
 import { validateAll, validateRole } from '../seo/validate.mjs';
 
 const data = loadData();
@@ -27,7 +27,7 @@ for (const r of data.roles) {
   assert.ok(existsSync(f), `${r.slug}: page missing`);
   const html = readFileSync(f, 'utf8');
   assert.equal((html.match(/<h1[ >]/g) || []).length, 1, `${r.slug}: needs exactly one h1`);
-  assert.ok(html.includes(`How to tailor ${r.article} ${r.roleLower} resume to a job description`), `${r.slug}: h1 text`);
+  assert.ok(html.includes(esc(roleH1(r))), `${r.slug}: h1 text`);
   assert.ok(html.includes(`rel="canonical" href="https://roleberry.app/tailor-resume/${r.slug}"`), `${r.slug}: canonical`);
   assert.ok(html.includes('href="/assets/index-test.css"'), `${r.slug}: stylesheet`);
   assert.ok(html.includes(`utm_content=${r.slug}`), `${r.slug}: CTA utm`);
@@ -56,6 +56,11 @@ assert.ok(hub.includes('utm_content=hub'));
   const visible = ats.replace(/<script[\s\S]*?<\/script>/g, ' ').replace(/<style[\s\S]*?<\/style>/g, ' ').replace(/<[^>]+>/g, ' ');
   const words = (visible.match(/\S+/g) || []).length;
   assert.ok(words >= 1000, `ats page has ${words} visible words, needs 1,000`);
+  assert.ok(ats.includes('How to match your resume to a job description'));
+  const teller = readFileSync(join(out, 'tailor-resume', 'bank-teller', 'index.html'), 'utf8');
+  assert.ok(teller.includes('<title>Bank Teller Resume Example'), 'role title');
+  assert.ok(teller.includes('Sample bank teller job description'));
+  assert.ok(teller.includes('Bank Teller resume skills, before and after'));
   assert.ok(!existsSync(join(out, '.vite')), '.vite manifest folder must be removed');
   assert.equal((map.match(/<loc>/g) || []).length, 57, 'sitemap has 57 URLs');
   assert.ok(map.includes('https://roleberry.app/ats-resume-checker</loc>'));

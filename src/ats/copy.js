@@ -3,13 +3,19 @@
 // no invented statistics, no claims about how a specific real ATS works, US spelling.
 
 export const PAGE_COPY = {
-  updated: '2026-12-08',
+  updated: '2026-12-22',
   scoreIntro:
     'Each check passes, warns or fails. A pass earns its full points, a warning earns half, and a fail earns none. Tips are suggestions and don\'t change the score. The points add up within four categories, weighted like this:',
   scoreHonest:
     'This is Roleberry\'s checklist, not a number any applicant tracking system gives your resume. Most ATS don\'t reject a resume on a score; recruiters search, filter and read. A high score means your resume is easy to parse and uses the posting\'s language, which makes it easier to find in those searches.',
   tailorPitch:
     'Fixing format takes ten minutes. Rewriting every bullet around each new posting takes much longer. Roleberry does that part: paste a job posting and it rewrites your resume and cover letter around it, using only your real experience. First 5 runs free, no card needed.',
+  matchSteps: [
+    { title: 'Check it with the whole posting', body: 'Upload your resume and paste the full job description, including the requirements. The checker lists which of the posting\'s keywords your resume has and which are missing.' },
+    { title: 'Sort the missing words', body: 'Some you have under another name, some you forgot to mention, and some you don\'t have. Only the first two belong on your resume.' },
+    { title: 'Show them in your bullets', body: 'Put each true keyword in a bullet about work where you used it, then in your skills section. A keyword with an example behind it is more convincing than one in a list.' },
+    { title: 'Check again', body: 'Upload the new version with the same posting. Stop when the required terms that are true for you are covered. You don\'t need every keyword.' },
+  ],
   faq: [
     {
       q: 'Is this ATS checker really free?',

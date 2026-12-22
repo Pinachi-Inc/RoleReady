@@ -5,7 +5,7 @@
   "article": "a",
   "family": "software-it",
   "updated": "2026-12-05",
-  "metaDescription": "See how to tailor a DevOps engineer resume to a job description, with a sample Kubernetes and Terraform posting, a before and after example and keywords.",
+  "metaDescription": "DevOps engineer resume example tailored to a job description, with a sample Kubernetes and Terraform posting, before and after bullets, skills and keywords.",
   "intro": [
     "DevOps postings combine a long tool list with a short list of real worries: deployments that break, servers nobody can reproduce, and incidents that repeat. A reviewer wants to see which of those you have fixed, in which environment, and how you know it worked. A flat list of tools does not show it.",
     "This guide uses a sample posting for a platform team, and a fictional engineer named Viktor. His generic resume names tools. The tailored version connects each one to a deployment, an incident or a cost, using only what he did on his team."

@@ -21,8 +21,9 @@ Document version: 1.0 (2026-12-17)
 - **Sign-in:** Google, GitHub, or email and password (verified emails only).
 - **Free, no-login tool:** ATS resume checker at /ats-resume-checker. The resume is read in the
   browser and never uploaded; only a pasted posting goes to the server.
-- **SEO pages:** 50 "how to tailor a {role} resume" guides plus a hub at /tailor-resume
-  (live 2026-12-04). Built as static HTML from `seo/roles/*.json` by `scripts/seo/build.mjs`.
+- **SEO pages:** 50 role guides titled "{Role} resume example" (retitled 2026-12-22 from "how to
+  tailor a {role} resume", because 12 of 13 Search Console queries wanted a role's resume) plus a
+  hub at /tailor-resume (live 2026-12-04). Built as static HTML from `seo/roles/*.json` by `scripts/seo/build.mjs`.
   A CI validator (`scripts/seo/validate.mjs`) blocks thin, duplicate or ungrounded pages.
 
 ## Target Audience
