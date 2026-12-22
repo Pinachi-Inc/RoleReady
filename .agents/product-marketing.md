@@ -25,6 +25,8 @@ Document version: 1.0 (2026-12-17)
   tailor a {role} resume", because 12 of 13 Search Console queries wanted a role's resume) plus a
   hub at /tailor-resume (live 2026-12-04). Built as static HTML from `seo/roles/*.json` by `scripts/seo/build.mjs`.
   A CI validator (`scripts/seo/validate.mjs`) blocks thin, duplicate or ungrounded pages.
+- **Tool and guide pages** (`seo/pages.json`): /workday-resume-checker, /ai-resume-tailor,
+  /job-description-keyword-finder (free, no login) and /resume-tailoring-prompts.
 
 ## Target Audience
 

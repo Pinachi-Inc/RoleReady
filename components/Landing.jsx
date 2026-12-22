@@ -284,6 +284,10 @@ const Landing = () => (
     <footer className="border-t border-line px-4 py-6 text-center text-sm text-ink-muted">
       <a href="/ats-resume-checker" className="underline hover:text-ink">Free ATS checker</a>
       <span className="mx-2">·</span>
+      <a href="/job-description-keyword-finder" className="underline hover:text-ink">Keyword finder</a>
+      <span className="mx-2">·</span>
+      <a href="/ai-resume-tailor" className="underline hover:text-ink">AI resume tailor</a>
+      <span className="mx-2">·</span>
       <a href="/tailor-resume" className="underline hover:text-ink">Resume guides</a>
       <span className="mx-2">·</span>
       <a href="/privacy" className="underline hover:text-ink">Privacy Policy</a>

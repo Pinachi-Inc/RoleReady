@@ -1,0 +1,659 @@
+[
+  {
+    "slug": "workday-resume-checker",
+    "crumb": "Workday resume checker",
+    "campaign": "workday-checker",
+    "updated": "2026-12-22",
+    "tool": "checker",
+    "app": true,
+    "title": "Free Workday Resume Checker (No Sign-Up) | Roleberry",
+    "metaDescription": "Check your resume before you use Autofill with Resume on a Workday career site. Find parsing problems and missing keywords. Free, no sign-up.",
+    "h1": "Free Workday resume checker",
+    "lead": "Applying through a Workday career site? Check that your resume reads cleanly before you upload it, and see which keywords from the posting are missing. No sign-up, and your resume never leaves your browser.",
+    "note": "Roleberry isn't affiliated with Workday. This tool runs our own checks on your file. It doesn't connect to Workday, and its score isn't one an employer will see.",
+    "sections": [
+      {
+        "h2": "What Workday does with your resume",
+        "blocks": [
+          {
+            "p": "Many Workday career sites offer a button called Autofill with Resume. Workday reads your file and copies parts of it into the application form. The University of Washington, which hires through Workday, tells applicants that this fills in some of their education and work history, and that they still need to review each field."
+          },
+          {
+            "p": "Workday's own administrator guide has a short page on resume parsing. Three points in it matter to applicants:"
+          },
+          {
+            "ul": [
+              "The result can vary with the resume's format and the order of its words.",
+              "Resumes without images or image-based styles give the best results.",
+              "Parsing doesn't fill in the Skills or Languages fields. If your application has them, check them yourself."
+            ]
+          },
+          {
+            "p": "Workday also says its AI can suggest skills based on your resume, and that you choose whether to include them. Employers can hide resume parsing from outside applicants, so some Workday applications won't offer Autofill at all."
+          }
+        ]
+      },
+      {
+        "h2": "How to format a resume for Workday",
+        "blocks": [
+          {
+            "p": "Workday's advice is to avoid images, and it says word order affects the result. The habits below follow from that, and the checker above tests for most of them."
+          },
+          {
+            "ol": [
+              {
+                "title": "Use one column",
+                "body": "In a two-column design, software can read straight across the page and join a sidebar line to the job beside it. One column keeps the words in the order you meant."
+              },
+              {
+                "title": "Keep everything as real text",
+                "body": "Don't put your name, headings or skill ratings in graphics. If you can't select a word with your cursor in the PDF, assume software can't read it."
+              },
+              {
+                "title": "Write every job the same way",
+                "body": "Put the title, employer, location and dates in the same order for each role, with the bullets underneath. The form has a separate box for each of these, so make them easy to tell apart."
+              },
+              {
+                "title": "Use plain section headings",
+                "body": "Experience, Education and Skills are safer than My journey or What I bring."
+              },
+              {
+                "title": "Give month and year for each role",
+                "body": "Application forms usually ask for both. Writing Mar 2021 to Present on the resume saves you from fixing half-filled dates later."
+              },
+              {
+                "title": "Keep contact details in the page body",
+                "body": "Some parsers skip a Word document's header and footer, so put your email and phone in the first lines of the page."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "h2": "What to review after Autofill",
+        "blocks": [
+          {
+            "p": "Autofill saves typing, but the form is part of your application too. Before you submit, go through these fields:"
+          },
+          {
+            "table": {
+              "head": [
+                "Field",
+                "What to look for"
+              ],
+              "rows": [
+                [
+                  "Job title and company",
+                  "Swapped values, or two jobs merged into one entry"
+                ],
+                [
+                  "Dates",
+                  "Missing months, and a current job that has been given an end date"
+                ],
+                [
+                  "Role description",
+                  "Bullets cut off, run together or placed under the wrong job"
+                ],
+                [
+                  "Education",
+                  "The degree and school in the right boxes, and no training course listed as a degree"
+                ],
+                [
+                  "Skills",
+                  "Whether it is empty, and whether any suggested skills are true for you"
+                ],
+                [
+                  "Attachments",
+                  "The version of your resume you tailored for this job, not an older one"
+                ]
+              ]
+            }
+          },
+          {
+            "p": "Take your time here. The University of Washington warns applicants that they can't edit an application after submitting it. If you spot a mistake there, you have to delete the application and apply again."
+          }
+        ]
+      },
+      {
+        "h2": "Does Workday reject resumes automatically?",
+        "blocks": [
+          {
+            "p": "Workday says its AI doesn't make hiring decisions. It says the tools compare the qualifications in an application with the ones the employer listed, and show how well they match. What happens next depends on the employer, and so do the required questions you answer along the way."
+          },
+          {
+            "p": "So a high score on any checker, including this one, won't get you through on its own. What helps is an application that shows your real qualifications clearly, in the words the posting uses. If you have the experience but call it something else, change the wording. If you don't have it, leave it out."
+          }
+        ]
+      }
+    ],
+    "midCta": {
+      "heading": "Applying to several Workday jobs?",
+      "text": "Each one needs its own application, and each posting asks for something different. Paste a posting into Roleberry and it rewrites your resume and cover letter around it, using only your real experience. First 5 runs free, no card needed.",
+      "button": "Tailor my resume"
+    },
+    "endCta": {
+      "heading": "Got a Workday posting open in another tab?",
+      "button": "Tailor my resume to it"
+    },
+    "faq": [
+      {
+        "q": "Is this the score employers see in Workday?",
+        "a": "No. The score comes from Roleberry's own checklist: whether text can be read from your file, whether the usual sections are there, how specific your bullets are and, if you paste a posting, how many of its keywords you use. We have no access to Workday or to any employer's settings."
+      },
+      {
+        "q": "Should I upload a PDF or a Word file to Workday?",
+        "a": "Follow the posting if it names a format. The University of Wisconsin-Madison, for example, lists both .pdf and .doc among the file types its Workday application accepts. Whichever you use, make sure it holds real text and a simple layout."
+      },
+      {
+        "q": "Do I have to use Autofill with Resume?",
+        "a": "Not always. The University of Washington's site also offers Apply Manually, where you type everything yourself, and Use My Last Application, which copies your education and work history from your previous application there. If Autofill makes a mess of your resume, typing it in may be quicker than fixing it."
+      },
+      {
+        "q": "What is Workday Candidate Profile?",
+        "a": "It's a reusable profile that Workday announced in October 2026 and expects to release in early 2027. Workday says it will prefill up to 80% of standard fields across the career sites it hosts, and that you can review your details before submitting. You'll still answer each employer's own questions."
+      },
+      {
+        "q": "Do you store my resume?",
+        "a": "No. The file is read inside your browser and never uploaded. If you paste a job description, only that text goes to our server, so a language model can pick out its keywords. Your browser keeps your last check for 24 hours so Roleberry can fill it in if you sign up."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Workday Administrator Guide: Concept: Resume Parsing",
+        "url": "https://doc.workday.com/admin-guide/en-us/human-capital-management/recruiting/candidates/set-up-prospects-and-candidates/hdc1552497830785.html"
+      },
+      {
+        "label": "Workday: How Workday's AI recruiting tools work",
+        "url": "https://blog.workday.com/en-us/demystifying-ai-hiring-clarifying-how-workdays-recruiting-tools-work.html"
+      },
+      {
+        "label": "Workday: Workday Candidate Profile announcement",
+        "url": "https://blog.workday.com/en-us/workday-candidate-profile.html"
+      },
+      {
+        "label": "University of Washington: How to apply",
+        "url": "https://www.washington.edu/jobs/before-applying/how-to-apply/"
+      },
+      {
+        "label": "University of Wisconsin-Madison: Workday application FAQ",
+        "url": "https://jobs.wisc.edu/faq-workday"
+      }
+    ],
+    "related": [
+      "ats-resume-checker",
+      "job-description-keyword-finder",
+      "ai-resume-tailor",
+      "tailor-resume"
+    ]
+  },
+  {
+    "slug": "ai-resume-tailor",
+    "crumb": "AI resume tailor",
+    "campaign": "ai-resume-tailor",
+    "updated": "2026-12-22",
+    "tool": null,
+    "app": true,
+    "title": "AI Resume Tailor: Fit Your Resume to Any Job | Roleberry",
+    "metaDescription": "Paste a job description and AI rewrites your resume and cover letter to fit it, using only your real experience. First 5 runs free, no card needed.",
+    "h1": "AI resume tailor that sticks to your real experience",
+    "lead": "Paste a job description and get a resume and cover letter rewritten around it, using only what you've actually done. Your first 5 runs are free, and you don't need a card.",
+    "heroCta": "Tailor my resume free",
+    "sections": [
+      {
+        "h2": "How it works",
+        "blocks": [
+          {
+            "ol": [
+              {
+                "title": "Add your profile once",
+                "body": "Upload your current resume as a PDF or fill in your experience by hand. Roleberry keeps it for every application after that."
+              },
+              {
+                "title": "Paste the job description",
+                "body": "Copy the whole posting, including the requirements. Roleberry picks out the skills, tools and qualifications it asks for."
+              },
+              {
+                "title": "Check it and download the PDFs",
+                "body": "You get a resume rewritten for that job, a cover letter to go with it, and a list of the posting's keywords your resume doesn't cover. Read both documents before you send them."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "h2": "What the AI changes, and what it leaves alone",
+        "blocks": [
+          {
+            "p": "Tailoring means choosing and rewording what's already true. This is where Roleberry draws the line:"
+          },
+          {
+            "table": {
+              "head": [
+                "Part of your resume",
+                "What happens to it"
+              ],
+              "rows": [
+                [
+                  "Summary",
+                  "Rewritten around the advertised role, using your own experience"
+                ],
+                [
+                  "Bullets under each job",
+                  "Reworded to bring out the work this posting asks about, in its terms where they fit"
+                ],
+                [
+                  "Skills",
+                  "Chosen and ordered for this job"
+                ],
+                [
+                  "Employers, job titles and dates",
+                  "Kept exactly as you saved them"
+                ],
+                [
+                  "Your numbers",
+                  "Kept, though they may be rounded in the text"
+                ],
+                [
+                  "Requirements you don't meet",
+                  "Left out of the resume, and shown to you as missing"
+                ]
+              ]
+            }
+          },
+          {
+            "p": "AI can still get things wrong, so check every line against what you did. If a sentence would be hard to explain in an interview, change it."
+          }
+        ]
+      },
+      {
+        "h2": "An example: one project manager, one posting",
+        "blocks": [
+          {
+            "p": "We wrote this example by hand for our guides, with a fictional candidate and employer, to show what good tailoring looks like. The posting is for a project manager who can run several renovation projects, build schedules in Procore and handle subcontractors."
+          },
+          {
+            "table": {
+              "head": [
+                "Before",
+                "After"
+              ],
+              "rows": [
+                [
+                  "Managed multiple construction projects",
+                  "Managed up to four renovation projects at once with budgets between 150,000 and 900,000 dollars, finishing 11 of 14 on or ahead of schedule over two years"
+                ],
+                [
+                  "Tracked budgets and schedules",
+                  "Built and updated schedules in Procore and held a weekly site meeting"
+                ],
+                [
+                  "Coordinated with subcontractors and clients",
+                  "Coordinated about a dozen subcontractors and scheduled inspections"
+                ]
+              ]
+            }
+          },
+          {
+            "p": "Nothing in the second column is new experience. The first version just left it out. See the [full project manager example](/tailor-resume/project-manager), or [find your own job](/tailor-resume) in our 50 guides."
+          }
+        ]
+      },
+      {
+        "h2": "AI tailor, chatbot or by hand?",
+        "blocks": [
+          {
+            "table": {
+              "head": [
+                "",
+                "Good for",
+                "Watch out for"
+              ],
+              "rows": [
+                [
+                  "By hand",
+                  "One or two jobs you care about most",
+                  "It takes a long time to repeat for every posting"
+                ],
+                [
+                  "ChatGPT or Claude",
+                  "People who like steering the wording themselves",
+                  "You supply the prompts and your history, check for invented details and do the layout"
+                ],
+                [
+                  "Roleberry",
+                  "Applying to many jobs with one saved profile",
+                  "You still need to read the result before you send it"
+                ]
+              ]
+            }
+          },
+          {
+            "p": "If you'd rather use a chatbot, we've published [the prompts we'd use](/resume-tailoring-prompts). They're free to copy."
+          }
+        ]
+      },
+      {
+        "h2": "What it costs",
+        "blocks": [
+          {
+            "p": "The Free plan gives you 5 runs in total, and each run makes one tailored resume, with a cover letter if you want one. Pro is $12 a month for 1,000 runs a month and up to 3 saved profiles. Max is $49 a month for unlimited runs within a fair-use cap, unlimited profiles and extra resume templates. You can cancel at any time."
+          }
+        ]
+      }
+    ],
+    "midCta": null,
+    "endCta": {
+      "heading": "Try it on a job you want",
+      "button": "Tailor my resume free"
+    },
+    "faq": [
+      {
+        "q": "Is it really free?",
+        "a": "The first 5 runs are, with no card. After that you need a paid plan to keep going. The [ATS resume checker](/ats-resume-checker) and the [keyword finder](/job-description-keyword-finder) are free and don't need an account."
+      },
+      {
+        "q": "Will it make things up?",
+        "a": "It's told to use only the experience in your profile and to leave out requirements you don't meet. Your employers, job titles and dates come straight from what you saved, so the AI doesn't write them. No AI is perfect though, so read the result before you send it."
+      },
+      {
+        "q": "Will a tailored resume get past an ATS?",
+        "a": "Nobody can promise that. Tailoring puts your matching experience in the posting's own words, which makes it easier for a recruiter to find and recognize. A person still decides."
+      },
+      {
+        "q": "Should I tailor my resume for every job?",
+        "a": "Tailor it for every job you'd be glad to get. If two postings ask for nearly the same things, one version can cover both. The summary, the first few bullets and the skills section usually matter most."
+      },
+      {
+        "q": "What happens to my data?",
+        "a": "Your profile is saved to your account. To write a resume, your profile and the posting are sent to a third-party AI model. We don't sell your data or use it to train our own models. The [Privacy Policy](/privacy) has the details."
+      }
+    ],
+    "sources": [],
+    "related": [
+      "ats-resume-checker",
+      "job-description-keyword-finder",
+      "resume-tailoring-prompts",
+      "tailor-resume"
+    ]
+  },
+  {
+    "slug": "job-description-keyword-finder",
+    "crumb": "Job description keyword finder",
+    "campaign": "keyword-finder",
+    "updated": "2026-12-22",
+    "tool": "keywords",
+    "app": true,
+    "title": "Free Job Description Keyword Finder | Roleberry",
+    "metaDescription": "Paste a job description and get the skills, tools and qualifications it asks for, with the required ones marked. Free keyword finder, no sign-up.",
+    "h1": "Free job description keyword finder",
+    "lead": "Paste a job posting and get the skills, tools and qualifications it asks for, with the required ones marked. No sign-up.",
+    "sections": [
+      {
+        "h2": "What it picks out",
+        "blocks": [
+          {
+            "p": "The finder looks for hard requirements: tools, software, methods, certifications, licenses, degrees and skills specific to the role. It lists up to 25, and every one of them appears in the posting, so you're copying the employer's wording and not a guess at it."
+          },
+          {
+            "p": "It skips words like communication, teamwork and fast-paced. They're in so many postings that adding them to your resume says very little. It also skips the company name, the location and the benefits."
+          },
+          {
+            "p": "A term is marked as required when the posting calls it required, a must-have or a minimum qualification. Everything else is listed separately, including anything the posting calls preferred or a plus."
+          }
+        ]
+      },
+      {
+        "h2": "How to use the keywords on your resume",
+        "blocks": [
+          {
+            "ol": [
+              {
+                "title": "Cross out what isn't true",
+                "body": "Go through the list and remove anything you haven't done or used. You could be asked about any word on your resume."
+              },
+              {
+                "title": "Start with the required terms",
+                "body": "For each one, find the job or project where you used it. If you have it but your resume calls it something else, switch to the posting's word."
+              },
+              {
+                "title": "Put it in a bullet first",
+                "body": "A bullet that shows you using QuickBooks to close the books each month says more than QuickBooks in a list. Add it to your skills section as well."
+              },
+              {
+                "title": "Write out short forms once",
+                "body": "If the posting says electronic health records (EHR), use both forms once so that a search for either one finds you."
+              },
+              {
+                "title": "Stop when it's covered",
+                "body": "Once or twice per term is plenty. Repeating a keyword makes the resume harder to read, and hiding keywords in white text is a trick recruiters know about."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "h2": "Example: finding keywords by hand",
+        "blocks": [
+          {
+            "p": "You can do this without a tool. Read the posting once, then mark every noun you could be tested on. Here are four lines from a made-up medical receptionist posting:"
+          },
+          {
+            "table": {
+              "head": [
+                "The posting says",
+                "Keywords",
+                "Where they go"
+              ],
+              "rows": [
+                [
+                  "Two years of front desk experience in a medical office required",
+                  "front desk, medical office",
+                  "Summary, and the first bullet of the matching job"
+                ],
+                [
+                  "Schedule patients and verify insurance in Epic",
+                  "Epic, insurance verification, scheduling",
+                  "A bullet that says how many patients or calls you handled"
+                ],
+                [
+                  "Knowledge of HIPAA rules",
+                  "HIPAA",
+                  "Skills section, or a line about the training you completed"
+                ],
+                [
+                  "Bilingual in English and Spanish is a plus",
+                  "Spanish",
+                  "Skills or languages, with your real level"
+                ]
+              ]
+            }
+          },
+          {
+            "p": "Notice what isn't in the middle column: friendly, organized and team player. You can show those through your work, but they aren't what a recruiter would search for."
+          }
+        ]
+      },
+      {
+        "h2": "What to do next",
+        "blocks": [
+          {
+            "p": "To see which of these keywords your resume already has, run it through the [free ATS resume checker](/ats-resume-checker) with the same posting. To see how a tailored resume uses them, look at the [examples by job](/tailor-resume)."
+          }
+        ]
+      }
+    ],
+    "midCta": {
+      "heading": "Found the keywords? Now put them to work",
+      "text": "Paste the same posting into Roleberry and it rewrites your resume and cover letter around it, using only your real experience. First 5 runs free, no card needed.",
+      "button": "Tailor my resume"
+    },
+    "endCta": {
+      "heading": "Ready to use these keywords honestly?",
+      "button": "Tailor my resume free"
+    },
+    "faq": [
+      {
+        "q": "Is the keyword finder free?",
+        "a": "Yes, with no account. To stop abuse, there's a limit on how many postings you can run in ten minutes and in a day, and it's high enough for a normal job search. If you reach it, or our server is busy, the tool switches to a simpler method that runs in your browser and may miss some terms."
+      },
+      {
+        "q": "Do you keep the job description?",
+        "a": "No. The text is sent to our server so a language model can read it. We keep the resulting keyword list for 30 days so the same posting loads faster next time, but not the posting itself."
+      },
+      {
+        "q": "How many keywords should my resume have?",
+        "a": "There's no magic number. Aim to cover every required term that's true for you, then add the preferred ones you can back up. If you're missing most of the required list, the job may not be a close match."
+      },
+      {
+        "q": "Why is a keyword I expected missing?",
+        "a": "The finder keeps to the 25 most important terms and leaves out soft skills. A short posting also gives it less to work with. Paste the whole posting, including the requirements, and read it yourself too."
+      },
+      {
+        "q": "Can I use it for several job descriptions?",
+        "a": "Yes, one at a time. If you're looking at one type of job, try three or four postings and note the terms that keep coming up. Those belong on your main resume."
+      }
+    ],
+    "sources": [],
+    "related": [
+      "ats-resume-checker",
+      "ai-resume-tailor",
+      "resume-tailoring-prompts",
+      "tailor-resume"
+    ]
+  },
+  {
+    "slug": "resume-tailoring-prompts",
+    "crumb": "Resume tailoring prompts",
+    "campaign": "resume-prompts",
+    "updated": "2026-12-22",
+    "tool": null,
+    "app": false,
+    "title": "ChatGPT and Claude Prompts to Tailor Your Resume | Roleberry",
+    "metaDescription": "Five prompts to tailor your resume to a job description with ChatGPT or Claude, including one that checks for made-up experience. Free to copy.",
+    "h1": "Prompts to tailor your resume with ChatGPT or Claude",
+    "lead": "Five prompts to copy, in the order to use them. They work in ChatGPT, Claude or any similar chatbot, and one of them is there to catch anything the AI made up.",
+    "sections": [
+      {
+        "h2": "Before you start",
+        "blocks": [
+          {
+            "ul": [
+              "Copy the whole job description, including the requirements at the bottom.",
+              "Write down more than your resume says. List the tools, numbers and projects for each job, even the ones you left out. The AI can only use what you give it.",
+              "Take out your phone number, email and street address. The chatbot doesn't need them.",
+              "Use one chat per job, so details from one posting don't end up in the next."
+            ]
+          },
+          {
+            "p": "Use the prompts one at a time. A single request to tailor my resume tends to give you a smooth rewrite that's hard to check. Smaller steps show you what changed and why."
+          }
+        ]
+      },
+      {
+        "h2": "Prompt 1: Find what the job really asks for",
+        "blocks": [
+          {
+            "prompt": "Read the job description below. Make two lists, copying the wording exactly from the posting:\n1. Required: skills, tools, certifications and experience the posting says you must have.\n2. Preferred: anything it calls a plus, preferred or nice to have.\nLeave out soft skills and company benefits. Then tell me the three things this employer seems to care about most, and quote the line that makes you think so.\n\nJOB DESCRIPTION:\n[paste it here]"
+          },
+          {
+            "p": "Read the answer against the posting. If the three priorities look wrong to you, say so before you go on, because the next steps build on them."
+          }
+        ]
+      },
+      {
+        "h2": "Prompt 2: Match it to your experience",
+        "blocks": [
+          {
+            "prompt": "Below is my work history. For each item on the Required and Preferred lists, tell me one of three things:\n- MATCH: I clearly have it. Quote the line that proves it.\n- ASK: I might have it, but my notes don't say. Ask me one short question.\n- GAP: nothing in my history supports it.\nDon't guess, and don't rewrite anything yet.\n\nMY WORK HISTORY:\n[paste your notes and your current resume here]"
+          },
+          {
+            "p": "Answer the questions honestly. This is the most useful step, because it often brings back work you forgot to mention. Leave the gaps as gaps."
+          }
+        ]
+      },
+      {
+        "h2": "Prompt 3: Rewrite the resume",
+        "blocks": [
+          {
+            "prompt": "Now tailor my resume to this job. Rules:\n- Use only facts from my work history and my answers. Don't add tools, numbers, duties or results I didn't give you.\n- Keep my employers, job titles and dates exactly as they are.\n- Put the most relevant bullets first under each job, and cut the ones that don't help.\n- Use the posting's own words where they honestly describe what I did.\n- Start each bullet with a verb. Keep it to one or two lines.\n- Write a two-sentence summary for this role. No buzzwords.\n- Don't mention the gaps.\nAfter the resume, list every bullet you changed and which requirement it answers."
+          },
+          {
+            "p": "The list at the end lets you check the work quickly. If a bullet doesn't answer anything in the posting, ask for the original back."
+          }
+        ]
+      },
+      {
+        "h2": "Prompt 4: Check for made-up details",
+        "blocks": [
+          {
+            "prompt": "Act as a strict fact-checker. Compare the tailored resume with my original work history, line by line. Make a table with three columns: the claim, the line in my history that supports it, and a verdict of SUPPORTED, STRETCHED or NOT SUPPORTED. Include every number, tool, job title and result. Then rewrite only the lines that are STRETCHED or NOT SUPPORTED so they match my history."
+          },
+          {
+            "p": "Don't skip this one. Chatbots can turn helped with into led, or add a percentage nobody gave them. For a more independent check, open a new chat and paste in both versions. Then read it yourself, because the checker can be wrong too."
+          }
+        ]
+      },
+      {
+        "h2": "Prompt 5: Write the cover letter",
+        "blocks": [
+          {
+            "prompt": "Write a cover letter for this job in three short paragraphs, under 250 words.\n1. Which role I'm applying for and the strongest reason I fit it.\n2. One real example from my history that answers the employer's top priority: the situation, what I did and what happened.\n3. One specific thing in the posting that interests me, and a simple closing line.\nUse only facts from my history. Write plainly, the way a person talks. Don't repeat my resume bullets word for word."
+          },
+          {
+            "p": "Change at least the last paragraph yourself. Why you want the job is the one thing the AI can't know."
+          }
+        ]
+      },
+      {
+        "h2": "What the prompts can't do",
+        "blocks": [
+          {
+            "ul": [
+              "They don't fix the layout. You'll need to paste the text into a clean, single-column template. Our [free ATS checker](/ats-resume-checker) can tell you whether the finished file reads properly.",
+              "They don't remember you reliably. Expect to paste your work history again for each job.",
+              "They don't replace your own judgment. You're the only one who knows whether a line is true."
+            ]
+          }
+        ]
+      }
+    ],
+    "midCta": {
+      "heading": "Doing this for more than a few jobs?",
+      "text": "Roleberry keeps your work history and does these steps for each posting you paste. You get a tailored resume and cover letter as PDFs, written only from your real experience. First 5 runs free, no card needed.",
+      "button": "Tailor my resume"
+    },
+    "endCta": {
+      "heading": "Skip the copying and pasting",
+      "button": "Tailor my resume free"
+    },
+    "faq": [
+      {
+        "q": "Is ChatGPT or Claude better for tailoring a resume?",
+        "a": "Either can do this well with clear rules and full details about your work. If you have access to both, run the same posting through each and keep the version you'd be happier defending in an interview."
+      },
+      {
+        "q": "Will employers know I used AI?",
+        "a": "They may suspect it if the text is full of vague praise or sounds like everyone else's. Specific facts, real numbers and your own wording fix most of that. If an application asks whether you used AI, answer truthfully."
+      },
+      {
+        "q": "Is it safe to paste my resume into a chatbot?",
+        "a": "Take out your contact details first, and leave out anything confidential about past employers, such as client names or unreleased numbers. Check the chatbot's privacy settings too, including whether your chats can be used for training."
+      },
+      {
+        "q": "Can I use one prompt instead of five?",
+        "a": "You can put prompts 1 to 3 together, but keep the fact check separate. It's harder to spot an invented detail when the same reply both writes the resume and approves it."
+      },
+      {
+        "q": "Where can I see a finished example?",
+        "a": "Our [resume guides](/tailor-resume) cover 50 jobs. Each has a sample posting and a before and after resume, with a reason for every change. The examples are fictional and written to show the method."
+      }
+    ],
+    "sources": [],
+    "related": [
+      "ai-resume-tailor",
+      "job-description-keyword-finder",
+      "ats-resume-checker",
+      "tailor-resume"
+    ]
+  }
+]

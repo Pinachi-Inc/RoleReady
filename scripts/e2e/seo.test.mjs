@@ -4,7 +4,7 @@ import { mkdtempSync, mkdirSync, writeFileSync, readFileSync, existsSync } from 
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { build } from '../seo/build.mjs';
-import { loadData, roleH1, esc } from '../seo/lib.mjs';
+import { loadData, roleH1, esc, inline } from '../seo/lib.mjs';
 import { validateAll, validateRole } from '../seo/validate.mjs';
 
 const data = loadData();
@@ -62,7 +62,7 @@ assert.ok(hub.includes('utm_content=hub'));
   assert.ok(teller.includes('Sample bank teller job description'));
   assert.ok(teller.includes('Bank Teller resume skills, before and after'));
   assert.ok(!existsSync(join(out, '.vite')), '.vite manifest folder must be removed');
-  assert.equal((map.match(/<loc>/g) || []).length, 57, 'sitemap has 57 URLs');
+  assert.equal((map.match(/<loc>/g) || []).length, 61, 'sitemap has 61 URLs');
   assert.ok(map.includes('https://roleberry.app/ats-resume-checker</loc>'));
   const role = readFileSync(join(out, 'tailor-resume', data.roles[0].slug, 'index.html'), 'utf8');
   assert.ok(role.includes('href="/ats-resume-checker"'), 'role page links to the checker');
@@ -72,6 +72,33 @@ assert.ok(hub.includes('utm_content=hub'));
   mkdirSync(join(bare, '.vite'));
   writeFileSync(join(bare, '.vite', 'manifest.json'), '{}');
   assert.throws(() => build({ out: bare }), /ATS entry missing/);
+}
+
+// The tool and guide pages from seo/pages.json.
+{
+  const read = (slug) => readFileSync(join(out, slug, 'index.html'), 'utf8');
+  assert.equal(data.pages.length, 4);
+  for (const p of data.pages) {
+    const html = read(p.slug);
+    assert.equal((html.match(/<h1[ >]/g) || []).length, 1, `${p.slug}: exactly one h1`);
+    assert.ok(html.includes(`rel="canonical" href="https://roleberry.app/${p.slug}"`), `${p.slug}: canonical`);
+    assert.ok(html.includes(`utm_campaign=${p.campaign}&amp;utm_content=end`), `${p.slug}: CTA campaign`);
+    assert.ok(html.includes('application/ld+json'), `${p.slug}: JSON-LD`);
+    assert.ok(html.includes(p.app ? '"WebApplication"' : '"Article"'), `${p.slug}: JSON-LD type`);
+    assert.ok(!html.includes('id="root"'), `${p.slug}: must not be the SPA shell`);
+    assert.ok(!html.includes(']('), `${p.slug}: unrendered link`);
+    assert.equal(html.includes('id="ats-tool"'), p.tool === 'checker', `${p.slug}: checker mount`);
+    assert.equal(html.includes('id="keyword-tool"'), p.tool === 'keywords', `${p.slug}: finder mount`);
+    assert.equal(html.includes('src="/assets/ats-test.js"'), Boolean(p.tool), `${p.slug}: tool script`);
+    assert.ok(!html.includes('whatisnew') && !html.includes('scrolllaunch'), `${p.slug}: no badges`);
+    assert.ok(map.includes(`https://roleberry.app/${p.slug}</loc>`), `sitemap has ${p.slug}`);
+  }
+  assert.ok(read('workday-resume-checker').includes('data-campaign="workday-checker"'));
+  assert.ok(read('resume-tailoring-prompts').includes('[paste it here]'));
+  assert.ok(read('ats-resume-checker').includes('whatisnew-verify'));
+
+  assert.equal(inline('[<img onerror=x>](/signup)'), `<a href="/signup" class="font-semibold text-berry underline">${esc('<img onerror=x>')}</a>`);
+  assert.equal(inline('[x](javascript:alert(1))'), '[x](javascript:alert(1))');
 }
 
 // The validator must catch a bad page: one banned phrase and only 3 bullets.

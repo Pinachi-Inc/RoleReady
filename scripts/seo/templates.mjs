@@ -1,5 +1,5 @@
 // HTML templates for the SEO guide pages. Plain template strings, no dependencies.
-import { SITE, esc, mark, ctaUrl, roleTitle, roleH1, TEMPLATE_UPDATED, laterDate, HUB_TITLE, prettyDate, titleCase } from './lib.mjs';
+import { SITE, esc, mark, inline, ctaUrl, roleTitle, roleH1, TEMPLATE_UPDATED, laterDate, HUB_TITLE, prettyDate, titleCase } from './lib.mjs';
 import { CHECK_DEFS, WEIGHTS } from '../../src/ats/checks.js';
 import { CHECK_COPY, CATEGORY_COPY, PAGE_COPY } from '../../src/ats/copy.js';
 
@@ -45,6 +45,14 @@ const header = (cta) => `<header class="bg-ink">
 
 const footer = (badges = '') => `<footer class="border-t border-line px-4 py-6 text-center text-sm text-ink-muted">
 <a href="/ats-resume-checker" class="underline hover:text-ink">Free ATS checker</a>
+<span class="mx-2">·</span>
+<a href="/workday-resume-checker" class="underline hover:text-ink">Workday checker</a>
+<span class="mx-2">·</span>
+<a href="/job-description-keyword-finder" class="underline hover:text-ink">Keyword finder</a>
+<span class="mx-2">·</span>
+<a href="/ai-resume-tailor" class="underline hover:text-ink">AI resume tailor</a>
+<span class="mx-2">·</span>
+<a href="/resume-tailoring-prompts" class="underline hover:text-ink">Resume prompts</a>
 <span class="mx-2">·</span>
 <a href="/tailor-resume" class="underline hover:text-ink">Resume guides</a>
 <span class="mx-2">·</span>
@@ -92,10 +100,10 @@ ${ANALYTICS}
 const CTA_TEXT =
   'Paste any job posting and Roleberry rewrites your resume and cover letter around it, using only your real experience. First 5 runs free, no card needed.';
 
-const midCta = (cta) => `<section class="my-10 rounded-2xl bg-berry-soft p-6 sm:p-8">
-<h2 class="text-xl font-bold">Do this for your own resume in about a minute</h2>
-<p class="mt-2 text-ink-muted">${esc(CTA_TEXT)}</p>
-<a href="${esc(cta)}" class="mt-4 inline-block rounded-lg bg-berry px-5 py-3 font-semibold text-white hover:bg-berry-dark">Tailor my resume</a>
+const midCta = (cta, { heading = 'Do this for your own resume in about a minute', text = CTA_TEXT, button = 'Tailor my resume' } = {}) => `<section class="my-10 rounded-2xl bg-berry-soft p-6 sm:p-8">
+<h2 class="text-xl font-bold">${esc(heading)}</h2>
+<p class="mt-2 text-ink-muted">${esc(text)}</p>
+<a href="${esc(cta)}" class="mt-4 inline-block rounded-lg bg-berry px-5 py-3 font-semibold text-white hover:bg-berry-dark">${esc(button)}</a>
 </section>`;
 
 const endCta = (cta, heading, button) => `<section class="my-10 rounded-2xl bg-ink p-6 text-white sm:p-8">
@@ -116,6 +124,31 @@ const crumbsLd = (items) => ({
 });
 
 const org = { '@type': 'Organization', name: 'Roleberry', url: SITE, logo: `${SITE}/icon-512.png` };
+
+const PAGE_LABELS = {
+  'ats-resume-checker': 'Free ATS resume checker',
+  'workday-resume-checker': 'Workday resume checker',
+  'job-description-keyword-finder': 'Job description keyword finder',
+  'ai-resume-tailor': 'AI resume tailor',
+  'resume-tailoring-prompts': 'ChatGPT and Claude resume prompts',
+  'tailor-resume': 'Resume examples for 50 jobs',
+};
+
+const pageCards = (slugs) => `<div class="mt-4 grid gap-3 sm:grid-cols-2">${slugs.map((s) => `<a href="/${s}" class="rounded-xl border border-line bg-white p-4 font-semibold hover:border-berry">${esc(PAGE_LABELS[s])}</a>`).join('')}</div>`;
+
+const moreTools = (pages) => `<h2 class="mt-12 text-2xl font-bold">More free tools</h2>
+${pageCards(pages.map((p) => p.slug))}`;
+
+// The keyword finder and checker are one Vite entry (src/ats/main.jsx).
+const toolAssets = (ats) => ({
+  headExtra: [
+    ...(ats.css || []).map((f) => `<link rel="stylesheet" href="/${f}" />`),
+    ...(ats.preload || []).map((f) => `<link rel="modulepreload" href="/${f}" />`),
+  ].join('\n'),
+  scripts: `<script type="module" src="/${ats.file}"></script>`,
+});
+
+const toolMount = (id, loading, noscript, attrs = '') => `<div id="${id}"${attrs} class="mt-8"><div class="flex min-h-[420px] items-center justify-center rounded-2xl border border-line bg-white p-6 text-ink-muted">${loading}<noscript> ${noscript}</noscript></div></div>`;
 
 // ctx: { families, roles (ordered, as built), stylesheet }
 export const rolePage = (r, ctx) => {
@@ -255,6 +288,7 @@ ${midCta(cta)}
 </div>
 ${fams.map(({ f, rs }) => `<section class="mt-8"><h3 class="text-xl font-bold">${esc(f.name)}</h3><p class="mt-1 text-ink-muted">${esc(f.blurb)}</p><div class="mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">${rs.map((x) => `<a href="/tailor-resume/${x.slug}" class="rounded-xl border border-line bg-white p-4 hover:border-berry"><span class="block font-semibold">${esc(x.role)} resume example</span><span class="mt-0.5 block text-sm text-ink-muted">${esc(x.posting.title)}</span></a>`).join('')}</div></section>`).join('')}
 <div class="mx-auto max-w-3xl">
+${moreTools(ctx.pages)}
 <h2 class="mt-12 text-2xl font-bold">About these guides</h2>
 <p class="mt-2">${esc(hub.about)}</p>
 ${endCta(cta, 'Got a job posting open in another tab?', 'Tailor my resume to it')}
@@ -287,13 +321,10 @@ export const atsPage = (ctx) => {
       crumbsLd([['Home', `${SITE}/`], ['ATS resume checker', url]]),
     ],
   };
-  const ats = ctx.ats;
-  const headExtra = [
-    ...(ats.css || []).map((f) => `<link rel="stylesheet" href="/${f}" />`),
-    ...(ats.preload || []).map((f) => `<link rel="modulepreload" href="/${f}" />`),
-    // What's New Today checks this page for its tag to confirm we control roleberry.app. Keep it.
-    '<meta name="whatisnew-verify" content="535a8dee9cdb0a2bfd6af19d45d55b41">',
-  ].join('\n');
+  const assets = toolAssets(ctx.ats);
+  // What's New Today checks this page for its tag to confirm we control roleberry.app. Keep it.
+  const headExtra = `${assets.headExtra}
+<meta name="whatisnew-verify" content="535a8dee9cdb0a2bfd6af19d45d55b41">`;
 
   const catHtml = ['parse', 'sections', 'content', 'match'].map((cat) => {
     const defs = CHECK_DEFS.filter((d) => d.category === cat && (d.pts > 0 || ATS_NICE.has(d.id)));
@@ -315,7 +346,7 @@ ${breadcrumb([['Home', '/'], ['ATS resume checker']])}
 <h1 class="text-3xl font-extrabold leading-tight sm:text-4xl">Free ATS resume checker with job description match</h1>
 <p class="mt-4 text-lg leading-relaxed">See how an applicant tracking system reads your resume and which keywords from the job posting you're missing. No sign-up, and your resume never leaves your browser.</p>
 </div>
-<div id="ats-tool" class="mt-8"><div class="flex min-h-[420px] items-center justify-center rounded-2xl border border-line bg-white p-6 text-ink-muted">Loading the checker...<noscript> The checker needs JavaScript. Our guides below work without it.</noscript></div></div>
+${toolMount('ats-tool', 'Loading the checker...', 'The checker needs JavaScript. Our guides below work without it.')}
 <div class="mx-auto max-w-3xl">
 <h2 class="mt-12 text-2xl font-bold">What this checker looks at</h2>
 ${catHtml}
@@ -337,6 +368,8 @@ ${catHtml}
 <h2 class="text-2xl font-bold">FAQ</h2>
 ${PAGE_COPY.faq.map((f) => `<h3 class="mt-5 font-semibold">${esc(f.q)}</h3><p class="mt-1">${esc(f.a)}</p>`).join('')}
 
+${moreTools(ctx.pages)}
+
 <h2 class="mt-12 text-2xl font-bold">Resume guides by job</h2>
 <div class="mt-4 grid gap-3 sm:grid-cols-2">${guides}</div>
 <p class="mt-4"><a href="/tailor-resume" class="font-semibold text-berry underline">All resume guides</a></p>
@@ -347,8 +380,88 @@ ${endCta(atsCtaUrl('end'), 'Ready to send a resume that fits the job?', 'Tailor 
 
   return layout({
     title, description, canonical: url, stylesheet: ctx.stylesheet, jsonld, cta, body, type: 'website', headExtra,
-    scripts: `<script type="module" src="/${ats.file}"></script>`,
+    scripts: assets.scripts,
     badges: ATS_BADGES,
+  });
+};
+
+const COPY_SCRIPT = `<script>document.querySelectorAll('[data-copy]').forEach(function(b){var t;b.addEventListener('click',function(){var pre=b.parentNode.querySelector('pre');function select(){var r=document.createRange();r.selectNodeContents(pre);var s=getSelection();s.removeAllRanges();s.addRange(r);}if(!navigator.clipboard){select();return;}navigator.clipboard.writeText(pre.textContent).then(function(){b.textContent='Copied';clearTimeout(t);t=setTimeout(function(){b.textContent='Copy';},2000);},select);});});</script>`;
+
+const toolBlock = (block) => {
+  if (block.p) return `<p class="mt-4">${inline(block.p)}</p>`;
+  if (block.ul) return `<ul class="mt-4 list-disc space-y-1.5 pl-5">${block.ul.map((i) => `<li>${inline(i)}</li>`).join('')}</ul>`;
+  if (block.ol) return `<ol class="mt-4 list-decimal space-y-4 pl-5">${block.ol.map((s) => `<li><strong>${esc(s.title)}.</strong> ${inline(s.body)}</li>`).join('')}</ol>`;
+  if (block.table) {
+    return `<div class="mt-4 overflow-x-auto rounded-2xl border border-line bg-white">
+<table class="w-full min-w-[34rem] text-left text-sm">
+<thead class="bg-paper"><tr>${block.table.head.map((h) => `<th class="p-3 font-semibold">${esc(h)}</th>`).join('')}</tr></thead>
+<tbody>${block.table.rows.map((row) => `<tr class="border-t border-line align-top">${row.map((c, i) => `<td class="p-3${i === 0 ? ' font-semibold' : ''}">${inline(c)}</td>`).join('')}</tr>`).join('')}</tbody>
+</table>
+</div>`;
+  }
+  return `<div class="relative mt-4 rounded-2xl border border-line bg-white p-5"><button type="button" data-copy class="absolute right-3 top-3 rounded-lg border border-line bg-white px-3 py-1 text-sm font-semibold hover:border-berry">Copy</button><pre class="whitespace-pre-wrap break-words pt-8 font-brand text-sm">${esc(block.prompt)}</pre></div>`;
+};
+
+// ctx: { families, roles, stylesheet, pages, ats }
+export const toolPage = (page, ctx) => {
+  const url = `${SITE}/${page.slug}`;
+  const ctaFor = (content) =>
+    `/signup?utm_source=seo&utm_medium=organic&utm_campaign=${page.campaign}&utm_content=${content}`;
+  const cta = ctaFor('header');
+  const main = page.app
+    ? {
+        '@type': 'WebApplication', name: `Roleberry ${page.crumb}`, url,
+        applicationCategory: 'BusinessApplication', operatingSystem: 'Any', isAccessibleForFree: true,
+        offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' }, publisher: org,
+      }
+    : {
+        '@type': 'Article', headline: page.h1, description: page.metaDescription,
+        datePublished: page.updated, dateModified: page.updated, url,
+        author: org, publisher: org, mainEntityOfPage: url,
+      };
+  const jsonld = { '@context': 'https://schema.org', '@graph': [main, crumbsLd([['Home', `${SITE}/`], [page.crumb, url]])] };
+
+  let mount = '';
+  if (page.tool === 'checker') {
+    mount = toolMount('ats-tool', 'Loading the checker...', 'The checker needs JavaScript. The guide below works without it.', ` data-campaign="${esc(page.campaign)}"`);
+  } else if (page.tool === 'keywords') {
+    mount = toolMount('keyword-tool', 'Loading the keyword finder...', 'The keyword finder needs JavaScript. The guide below works without it.');
+  }
+  const assets = mount ? toolAssets(ctx.ats) : {};
+
+  const midAfter = Math.ceil(page.sections.length / 2) - 1;
+  const sections = page.sections.map((s, i) =>
+    `<h2 class="mt-12 text-2xl font-bold">${esc(s.h2)}</h2>
+${s.blocks.map(toolBlock).join('\n')}${page.midCta && i === midAfter ? `\n${midCta(ctaFor('mid'), page.midCta)}` : ''}`).join('\n');
+
+  const body = `<main class="mx-auto max-w-5xl px-4 py-8 sm:py-12">
+<div class="mx-auto max-w-3xl">
+${breadcrumb([['Home', '/'], [page.crumb]])}
+<h1 class="text-3xl font-extrabold leading-tight sm:text-4xl">${esc(page.h1)}</h1>
+<p class="mt-4 text-lg leading-relaxed">${esc(page.lead)}</p>
+${page.heroCta ? `<a href="${esc(ctaFor('hero'))}" class="mt-6 inline-block rounded-lg bg-berry px-5 py-3 font-semibold text-white hover:bg-berry-dark">${esc(page.heroCta)}</a>` : ''}
+</div>
+${mount}${page.note ? `\n<p class="mx-auto mt-3 max-w-3xl text-sm text-ink-muted">${esc(page.note)}</p>` : ''}
+<div class="mx-auto max-w-3xl">
+${sections}
+
+<h2 class="mt-12 text-2xl font-bold">FAQ</h2>
+${page.faq.map((f) => `<h3 class="mt-5 font-semibold">${esc(f.q)}</h3><p class="mt-1">${inline(f.a)}</p>`).join('')}
+${page.sources.length ? `
+<h2 class="mt-12 text-2xl font-bold">Sources</h2>
+<ul class="mt-4 list-disc space-y-1.5 pl-5">${page.sources.map((s) => `<li><a href="${esc(s.url)}" target="_blank" rel="noopener" class="break-words underline hover:text-berry">${esc(s.label)}</a></li>`).join('')}</ul>` : ''}
+
+${endCta(ctaFor('end'), page.endCta.heading, page.endCta.button)}
+
+<h2 class="text-2xl font-bold">More free tools and guides</h2>
+${pageCards(page.related)}
+</div>
+</main>`;
+
+  const scripts = [assets.scripts, page.sections.some((s) => s.blocks.some((b) => b.prompt)) ? COPY_SCRIPT : ''].filter(Boolean).join('\n');
+  return layout({
+    title: page.title, description: page.metaDescription, canonical: url, stylesheet: ctx.stylesheet, jsonld, cta, body,
+    type: page.app ? 'website' : 'article', headExtra: assets.headExtra, scripts,
   });
 };
 

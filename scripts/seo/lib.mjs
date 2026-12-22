@@ -14,6 +14,13 @@ export const esc = (s) =>
     .replace(/"/g, '&quot;')
     .replace(/'/g, '&#39;');
 
+// Escapes, then allows [label](/path) and [label](https://...) links.
+export const inline = (s) =>
+  esc(s).replace(
+    /\[([^\]]+)\]\((\/[^)\s]*|https:\/\/[^)\s]+)\)/g,
+    '<a href="$2" class="font-semibold text-berry underline">$1</a>',
+  );
+
 // Escapes, then turns [[x]] into the highlighted keyword mark used on the landing page.
 export const mark = (s) =>
   esc(s).replace(
@@ -72,7 +79,8 @@ export const loadData = (root = ROOT) => {
   const dir = join(root, 'seo', 'roles');
   const files = readdirSync(dir).filter((f) => f.endsWith('.json')).sort();
   const roles = files.map((f) => ({ file: f, ...readJson(join(dir, f)) }));
-  return { families, hub, roles, files };
+  const pages = readJson(join(root, 'seo', 'pages.json'));
+  return { families, hub, roles, files, pages };
 };
 
 // Role order inside a family follows the plan's list; the file's `order` is its index in the
