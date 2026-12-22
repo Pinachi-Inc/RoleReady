@@ -1,5 +1,5 @@
 // HTML templates for the SEO guide pages. Plain template strings, no dependencies.
-import { SITE, esc, mark, ctaUrl, roleTitle, HUB_TITLE, prettyDate, titleCase } from './lib.mjs';
+import { SITE, esc, mark, ctaUrl, roleTitle, roleH1, TEMPLATE_UPDATED, laterDate, HUB_TITLE, prettyDate, titleCase } from './lib.mjs';
 import { CHECK_DEFS, WEIGHTS } from '../../src/ats/checks.js';
 import { CHECK_COPY, CATEGORY_COPY, PAGE_COPY } from '../../src/ats/copy.js';
 
@@ -121,7 +121,7 @@ const org = { '@type': 'Organization', name: 'Roleberry', url: SITE, logo: `${SI
 export const rolePage = (r, ctx) => {
   const url = `${SITE}/tailor-resume/${r.slug}`;
   const cta = ctaUrl(r.slug);
-  const h1 = `How to tailor ${r.article} ${r.roleLower} resume to a job description`;
+  const h1 = roleH1(r);
   const title = roleTitle(r);
   const p = r.posting;
   const fam = ctx.families.find((f) => f.key === r.family);
@@ -139,7 +139,7 @@ export const rolePage = (r, ctx) => {
     '@graph': [
       {
         '@type': 'Article', headline: h1, description: r.metaDescription,
-        datePublished: r.updated, dateModified: r.updated, url,
+        datePublished: r.updated, dateModified: laterDate(r.updated, TEMPLATE_UPDATED), url,
         author: org, publisher: org, mainEntityOfPage: url,
       },
       crumbsLd([['Home', `${SITE}/`], ['Resume guides', `${SITE}/tailor-resume`], [r.role, url]]),
@@ -153,7 +153,7 @@ ${breadcrumb([['Home', '/'], ['Resume guides', '/tailor-resume'], [r.role]])}
 <p class="mt-2 text-sm text-ink-muted">Updated ${esc(prettyDate(r.updated))} · By the Roleberry team</p>
 <div class="mt-6 space-y-4 text-lg leading-relaxed">${r.intro.map((t) => `<p>${esc(t)}</p>`).join('')}</div>
 
-<h2 class="mt-12 text-2xl font-bold">The sample job posting</h2>
+<h2 class="mt-12 text-2xl font-bold">Sample ${esc(r.roleLower)} job description</h2>
 <p class="mt-1 text-sm text-ink-faint">Illustrative example: a fictional employer and posting.</p>
 <article class="mt-4 rounded-2xl border border-line bg-white p-5 sm:p-6">
 <h3 class="text-xl font-bold">${esc(p.title)}</h3>
@@ -196,7 +196,7 @@ ${breadcrumb([['Home', '/'], ['Resume guides', '/tailor-resume'], [r.role]])}
 <div class="mx-auto max-w-3xl">
 ${midCta(cta)}
 
-<h2 class="text-2xl font-bold">Skills section, reordered</h2>
+<h2 class="text-2xl font-bold">${esc(r.role)} resume skills, before and after</h2>
 <div class="mt-4 grid gap-4 sm:grid-cols-2">
 <div class="rounded-2xl border border-line bg-white p-5"><h3 class="font-semibold">Before</h3><p class="mt-2 text-sm">${r.before.skills.map(esc).join(' · ')}</p></div>
 <div class="rounded-2xl border border-leaf bg-white p-5"><h3 class="font-semibold">After</h3><p class="mt-2 text-sm">${r.after.skills.map(esc).join(' · ')}</p></div>
@@ -220,7 +220,7 @@ ${r.faq.map((f) => `<h3 class="mt-5 font-semibold">${esc(f.q)}</h3><p class="mt-
 ${endCta(cta, `Got ${r.article} ${r.roleLower} posting open in another tab?`, 'Tailor my resume to it')}
 
 <h2 class="text-2xl font-bold">Related guides</h2>
-<div class="mt-4 grid gap-3 sm:grid-cols-2">${related.map((x) => `<a href="/tailor-resume/${x.slug}" class="rounded-xl border border-line bg-white p-4 font-semibold hover:border-berry">${esc(x.role)}</a>`).join('')}</div>
+<div class="mt-4 grid gap-3 sm:grid-cols-2">${related.map((x) => `<a href="/tailor-resume/${x.slug}" class="rounded-xl border border-line bg-white p-4 font-semibold hover:border-berry">${esc(x.role)} resume example</a>`).join('')}</div>
 <p class="mt-4"><a href="/tailor-resume" class="font-semibold text-berry underline">All resume guides</a></p>
 </div>
 </main>`;
@@ -253,7 +253,7 @@ ${breadcrumb([['Home', '/'], ['Resume guides']])}
 ${midCta(cta)}
 <h2 class="mt-12 text-2xl font-bold">Guides by job</h2>
 </div>
-${fams.map(({ f, rs }) => `<section class="mt-8"><h3 class="text-xl font-bold">${esc(f.name)}</h3><p class="mt-1 text-ink-muted">${esc(f.blurb)}</p><div class="mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">${rs.map((x) => `<a href="/tailor-resume/${x.slug}" class="rounded-xl border border-line bg-white p-4 hover:border-berry"><span class="block font-semibold">${esc(x.role)}</span><span class="mt-0.5 block text-sm text-ink-muted">${esc(x.posting.title)}</span></a>`).join('')}</div></section>`).join('')}
+${fams.map(({ f, rs }) => `<section class="mt-8"><h3 class="text-xl font-bold">${esc(f.name)}</h3><p class="mt-1 text-ink-muted">${esc(f.blurb)}</p><div class="mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">${rs.map((x) => `<a href="/tailor-resume/${x.slug}" class="rounded-xl border border-line bg-white p-4 hover:border-berry"><span class="block font-semibold">${esc(x.role)} resume example</span><span class="mt-0.5 block text-sm text-ink-muted">${esc(x.posting.title)}</span></a>`).join('')}</div></section>`).join('')}
 <div class="mx-auto max-w-3xl">
 <h2 class="mt-12 text-2xl font-bold">About these guides</h2>
 <p class="mt-2">${esc(hub.about)}</p>
@@ -274,8 +274,8 @@ const ATS_NICE = new Set(['linkedin', 'summary']);
 export const atsPage = (ctx) => {
   const url = `${SITE}/ats-resume-checker`;
   const cta = atsCtaUrl('header');
-  const title = 'Free ATS Resume Checker (No Sign-Up) | Roleberry';
-  const description = 'Check your resume against any job description for free, no sign-up. See ATS parsing problems and missing keywords. Your resume stays in your browser.';
+  const title = 'Free ATS Resume Checker With Job Description Match';
+  const description = 'Free ATS resume checker, no sign-up. Match your resume to a job description, see missing keywords and parsing problems. It stays in your browser.';
   const jsonld = {
     '@context': 'https://schema.org',
     '@graph': [
@@ -312,7 +312,7 @@ export const atsPage = (ctx) => {
   const body = `<main class="mx-auto max-w-5xl px-4 py-8 sm:py-12">
 <div class="mx-auto max-w-3xl">
 ${breadcrumb([['Home', '/'], ['ATS resume checker']])}
-<h1 class="text-3xl font-extrabold leading-tight sm:text-4xl">Free ATS resume checker</h1>
+<h1 class="text-3xl font-extrabold leading-tight sm:text-4xl">Free ATS resume checker with job description match</h1>
 <p class="mt-4 text-lg leading-relaxed">See how an applicant tracking system reads your resume and which keywords from the job posting you're missing. No sign-up, and your resume never leaves your browser.</p>
 </div>
 <div id="ats-tool" class="mt-8"><div class="flex min-h-[420px] items-center justify-center rounded-2xl border border-line bg-white p-6 text-ink-muted">Loading the checker...<noscript> The checker needs JavaScript. Our guides below work without it.</noscript></div></div>
@@ -324,6 +324,9 @@ ${catHtml}
 <p class="mt-2">${esc(PAGE_COPY.scoreIntro)}</p>
 <div class="mt-4 overflow-x-auto rounded-2xl border border-line bg-white"><table class="w-full text-left text-sm"><thead class="bg-paper"><tr><th class="p-3 font-semibold">Category</th><th class="p-3 font-semibold">Without a posting</th><th class="p-3 font-semibold">With a posting</th></tr></thead><tbody>${rows}</tbody></table></div>
 <p class="mt-4">${esc(PAGE_COPY.scoreHonest)}</p>
+
+<h2 class="mt-12 text-2xl font-bold">How to match your resume to a job description</h2>
+<ol class="mt-4 list-decimal space-y-4 pl-5">${PAGE_COPY.matchSteps.map((s) => `<li><strong>${esc(s.title)}.</strong> ${esc(s.body)}</li>`).join('')}</ol>
 
 <section class="my-10 rounded-2xl bg-berry-soft p-6 sm:p-8">
 <h2 class="text-xl font-bold">A checker finds the gaps. Tailoring closes them.</h2>

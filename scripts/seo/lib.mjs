@@ -91,12 +91,15 @@ export const orderedRoles = ({ families, roles }) => {
 export const titleCase = (s) => s.charAt(0).toUpperCase() + s.slice(1);
 
 export const roleTitle = (r) => {
-  const A = r.article;
-  let t = `How to Tailor ${A} ${r.role} Resume to a Job Description`;
-  if (t.length > 60) t = `Tailor ${A} ${r.role} Resume to a Job Description`;
-  if (t.length + 11 <= 70) t += ' | Roleberry';
+  let t = `${r.role} Resume Example Tailored to a Job Description`;
+  if (t.length > 65) t = `${r.role} Resume Example, Before and After`;
+  if (t.length + 12 <= 70) t += ' | Roleberry';
   return t;
 };
+export const roleH1 = (r) => `${titleCase(r.roleLower)} resume example, tailored to a job description`;
+// Last time the role page template itself changed. Sitemap lastmod is the later of this and the role's own date.
+export const TEMPLATE_UPDATED = '2026-12-22';
+export const laterDate = (a, b) => (a > b ? a : b);
 
 export const HUB_TITLE = 'How to Tailor Your Resume to a Job Description | Roleberry';
 

@@ -2,7 +2,7 @@
 import { readFileSync, writeFileSync, mkdirSync, rmSync, existsSync } from 'node:fs';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { ROOT, SITE, loadData, orderedRoles } from './lib.mjs';
+import { ROOT, SITE, loadData, orderedRoles, TEMPLATE_UPDATED, laterDate } from './lib.mjs';
 import { validateAll, bannedHits } from './validate.mjs';
 import { rolePage, hubPage, atsPage } from './templates.mjs';
 import { allCopyText, PAGE_COPY } from '../../src/ats/copy.js';
@@ -50,8 +50,8 @@ export const build = ({ out = join(ROOT, 'dist'), root = ROOT } = {}) => {
 
   const urls = ['/', '/signup', '/privacy', '/terms', '/refunds'].map((p) => `  <url><loc>${SITE}${p}</loc></url>`);
   urls.splice(1, 0, `  <url><loc>${SITE}/ats-resume-checker</loc><lastmod>${PAGE_COPY.updated}</lastmod></url>`);
-  urls.push(`  <url><loc>${SITE}/tailor-resume</loc><lastmod>${data.hub.updated}</lastmod></url>`);
-  for (const r of roles) urls.push(`  <url><loc>${SITE}/tailor-resume/${r.slug}</loc><lastmod>${r.updated}</lastmod></url>`);
+  urls.push(`  <url><loc>${SITE}/tailor-resume</loc><lastmod>${laterDate(data.hub.updated, TEMPLATE_UPDATED)}</lastmod></url>`);
+  for (const r of roles) urls.push(`  <url><loc>${SITE}/tailor-resume/${r.slug}</loc><lastmod>${laterDate(r.updated, TEMPLATE_UPDATED)}</lastmod></url>`);
   writeFileSync(
     join(out, 'sitemap.xml'),
     `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.join('\n')}\n</urlset>\n`,
