@@ -2,15 +2,12 @@ import React, { useEffect, useRef, useState } from 'react';
 import { CheckCircle2, AlertTriangle, XCircle, Lightbulb, Lock, Upload, FileText, Loader2 } from 'lucide-react';
 import { runChecks } from './checks.js';
 import { readResumeFile, textResume } from './extract.js';
-import { basicKeywords } from './basicKeywords.js';
+import { getKeywords, MAX_JD } from './keywords.js';
 import { CHECK_COPY, CATEGORY_COPY } from './copy.js';
 import { saveCarryover } from '../carryover.js';
 
-const MAX_JD = 12000;
-const MIN_JD_FOR_SERVER = 200;
-
-const ctaUrl = (content) =>
-  `/signup?utm_source=seo&utm_medium=organic&utm_campaign=ats-checker&utm_content=${content}`;
+const ctaUrl = (campaign, content) =>
+  `/signup?utm_source=seo&utm_medium=organic&utm_campaign=${campaign}&utm_content=${content}`;
 
 const BAND_COLOR = { Strong: 'text-leaf-text', 'Needs work': 'text-warn-text', 'At risk': 'text-danger-text' };
 const BAR_COLOR = { Strong: 'bg-leaf', 'Needs work': 'bg-warn-line', 'At risk': 'bg-danger-text' };
@@ -23,33 +20,6 @@ const carriedLine = ({ posting, resume }) => {
   if (resume) return 'This browser keeps your resume for 24 hours, so it\'s ready when you sign up.';
   return 'This browser keeps this posting for 24 hours, so it\'s ready when you sign up.';
 };
-
-// Asks the server for the posting's keywords; falls back to the in-browser extractor.
-async function getKeywords(jd) {
-  const basic = (reason) => ({ jdResult: { jobTitle: '', keywords: basicKeywords(jd), source: 'basic' }, reason });
-  if (jd.length < MIN_JD_FOR_SERVER) return basic('short');
-  const controller = new AbortController();
-  const timer = setTimeout(() => controller.abort(), 25000);
-  try {
-    const res = await fetch('/api/tools?action=keywords', {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ jobDescription: jd }),
-      signal: controller.signal,
-    });
-    if (!res.ok) {
-      let code = '';
-      try { code = (await res.json()).code || ''; } catch { /* ignore */ }
-      return basic(code || `http_${res.status}`);
-    }
-    const data = await res.json();
-    return { jdResult: { jobTitle: data.jobTitle || '', keywords: data.keywords || [], source: data.source || 'model' }, reason: '' };
-  } catch {
-    return basic('network');
-  } finally {
-    clearTimeout(timer);
-  }
-}
 
 const StatusIcon = ({ status }) => {
   if (status === 'fail') return <XCircle className="mt-0.5 h-5 w-5 shrink-0 text-danger-text" aria-label="Problem" />;
@@ -78,7 +48,7 @@ function Issue({ check }) {
   );
 }
 
-export default function AtsChecker() {
+export default function AtsChecker({ campaign = 'ats-checker' }) {
   const [step, setStep] = useState('input'); // input | checking | result
   const [resume, setResume] = useState(null); // { text, kind, pages, meta, name }
   const [pasteMode, setPasteMode] = useState(false);
@@ -176,7 +146,7 @@ export default function AtsChecker() {
   }
 
   if (step === 'result' && result) {
-    return <Result result={result} notes={notes} onAnother={() => reset()} onAddJd={() => reset({ focus: true })} onPaste={() => { reset(); setPasteMode(true); }} />;
+    return <Result result={result} notes={notes} campaign={campaign} onAnother={() => reset()} onAddJd={() => reset({ focus: true })} onPaste={() => { reset(); setPasteMode(true); }} />;
   }
 
   return (
@@ -251,7 +221,7 @@ export default function AtsChecker() {
   );
 }
 
-function Result({ result, notes, onAnother, onAddJd, onPaste }) {
+function Result({ result, notes, campaign, onAnother, onAddJd, onPaste }) {
   const card = 'rounded-2xl border border-line bg-white p-5 sm:p-6';
 
   if (!result.readable) {
@@ -343,7 +313,7 @@ function Result({ result, notes, onAnother, onAddJd, onPaste }) {
             ? 'Roleberry rewrites your resume and cover letter around this posting, using only your real experience, and shows which keywords it could honestly add. First 5 runs free, no card needed.'
             : 'Paste the posting into Roleberry and it rewrites your resume and cover letter around it, using only your real experience. First 5 runs free, no card needed.'}
         </p>
-        <a href={ctaUrl(withJd ? 'result-jd' : 'result')} className="mt-4 inline-block rounded-lg bg-berry px-5 py-3 font-semibold text-white hover:bg-berry-light">
+        <a href={ctaUrl(campaign, withJd ? 'result-jd' : 'result')} className="mt-4 inline-block rounded-lg bg-berry px-5 py-3 font-semibold text-white hover:bg-berry-light">
           {withJd ? 'Tailor my resume to this job' : 'Tailor my resume free'}
         </a>
         {notes.carried && <p className="mt-3 text-sm text-night-muted">{carriedLine(notes.carried)}</p>}

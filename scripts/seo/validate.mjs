@@ -96,6 +96,52 @@ export const validateRole = (r, ctx = { families: [] }) => {
   return e;
 };
 
+const BLOCK_KEYS = new Set(['p', 'ul', 'ol', 'table', 'prompt']);
+const APP_PATHS = new Set(['/privacy', '/signup']);
+
+// The standalone tool and guide pages in seo/pages.json.
+export const validatePages = ({ pages = [], roles = [] }) => {
+  const e = [];
+  const built = new Set([
+    'ats-resume-checker', 'tailor-resume', ...pages.map((p) => p.slug), ...roles.map((r) => `tailor-resume/${r.slug}`),
+  ]);
+  const sets = [];
+  for (const p of pages) {
+    const w = (m) => e.push(`${p.slug}: ${m}`);
+    if (!/^[a-z0-9]+(-[a-z0-9]+)*$/.test(p.slug || '')) w('bad slug');
+    if (!isStr(p.title) || p.title.length > 65) w('title must be 1-65 chars');
+    if (!isStr(p.metaDescription) || p.metaDescription.length < 120 || p.metaDescription.length > 160) w('metaDescription must be 120-160 chars');
+    if (!validDate(p.updated)) w('bad updated');
+    if (!Array.isArray(p.sections) || !Array.isArray(p.faq) || !Array.isArray(p.related) || !Array.isArray(p.sources)) {
+      w('needs sections[], faq[], related[], sources[]');
+      continue;
+    }
+    if (p.faq.length < 4) w('needs at least 4 FAQ items');
+    for (const s of p.sections) {
+      for (const b of s.blocks || []) {
+        const keys = Object.keys(b);
+        if (keys.length !== 1 || !BLOCK_KEYS.has(keys[0])) w(`bad block in "${s.h2}": ${keys.join(', ')}`);
+      }
+    }
+    const words = wordCount(contentText({ lead: p.lead, sections: p.sections, faq: p.faq }));
+    if (words < 650) w(`only ${words} words (min 650)`);
+    const text = contentText(p);
+    const hits = bannedHits(text);
+    if (hits.length) w(`banned phrase(s): ${hits.join(', ')}`);
+    for (const [, href] of text.matchAll(/\]\((\/[^)\s]*)\)/g)) {
+      const path = href.split(/[?#]/)[0];
+      if (!APP_PATHS.has(path) && !built.has(path.slice(1))) w(`link to unknown page ${href}`);
+    }
+    for (const slug of p.related) if (!built.has(slug)) w(`unknown related page ${slug}`);
+    sets.push({ slug: p.slug, set: shingles(text) });
+  }
+  for (let i = 0; i < sets.length; i++) for (let j = i + 1; j < sets.length; j++) {
+    const s = jaccard(sets[i].set, sets[j].set);
+    if (s > 0.12) e.push(`${sets[i].slug} and ${sets[j].slug} are too similar (Jaccard ${s.toFixed(3)} > 0.12)`);
+  }
+  return e;
+};
+
 export const validateAll = (data) => {
   const { families, hub, roles } = data;
   const e = [];
@@ -139,7 +185,8 @@ export const validateAll = (data) => {
   const ok = roles.filter((r) => isStr(r.slug));
   dup('company', ok.map((r) => [r.slug, r.posting?.company]));
   dup('candidate name', ok.map((r) => [r.slug, r.candidate?.name]));
-  dup('title', [...ok.map((r) => [r.slug, roleTitle(r)]), ['hub', HUB_TITLE]]);
+  dup('title', [...ok.map((r) => [r.slug, roleTitle(r)]), ['hub', HUB_TITLE], ...(data.pages || []).map((p) => [p.slug, p.title])]);
+  e.push(...validatePages(data));
   // similarity
   const sh = ok.filter((r) => !validateRole(r, ctx).length).map((r) => ({
     slug: r.slug, set: shingles(contentText(r), [r.role, r.roleLower]),
