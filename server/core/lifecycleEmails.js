@@ -12,7 +12,9 @@ import {
   isCompedAccount,
 } from './firestore.js';
 import { welcomeEmail, nudgeEmail, outOfRunsEmail, cancelledEmail, renderEmail, escapeHtml } from './emailTemplates.js';
-import { handleSendVerification, handleSendPasswordReset, sendAuthPreviews } from './authEmails.js';
+import {
+  handleSendVerification, handleSendPasswordReset, handleVerificationFailed, handleVerifyHealth, sendAuthPreviews,
+} from './authEmails.js';
 
 // Four account emails, each sent at most once per account, only to a verified address, and never
 // after the person unsubscribes: welcome, a reminder to someone who has not made a CV, a note
@@ -206,8 +208,10 @@ export async function handleEmailEndpoint(req, res) {
   }
 
   // Verification and password-reset emails (server/core/authEmails.js).
-  if (action === 'verify' || action === 'reset') {
+  if (action === 'verify-health') return handleVerifyHealth(req, res);
+  if (action === 'verify' || action === 'reset' || action === 'verify-failed') {
     if (req.method !== 'POST') return res.status(405).json({ error: 'Method not allowed' });
+    if (action === 'verify-failed') return handleVerificationFailed(req, res);
     return action === 'verify' ? handleSendVerification(req, res) : handleSendPasswordReset(req, res);
   }
 
