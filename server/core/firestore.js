@@ -349,6 +349,7 @@ export async function getAuthUser(uid) {
 //   cancelSentFor                                id of the last subscription we sent the cancel email for
 //   unsubscribedAt                               ISO string; once set, nothing lifecycle is sent
 //   verifySentAt, resetSentAt                    ISO strings; last verification / reset email (authEmails.js)
+//   verifyFailedAt                               ISO string; last time neither we nor Firebase could send one
 // firestore.rules' catch-all already denies the client, so no rule exists for it.
 export async function getEmailState(uid) {
   const database = db();
@@ -364,6 +365,26 @@ export async function setEmailState(uid, fields) {
     await database.collection('emailState').doc(uid).set(fields, { merge: true });
   } catch (err) {
     console.error('[firestore] emailState write failed for %s: %s', uid, err?.message || err);
+  }
+}
+
+// Health of the verification emails, in opsState/verifyEmail: { lastFailedAt, lastSentAt, code }.
+// Read by .github/workflows/uptime.yml through /api/email?action=verify-health. Holds nothing about
+// who was affected, because that endpoint is public.
+export async function getVerifyHealth() {
+  const database = db();
+  if (!database) throw new Error('Firestore is not configured on the server');
+  const snap = await database.collection('opsState').doc('verifyEmail').get();
+  return snap.exists ? snap.data() : {};
+}
+
+export async function setVerifyHealth(fields) {
+  try {
+    const database = db();
+    if (!database) return;
+    await database.collection('opsState').doc('verifyEmail').set(fields, { merge: true });
+  } catch (err) {
+    console.error('[firestore] opsState write failed: %s', err?.message || err);
   }
 }
 

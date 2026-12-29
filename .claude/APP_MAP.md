@@ -52,7 +52,7 @@ Key architectural rule: **never put logic in `api/*.js`, `server/index.js`, or
 | `components/HistoryPage.jsx` | Past runs newest first, open into the result view or download CV/letter PDFs. Free opens its newest 5; older runs show as greyed, blurred rows with an Unlock history button (paywall). |
 | `components/FeedbackWidget.jsx` | Floating Feedback button (bottom-right) and its dialog: report a problem / share feedback / something else, optional screenshot (html2canvas, imported lazily, though html2pdf.js already bundles it), reply email when signed out. Mounted once in `src/main.jsx` beside the page, so it is on every screen; opened from elsewhere with `openFeedback()`. |
 | `components/Auth.jsx` | Signed out: Google and GitHub buttons, then an email/password form (Sign in / Create account, Forgot password), inline errors. Signed in: avatar dropdown, theme toggle, folder-management toggle + folder picker |
-| `components/VerifyEmail.jsx` | "Check your inbox" panel shown instead of the app to a password account whose email is unverified: Resend, I've verified (reload + fresh token), Sign out |
+| `components/VerifyEmail.jsx` | "Check your inbox" panel shown instead of the app to a password account whose email is unverified: Resend, an error with Try again when neither Brevo nor Firebase could send, I've verified (reload + fresh token), Sign out |
 | `components/LoadingShowcase.jsx` (1071 L) | Standalone demo of loading animations. Only reachable via `npm run showcase` (`showcase-index.html` -> `showcase.jsx`). Not in the app bundle. |
 
 ### Frontend services (browser-side)

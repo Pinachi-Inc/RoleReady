@@ -174,7 +174,8 @@ export const signInWithEmail = async (email, password) => {
   return result.user;
 };
 
-// Create an email and password account and send the verification email.
+// Create an email and password account and send the verification email. The account exists even if
+// that email could not be sent; VerifyEmail then says so and offers Try again.
 export const signUpWithEmail = async (email, password, displayName) => {
   const result = await createUserWithEmailAndPassword(auth, email.trim(), password);
   trackSignUp(true, 'email', result.user);
@@ -187,15 +188,19 @@ export const signUpWithEmail = async (email, password, displayName) => {
 // Our branded email (server/core/authEmails.js) links to /auth/action on roleberry.app. If the
 // server cannot send it (Brevo down, local dev), Firebase sends its own plain email instead, so
 // nobody is left without a link.
-const postEmailAction = async (action, { token = null, body = {} } = {}) => {
+const postEmailAction = async (action, { token = null, body = {}, timeoutMs = 0 } = {}) => {
+  const controller = timeoutMs ? new AbortController() : null;
+  const timer = controller ? setTimeout(() => controller.abort(), timeoutMs) : null;
   try {
     const headers = { 'Content-Type': 'application/json' };
     if (token) headers.Authorization = `Bearer ${token}`;
-    const response = await fetch(`/api/email?action=${action}`, { method: 'POST', headers, body: JSON.stringify(body) });
+    const response = await fetch(`/api/email?action=${action}`, { method: 'POST', headers, body: JSON.stringify(body), signal: controller?.signal });
     const data = await response.json().catch(() => ({}));
     return { status: response.status, data };
   } catch (error) {
     return { status: 0, data: { code: error?.message || 'network' } };
+  } finally {
+    clearTimeout(timer);
   }
 };
 
@@ -223,8 +228,47 @@ export const verificationCooldownLeft = () => {
   }
 };
 
-const sendVerificationEmail = async (user) => {
-  const { status, data } = await postEmailAction('verify', { token: await user.getIdToken() });
+// Where the latest verification email stands: 'sending', 'sent' or 'failed'. Sign-up sends it while
+// VerifyEmail is already on screen, so that screen subscribes. A failure is kept in this browser
+// with the account it belongs to, so a refresh does not go back to saying an email was sent.
+const VERIFY_FAILED_KEY = 'rb_verify_failed';
+const VERIFY_TIMEOUT_MS = 20 * 1000;
+let sendingFor = null;
+let failedFor = null;
+try {
+  failedFor = window.localStorage.getItem(VERIFY_FAILED_KEY);
+} catch {
+  failedFor = null;
+}
+const verifyListeners = new Set();
+
+const setVerificationState = (uid, state) => {
+  sendingFor = state === 'sending' ? uid : null;
+  if (state !== 'sending') {
+    failedFor = state === 'failed' ? uid : null;
+    try {
+      if (failedFor) window.localStorage.setItem(VERIFY_FAILED_KEY, failedFor);
+      else window.localStorage.removeItem(VERIFY_FAILED_KEY);
+    } catch {
+      // Still right until the page is reloaded.
+    }
+  }
+  verifyListeners.forEach((listener) => listener());
+};
+
+export const verificationState = (uid) => {
+  if (uid && sendingFor === uid) return 'sending';
+  return uid && failedFor === uid ? 'failed' : 'sent';
+};
+
+export const onVerificationState = (listener) => {
+  verifyListeners.add(listener);
+  return () => verifyListeners.delete(listener);
+};
+
+// Sends through our server, then through Firebase. Throws when neither took the email.
+const trySendVerification = async (user, token) => {
+  const { status, data } = await postEmailAction('verify', { token, timeoutMs: VERIFY_TIMEOUT_MS });
   if (status === 200) {
     markVerificationSent();
     return;
@@ -236,13 +280,28 @@ const sendVerificationEmail = async (user) => {
     return;
   }
   console.warn('[auth] branded verification email not sent (%s); using Firebase', data?.code || status);
+  // Any Firebase error counts as a failure, auth/too-many-requests included: it also means Firebase
+  // is refusing this address or network, not only that an email just went out.
+  await sendEmailVerification(user);
+  markVerificationSent();
+};
+
+// Returns whether an email went out. Never throws.
+const sendVerificationEmail = async (user) => {
+  setVerificationState(user.uid, 'sending');
+  let token = null;
   try {
-    await sendEmailVerification(user);
-    markVerificationSent();
+    token = await user.getIdToken();
+    await trySendVerification(user, token);
+    setVerificationState(user.uid, 'sent');
+    return true;
   } catch (error) {
-    // Firebase allows about one a minute too; that means an email is already on its way.
-    if (error?.code !== 'auth/too-many-requests') throw error;
-    markVerificationSent();
+    const code = error?.code || 'unknown';
+    console.warn('[auth] verification email not sent: %s', code);
+    setVerificationState(user.uid, 'failed');
+    // Only the browser knows Firebase failed too, so it tells the server, which alerts us.
+    if (token) postEmailAction('verify-failed', { token, body: { code } });
+    return false;
   }
 };
 
@@ -254,10 +313,10 @@ export const sendPasswordReset = async (email) => {
   await sendPasswordResetEmail(auth, email.trim());
 };
 
-// Send the verification email again to the signed-in user.
+// Send the verification email again to the signed-in user. Returns whether it went out.
 export const resendVerification = async () => {
   if (!auth.currentUser) throw new Error('You must be signed in to do this.');
-  await sendVerificationEmail(auth.currentUser);
+  return sendVerificationEmail(auth.currentUser);
 };
 
 // The /auth/action page (components/AuthActionPage.jsx), where the email links land.

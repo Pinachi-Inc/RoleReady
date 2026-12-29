@@ -1,6 +1,9 @@
 import { sendUserEmail } from './mailer.js';
 import { optionalAuth } from './firebaseAuth.js';
-import { getAuthUser, getAuthUserByEmail, getEmailState, setEmailState, generateAuthActionLink } from './firestore.js';
+import {
+  getAuthUser, getAuthUserByEmail, getEmailState, setEmailState, generateAuthActionLink,
+  getVerifyHealth, setVerifyHealth,
+} from './firestore.js';
 import { verifyEmailTemplate, resetPasswordTemplate, renderEmail } from './emailTemplates.js';
 
 // Our own email-verification and password-reset emails, in place of Firebase's default ones.
@@ -10,7 +13,9 @@ import { verifyEmailTemplate, resetPasswordTemplate, renderEmail } from './email
 //
 // These are security emails, so they ignore the lifecycle switch and unsubscribes. When Brevo is
 // not set up, or a send fails, the endpoint answers 503 and the app falls back to Firebase's own
-// email, so a sign-up never ends up without a link.
+// email. If that fails too, the app reports it here (handleVerificationFailed), and the uptime
+// workflow turns the report into a GitHub issue that emails the owner. That path avoids Brevo on
+// purpose, since Brevo is what failed.
 
 const APP = (process.env.APP_URL || 'https://roleberry.app').replace(/\/+$/, '');
 const COOLDOWN_MS = 60 * 1000;
@@ -68,12 +73,48 @@ export async function handleSendVerification(req, res) {
       console.error('[auth-email] verify failed uid=%s: %s', caller.uid, result.reason);
       return res.status(503).json({ code: 'send_failed' });
     }
-    await setEmailState(caller.uid, { verifySentAt: new Date().toISOString() });
+    const sentAt = new Date().toISOString();
+    await setEmailState(caller.uid, { verifySentAt: sentAt });
+    await setVerifyHealth({ lastSentAt: sentAt });
     console.log('[auth-email] sent auth-verify uid=%s', caller.uid);
     return res.json({ sent: true });
   } catch (err) {
     console.error('[auth-email] verify failed uid=%s: %s', caller.uid, err?.code || err?.message || err);
     return res.status(503).json({ code: 'send_failed' });
+  }
+}
+
+// POST /api/email?action=verify-failed with { code }, signed in. The app calls this when Firebase's
+// fallback email failed as well, which only the browser can see.
+export async function handleVerificationFailed(req, res) {
+  const caller = await optionalAuth(req);
+  if (!caller) return res.status(401).json({ error: 'Authentication required' });
+  try {
+    const record = await getAuthUser(caller.uid);
+    // Not a failure if the address is verified or one of our emails went out in the last minute.
+    if (!record?.email || record.emailVerified || (await cooldownLeft(caller.uid, 'verifySentAt')) > 0) {
+      return res.json({ recorded: false });
+    }
+    const code = String(req.body?.code || '');
+    const failedAt = new Date().toISOString();
+    await setEmailState(caller.uid, { verifyFailedAt: failedAt });
+    await setVerifyHealth({ lastFailedAt: failedAt, code: /^auth\/[a-z-]{1,60}$/.test(code) ? code : 'unknown' });
+    console.error('[auth-email] verify failed everywhere uid=%s', caller.uid);
+    return res.json({ recorded: true });
+  } catch (err) {
+    console.error('[auth-email] could not record a failure uid=%s: %s', caller.uid, err?.code || err?.message || err);
+    return res.status(503).json({ recorded: false });
+  }
+}
+
+// GET /api/email?action=verify-health. Public, so times and an error code only, never who.
+export async function handleVerifyHealth(_req, res) {
+  try {
+    const { lastFailedAt = null, lastSentAt = null, code = null } = await getVerifyHealth();
+    return res.json({ lastFailedAt, lastSentAt, code });
+  } catch (err) {
+    console.error('[auth-email] health read failed: %s', err?.message || err);
+    return res.status(503).json({ error: 'unavailable' });
   }
 }
 

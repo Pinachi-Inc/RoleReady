@@ -189,6 +189,43 @@ await check('Brevo failure answers 503 so the app falls back to Firebase', async
   }
 });
 
+const failedReport = (uid, code) => endpoint('verify-failed', { bearer: token(uid, `${uid}@example.com`, false), body: { code } });
+const health = async () => (await endpoint('verify-health', { method: 'GET' })).body;
+
+await check('verify-failed: records the failure, and health shows no account details', async () => {
+  fs.delete('opsState/verifyEmail');
+  assert.deepEqual(await health(), { lastFailedAt: null, lastSentAt: null, code: null });
+  assert.deepEqual((await failedReport('unlucky', 'auth/too-many-requests')).body, { recorded: true });
+  assert.ok(fs.get('emailState/unlucky').verifyFailedAt);
+  const h = await health();
+  assert.deepEqual(Object.keys(h).sort(), ['code', 'lastFailedAt', 'lastSentAt']);
+  assert.ok(h.lastFailedAt);
+  assert.equal(h.code, 'auth/too-many-requests');
+  assert.ok(!JSON.stringify(h).includes('unlucky'));
+});
+
+await check('verify-failed: only known error codes are kept', async () => {
+  await failedReport('unlucky', '@everyone <b>hi</b>');
+  assert.equal((await health()).code, 'unknown');
+});
+
+await check('verify-failed: needs a signed-in, unverified account that was not just sent one', async () => {
+  fs.delete('opsState/verifyEmail');
+  assert.equal((await endpoint('verify-failed')).statusCode, 401);
+  assert.equal((await endpoint('verify-failed', { method: 'GET' })).statusCode, 405);
+  assert.deepEqual((await failedReport('done', 'auth/x')).body, { recorded: false });
+  fs.set('emailState/newbie', { verifySentAt: new Date().toISOString() });
+  assert.deepEqual((await failedReport('newbie', 'auth/x')).body, { recorded: false });
+  assert.equal((await health()).lastFailedAt, null);
+});
+
+await check('verify: a sent email is recorded, so the alert can close', async () => {
+  await failedReport('unlucky', 'auth/too-many-requests');
+  assert.equal((await verify('unlucky')).statusCode, 200);
+  const h = await health();
+  assert.ok(h.lastSentAt >= h.lastFailedAt);
+});
+
 await check('no Brevo key answers 503 before looking anything up', async () => {
   delete process.env.BREVO_API_KEY;
   try {
