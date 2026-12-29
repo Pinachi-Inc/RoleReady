@@ -58,9 +58,9 @@ jobs:
         uses: actions/github-script@v7
         with:
           script: |
-            const title = 'Verification emails are failing';
+            const title = 'Test alert, please ignore: Verification emails are failing';
             const answer = await fetch('https://roleberry.app/api/email?action=verify-health', { signal: AbortSignal.timeout(20000) }).catch(() => null);
-            const health = answer?.ok ? await answer.json().catch(() => null) : null;
+            core.info('live health: ' + (await answer?.text())); const health = { lastFailedAt: new Date().toISOString(), lastSentAt: null, code: 'auth/too-many-requests' };
             if (!health) { core.warning('Could not read the verification email status.'); return; }
             const failedAt = Date.parse(health.lastFailedAt) || 0;
             const sentAt = Date.parse(health.lastSentAt) || 0;
@@ -73,5 +73,5 @@ jobs:
               }
             } else if (failedAt > (Date.parse(last?.closed_at) || 0)) {
               await github.rest.issues.create({ ...context.repo, title, labels: ['email-failure'], assignees: ['yavrumian'],
-                body: `Someone could not get their verification email: Brevo refused it and the Firebase backup failed too.\n\n- Last failure: ${health.lastFailedAt} (Firebase said: ${health.code})\n- Last email that did go out: ${health.lastSentAt || 'none recorded yet'}\n\nFirst thing to check: Brevo, Security, Authorized IPs, and the Vercel logs for \`[mailer] send failed\`. The affected accounts have \`verifyFailedAt\` set in the Firestore collection \`emailState\`.\n\nThis issue closes itself after the next email goes out.` });
+                body: `This is a test. Nothing is wrong. A real alert reads like this:\n\nSomeone could not get their verification email: Brevo refused it and the Firebase backup failed too.\n\n- Last failure: ${health.lastFailedAt} (Firebase said: ${health.code})\n- Last email that did go out: ${health.lastSentAt || 'none recorded yet'}\n\nFirst thing to check: Brevo, Security, Authorized IPs, and the Vercel logs for \`[mailer] send failed\`. The affected accounts have \`verifyFailedAt\` set in the Firestore collection \`emailState\`.\n\nThis issue closes itself after the next email goes out.` });
             }
